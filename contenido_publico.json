@@ -1,6 +1,944 @@
 {
   "libros": [
     {
+      "titulo": "En pocas palabras",
+      "autor": "Ben Guttmann",
+      "tagline": "",
+      "portada": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9e/e5/10/9ee5108e-27f8-b9a3-c350-56662b551ebb/9786073849791.jpg/3000x3000bb.jpg",
+      "portada_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9e/e5/10/9ee5108e-27f8-b9a3-c350-56662b551ebb/9786073849791.jpg/3000x3000bb.jpg",
+      "isbn": "",
+      "titulo_es": "En pocas palabras",
+      "titulo_en": "Say It Simply",
+      "idioma_original": "en",
+      "dimension": "Prosperidad",
+      "punto": "Activo",
+      "palabras": [
+        "confusión",
+        "ruido",
+        "explicarme",
+        "claridad"
+      ],
+      "palabras_en": [
+        "confusion",
+        "noise",
+        "explain myself",
+        "clarity"
+      ],
+      "frases": [
+        "🏛 Lo simple se enreda solo; despejarlo pide esfuerzo y decisión.",
+        "🔔 ¿Cuántas palabras le sobran a tu mensaje antes de que alguien lo entienda?",
+        "🧶 Escribe tu idea en una sola frase y tacha lo que no haga falta.",
+        "☀ Cuando el mensaje es claro, el otro lo entiende a la primera y ya no pregunta."
+      ],
+      "frases_en": [
+        "🏛 Simple does not come on its own. It is hard work, and it must be done on purpose.",
+        "🔔 How many of the words in your message are there only to fill the silence?",
+        "🌅 Write your idea in one single sentence. Then cross out every word it does not need.",
+        "☀ When the message is clear, the other person understands at once and stops asking."
+      ],
+      "frases_og": [
+        "🧭 Nuestro cerebro se complica solo; por eso lo simple cuesta.",
+        "🔍 Quita una palabra del mensaje y mira qué se pierde.",
+        "💠 ¿Cuántas palabras de más le estás dando a tu mensaje?",
+        "✨ Menos palabras te abren más puertas que mil explicaciones."
+      ],
+      "frases_og_en": [
+        "🧭 Simple is hard work, and it has to be chosen on purpose.",
+        "🔍 Cut one word. Then cut one more. Listen to what remains.",
+        "💠 How much of your message is needed, and how much is noise?",
+        "✨ Less said, clearly heard: the quiet shape of a message that lands."
+      ],
+      "colores": [
+        "#9090DF",
+        "#CB8C4D",
+        "#61962C",
+        "#381957"
+      ],
+      "textColors": [
+        "#FFFFFF",
+        "#FFFFFF",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "fondo": "#CFCFD3",
+      "tarjeta": {
+        "titulo": "La simplicidad es un trabajo deliberado",
+        "parrafoTop": "Nuestros cerebros están hechos para complicarse, y el mundo nos empuja a dar más, más y más. [H]Por eso lo simple no llega solo.[/H] Hay que buscarlo a propósito, con esfuerzo y con intención.",
+        "subtitulo": "¿Qué parte de tu mensaje podrías quitar sin perder nada?",
+        "parrafoBot": "Los comunicadores más eficaces estructuran sus mensajes de la misma manera. [H]Diseñan buscando la simplicidad, y eso exige un esfuerzo deliberado que pocos se toman.[/H]",
+        "style": {
+          "accent": "#1F1FD6",
+          "paper": "#CFCFD3",
+          "ink": "#17171C",
+          "border": "#7C7C7F"
+        }
+      },
+      "tarjeta_base": {
+        "titulo": "La simplicidad es un trabajo deliberado",
+        "parrafoTop": "Nuestros cerebros están hechos para complicarse, y el mundo nos empuja a dar más, más y más. [H]Por eso lo simple no llega solo.[/H] Hay que buscarlo a propósito, con esfuerzo y con intención.",
+        "subtitulo": "¿Qué parte de tu mensaje podrías quitar sin perder nada?",
+        "parrafoBot": "Los comunicadores más eficaces estructuran sus mensajes de la misma manera. [H]Diseñan buscando la simplicidad, y eso exige un esfuerzo deliberado que pocos se toman.[/H]",
+        "style": {
+          "accent": "#1F1FD6",
+          "paper": "#CFCFD3",
+          "ink": "#17171C",
+          "border": "#7C7C7F"
+        }
+      },
+      "tarjeta_presentacion": {
+        "titulo": "La simplicidad es un trabajo deliberado",
+        "parrafoTop": "Nuestros cerebros están hechos para complicarse, y el mundo nos empuja a dar más, más y más. [H]Por eso lo simple no llega solo.[/H] Hay que buscarlo a propósito, con esfuerzo y con intención.",
+        "subtitulo": "¿Qué parte de tu mensaje podrías quitar sin perder nada?",
+        "parrafoBot": "Los comunicadores más eficaces estructuran sus mensajes de la misma manera. [H]Diseñan buscando la simplicidad, y eso exige un esfuerzo deliberado que pocos se toman.[/H]",
+        "style": {
+          "accent": "#1F1FD6",
+          "paper": "#CFCFD3",
+          "ink": "#17171C",
+          "border": "#7C7C7F"
+        }
+      },
+      "tarjeta_en": {
+        "titulo": "Simplicity is deliberate work",
+        "parrafoTop": "Our brains are built to complicate things, and the world pushes us to give more, more and more. That is why the simple does not arrive by itself. You have to look for it on purpose, with effort and intention. [H]Most people never make that effort.[/H] They add one more word, one more example, one more point.",
+        "subtitulo": "What part of your message could you remove without losing anything?",
+        "parrafoBot": "[H]The most effective communicators shape their messages the same way.[/H] They design for simplicity, and that takes a deliberate effort few people are willing to make. Start with one sentence. Read it aloud. Cut what does not carry weight, and keep only what the listener needs to act.",
+        "style": {
+          "accent": "#1F1FD6",
+          "paper": "#CFCFD3",
+          "ink": "#17171C",
+          "border": "#7C7C7F"
+        }
+      },
+      "tarjeta_base_en": {
+        "titulo": "Simplicity is deliberate work",
+        "parrafoTop": "Our brains are built to complicate things, and the world pushes us to give more, more and more. That is why the simple does not arrive by itself. You have to look for it on purpose, with effort and intention. [H]Most people never make that effort.[/H] They add one more word, one more example, one more point.",
+        "subtitulo": "What part of your message could you remove without losing anything?",
+        "parrafoBot": "[H]The most effective communicators shape their messages the same way.[/H] They design for simplicity, and that takes a deliberate effort few people are willing to make. Start with one sentence. Read it aloud. Cut what does not carry weight, and keep only what the listener needs to act.",
+        "style": {
+          "accent": "#1F1FD6",
+          "paper": "#CFCFD3",
+          "ink": "#17171C",
+          "border": "#7C7C7F"
+        }
+      },
+      "tarjeta_presentacion_en": {
+        "titulo": "Simplicity is deliberate work",
+        "parrafoTop": "Our brains are built to complicate things, and the world pushes us to give more, more and more. That is why the simple does not arrive by itself. You have to look for it on purpose, with effort and intention. [H]Most people never make that effort.[/H] They add one more word, one more example, one more point.",
+        "subtitulo": "What part of your message could you remove without losing anything?",
+        "parrafoBot": "[H]The most effective communicators shape their messages the same way.[/H] They design for simplicity, and that takes a deliberate effort few people are willing to make. Start with one sentence. Read it aloud. Cut what does not carry weight, and keep only what the listener needs to act.",
+        "style": {
+          "accent": "#1F1FD6",
+          "paper": "#CFCFD3",
+          "ink": "#17171C",
+          "border": "#7C7C7F"
+        }
+      },
+      "videoUrl": "https://duckduckgo.com/?q=!ducky+site:youtube.com+En%20pocas%20palabras%20Ben%20Guttmann%20entrevista%20espa%C3%B1ol",
+      "videoUrl_en": "https://duckduckgo.com/?q=!ducky+site:youtube.com+Say%20It%20Simply%20Ben%20Guttmann%20interview",
+      "_animo_promedio": 0.54,
+      "_valor_predominante": "negocios",
+      "_punto_ciclo_optimo": "creativo",
+      "_nucleus": {
+        "book_grounding_anchors": {
+          "concepts": [
+            "la simplicidad como trabajo deliberado y no como punto de partida",
+            "marco de cinco partes para diseñar mensajes mínimos pero poderosos",
+            "mensajes bien enfocados, empáticos, memorables, accionables y funcionales",
+            "nuestros cerebros están programados para complicar y el mundo incentiva dar más"
+          ],
+          "key_terms": [
+            "simplicidad",
+            "marco de cinco partes",
+            "mensaje",
+            "claridad",
+            "comunicación eficaz"
+          ],
+          "authorial_voice_notes": "Guttmann escribe como consultor de marketing con oficio, directo y práctico. Su voz es pedagógica pero no académica: plantea preguntas simples, usa paradojas cortas (la simplicidad es difícil) y construye su argumento con ejemplos de comunicadores eficaces. Tono seguro, sin grandilocuencia, orientado a que el lector aplique el método de inmediato."
+        },
+        "og_phrases_es": [
+          {
+            "phrase": "🧭 Nuestro cerebro se complica solo; por eso lo simple cuesta.",
+            "rol_sinfonico": "abrir",
+            "eje_animo": 0.5,
+            "eje_valor": null,
+            "pilar": "negocios",
+            "punto_optimo": "creativo"
+          },
+          {
+            "phrase": "🔍 Quita una palabra del mensaje y mira qué se pierde.",
+            "rol_sinfonico": "profundizar",
+            "eje_animo": 0.6,
+            "eje_valor": "claridad",
+            "pilar": "relaciones_clave",
+            "punto_optimo": "activo"
+          },
+          {
+            "phrase": "💠 ¿Cuántas palabras de más le estás dando a tu mensaje?",
+            "rol_sinfonico": "aterrizar",
+            "eje_animo": 0.4,
+            "eje_valor": null,
+            "pilar": "negocios",
+            "punto_optimo": "activo"
+          },
+          {
+            "phrase": "✨ Menos palabras te abren más puertas que mil explicaciones.",
+            "rol_sinfonico": "resonar",
+            "eje_animo": 0.6,
+            "eje_valor": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "cero"
+          }
+        ],
+        "og_phrases_en": [
+          {
+            "phrase": "🧭 Simple is hard work, and it has to be chosen on purpose.",
+            "role_symphonic": "land",
+            "mood_axis": 0.5,
+            "value_axis": null,
+            "pilar": "negocios",
+            "punto_optimo": "activo"
+          },
+          {
+            "phrase": "🔍 Cut one word. Then cut one more. Listen to what remains.",
+            "role_symphonic": "deepen",
+            "mood_axis": 0.6,
+            "value_axis": null,
+            "pilar": "negocios",
+            "punto_optimo": "creativo"
+          },
+          {
+            "phrase": "💠 How much of your message is needed, and how much is noise?",
+            "role_symphonic": "open",
+            "mood_axis": 0.4,
+            "value_axis": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "cero"
+          },
+          {
+            "phrase": "✨ Less said, clearly heard: the quiet shape of a message that lands.",
+            "role_symphonic": "resonate",
+            "mood_axis": 0.7,
+            "value_axis": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "maximo"
+          }
+        ],
+        "edition_blocks_es": [
+          {
+            "gesture_type": "aforismo_autorial",
+            "sensory_anchor": "espacio",
+            "phrase": "🏛 Lo simple se enreda solo; despejarlo pide esfuerzo y decisión.",
+            "rol_sinfonico": "abrir",
+            "eje_animo": 0.5,
+            "eje_valor": null,
+            "pilar": "negocios",
+            "punto_optimo": "creativo"
+          },
+          {
+            "gesture_type": "pregunta_directa",
+            "sensory_anchor": "oido",
+            "phrase": "🔔 ¿Cuántas palabras le sobran a tu mensaje antes de que alguien lo entienda?",
+            "rol_sinfonico": "profundizar",
+            "eje_animo": 0.4,
+            "eje_valor": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "creativo"
+          },
+          {
+            "gesture_type": "instruccion_sensorial",
+            "sensory_anchor": "tacto",
+            "phrase": "🧶 Escribe tu idea en una sola frase y tacha lo que no haga falta.",
+            "rol_sinfonico": "aterrizar",
+            "eje_animo": 0.6,
+            "eje_valor": null,
+            "pilar": "negocios",
+            "punto_optimo": "activo"
+          },
+          {
+            "gesture_type": "imagen_concreta",
+            "sensory_anchor": "luz",
+            "phrase": "☀ Cuando el mensaje es claro, el otro lo entiende a la primera y ya no pregunta.",
+            "rol_sinfonico": "resonar",
+            "eje_animo": 0.7,
+            "eje_valor": "claridad",
+            "pilar": "relaciones_clave",
+            "punto_optimo": "cero"
+          }
+        ],
+        "edition_blocks_en": [
+          {
+            "gesture_type": "authorial_aphorism",
+            "sensory_anchor": "space",
+            "phrase": "🏛 Simple does not come on its own. It is hard work, and it must be done on purpose.",
+            "role_symphonic": "open",
+            "mood_axis": 0.5,
+            "value_axis": null,
+            "pilar": "negocios",
+            "punto_optimo": "activo"
+          },
+          {
+            "gesture_type": "direct_question",
+            "sensory_anchor": "hearing",
+            "phrase": "🔔 How many of the words in your message are there only to fill the silence?",
+            "role_symphonic": "deepen",
+            "mood_axis": 0.4,
+            "value_axis": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "creativo"
+          },
+          {
+            "gesture_type": "sensory_instruction",
+            "sensory_anchor": "sight",
+            "phrase": "🌅 Write your idea in one single sentence. Then cross out every word it does not need.",
+            "role_symphonic": "land",
+            "mood_axis": 0.6,
+            "value_axis": null,
+            "pilar": "negocios",
+            "punto_optimo": "activo"
+          },
+          {
+            "gesture_type": "concrete_image",
+            "sensory_anchor": "light",
+            "phrase": "☀ When the message is clear, the other person understands at once and stops asking.",
+            "role_symphonic": "resonate",
+            "mood_axis": 0.7,
+            "value_axis": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "maximo"
+          }
+        ]
+      },
+      "_grounding_judge": {
+        "es": {
+          "grounded_score": 0.55,
+          "uses_book_specific_concepts": true,
+          "could_apply_to_any_book": false,
+          "feels_like_back_cover_meta_description": false,
+          "reason": "The content echoes the synopsis closely (brains built to complicate, the more-more-more pressure, simplicity as deliberate hard work, effective communicators structuring messages alike) but never names the book's five-part framework (mínimo, poderoso, enfocado, empático, memorable, accionable, funcional) or the author's method, so it is anchored to this book's thesis rather than to its concrete content."
+        },
+        "en": {
+          "grounded_score": 0.35,
+          "uses_book_specific_concepts": false,
+          "could_apply_to_any_book": true,
+          "feels_like_back_cover_meta_description": false,
+          "reason": "The content echoes the book's central theme of simplicity and deliberate effort in communication, but never names the five-part framework (minimal, focused, empathetic, memorable, actionable, functional) or any specific concept from the synopsis. Lines like 'Our brains are built to complicate things' and 'cut what does not carry weight' are generic communication advice that could fit many books."
+        }
+      },
+      "_voice_verdict": {
+        "consolidated": "pagina",
+        "confidence": 0.85,
+        "es": {
+          "verdict": "pagina",
+          "confidence": 0.8,
+          "reason": "Voz directa del libro, pregunta al lector y tono coherente, sin referencias meta al autor ni al libro.",
+          "elapsed_ms": 2278,
+          "usage": {
+            "prompt_tokens": 872,
+            "completion_tokens": 65,
+            "total_tokens": 937
+          },
+          "error": null
+        },
+        "en": {
+          "verdict": "pagina",
+          "confidence": 0.85,
+          "reason": "Voz directa e imperativa del libro, con pregunta al lector y sin referencias meta al autor o la obra.",
+          "elapsed_ms": 2686,
+          "usage": {
+            "prompt_tokens": 874,
+            "completion_tokens": 64,
+            "total_tokens": 938
+          },
+          "error": null
+        },
+        "circuit_tripped": false,
+        "should_reextract": false,
+        "total_tokens": 1875,
+        "total_ms": 2686
+      },
+      "_visual": {
+        "synthesis_inputs": {
+          "hue_primary": 252.03125,
+          "adjusted_hue": 240.03125,
+          "saturation": "balanced",
+          "saturation_value": 0.55,
+          "lightness_paper": "medium_light",
+          "paper_lightness_value": 0.82,
+          "temperature_shift": -12,
+          "palette_strategy": "split_complementary"
+        },
+        "contrast_ratio": "11.50",
+        "paper_is_dark": false,
+        "cssVars": {
+          "--palette-0": "#9090DF",
+          "--palette-1": "#CB8C4D",
+          "--palette-2": "#61962C",
+          "--palette-3": "#381957",
+          "--accent": "#1F1FD6",
+          "--accent-soft": "#1F1FD638",
+          "--accent-glow": "#1F1FD66b",
+          "--paper": "#CFCFD3",
+          "--ink": "#17171C",
+          "--border": "#7C7C7F",
+          "--highlight-bg": "#1B1BBCd9",
+          "--highlight-ink": "#FFFFFF",
+          "--typography-stack": "'IBM Plex Sans', 'Inter', sans-serif",
+          "--line-height": 1.85,
+          "--letter-spacing": 0.4,
+          "--paragraph-gap": 1.4,
+          "--font-size-scale": 0.97,
+          "--word-spacing-scale": 0.96,
+          "--card-radius": "8px",
+          "--highlight-radius": "5px"
+        }
+      },
+      "_edition_meta": {
+        "gesture_types_es": [
+          "aforismo_autorial",
+          "pregunta_directa",
+          "instruccion_sensorial",
+          "imagen_concreta"
+        ],
+        "gesture_types_en": [
+          "authorial_aphorism",
+          "direct_question",
+          "sensory_instruction",
+          "concrete_image"
+        ],
+        "distinct_types_es": 4,
+        "distinct_types_en": 4
+      },
+      "_quality_warning": null,
+      "_inputs_snapshot": "2026-12-03T12-05-02",
+      "_crono": {
+        "dia": "jueves",
+        "hora": 6,
+        "franja": "manana",
+        "energia": 1.2,
+        "modo": "ejecucion_pico",
+        "descripcion_dia": "Jueves 9-11 AM es el peak de ejecución. Contenido directo y accionable.",
+        "descripcion_franja": "Mañana: cortisol alto, acción. Directo, claro, con propósito."
+      },
+      "_metrics": {
+        "tokens_total": 137548,
+        "tokens_by_phase": {
+          "grounding": 0,
+          "anchors": 28253,
+          "palette": 0,
+          "content_es": 38379,
+          "judge_es": 1918,
+          "content_en": 32395,
+          "judge_en": 1922,
+          "voice": 1875,
+          "voice_extended": 32806,
+          "highlight_judge_es_parrafoTop": 1183,
+          "highlight_judge_es_parrafoBot": 1208,
+          "highlight_judge_en_parrafoTop": 1166,
+          "highlight_judge_en_parrafoBot": 1172,
+          "csal": 6287
+        },
+        "elapsed_ms_total": 50204,
+        "elapsed_ms_by_phase": {
+          "grounding": 1,
+          "anchors": 6760,
+          "palette": 0,
+          "cover_fallback": 2035,
+          "content_es": 18352,
+          "judge_es": 2832,
+          "content_en": 7562,
+          "judge_en": 2094,
+          "voice": 2687,
+          "voice_extended": 7876,
+          "highlight_judge": 8670,
+          "lens_compatibility": 970,
+          "csal": 10183,
+          "post_processing": 19828
+        },
+        "llm_calls_count": 41,
+        "models_used": [
+          "claude-haiku-5-5"
+        ],
+        "pipeline_version": "nucleus-canonical-v3",
+        "final_validation": "pass",
+        "judge_degradations": [],
+        "portada_auto_healed": false,
+        "highlights_auto_corrected": 0,
+        "highlight_degradations": [],
+        "lens_compat_degraded": false,
+        "voice_judge_extended_degraded": false,
+        "voice_judge_extended_regenerations": 2,
+        "csal_degraded": false
+      },
+      "_lens_compatibility": {
+        "chronobiology": 0.05,
+        "game-theory": 0.25,
+        "self-knowledge": 0.15,
+        "pilares": {
+          "cuerpo": 0.05,
+          "mente": 0.6,
+          "negocio": 0.7,
+          "familia": 0.05,
+          "espiritu": 0.05,
+          "relaciones": 0.4,
+          "finanzas": 0.1
+        },
+        "hawkins": 0.1
+      },
+      "_hawkins_range": [
+        310,
+        500
+      ],
+      "_chronobiology_optimal": {
+        "preferred_franjas": [
+          "manana"
+        ],
+        "preferred_dias": [],
+        "energy_minimum_required": 0.6
+      },
+      "_csal": {
+        "trigger_situations": [
+          "cuando un mensaje tuyo no lo entiende nadie a la primera",
+          "cuando tu jefe te pide que lo expliques más corto",
+          "antes de una presentación y no sabes qué quitar",
+          "cuando sientes que das demasiadas vueltas al explicar tu idea",
+          "después de que alguien te pregunta '¿entonces qué quieres decir?'",
+          "cuando tu propuesta se pierde entre tanta información",
+          "cuando tus correos se alargan y nadie responde",
+          "antes de pedir un aumento y no sabes resumir tu caso",
+          "cuando tu equipo no entiende la estrategia que tú ves clara",
+          "cuando tu idea de negocio no se queda en la memoria de nadie",
+          "cuando en una junta todos hablan y nadie concluye",
+          "al escribir el pitch de tu startup en pocos segundos",
+          "cuando tu eslogan o frase no se recuerda",
+          "cuando quieres inspirar cambio pero pasas desapercibido",
+          "cuando tu landing page confunde más de lo que vende",
+          "al redactar un anuncio con muy poco espacio",
+          "cuando tu mensaje de ventas no convierte",
+          "cuando sientes que explicarte te agota",
+          "antes de hablar en público y temes perder el hilo",
+          "cuando tus notas de producto son largas y nadie las lee",
+          "al preparar un discurso corto para un evento",
+          "cuando tu cliente no entiende qué le ofreces",
+          "cuando tus correos internos generan más dudas",
+          "al resumir un proyecto para un director ocupado",
+          "cuando te cuesta decidir qué información sobra",
+          "cuando tu marca habla de muchas cosas a la vez",
+          "al intentar que tu idea se abra paso entre el ruido",
+          "cuando tus redes sociales no transmiten una idea clara",
+          "antes de un elevator pitch y no sabes qué decir",
+          "cuando tu mensaje es correcto pero nadie lo recuerda",
+          "al reescribir un texto que ya no sabes cómo acortar",
+          "cuando te frustra que la gente malinterprete lo que dices",
+          "cuando una reunión se alarga por falta de claridad",
+          "al diseñar un mensaje para un público distraído"
+        ],
+        "trigger_keywords": {
+          "emociones": [
+            "frustración",
+            "confusión",
+            "agobio",
+            "ansiedad",
+            "inseguridad",
+            "cansancio",
+            "impaciencia",
+            "alivio",
+            "claridad",
+            "orgullo",
+            "miedo a quedar mal",
+            "desesperación",
+            "duda",
+            "fastidio",
+            "entusiasmo",
+            "resignación",
+            "tensión",
+            "nervios",
+            "satisfacción",
+            "incomprensión",
+            "frustrated",
+            "confused",
+            "overwhelmed",
+            "anxious",
+            "insecure",
+            "tired",
+            "impatient",
+            "relief",
+            "clarity",
+            "pride",
+            "afraid to look dumb",
+            "ruido",
+            "explicarme",
+            "confusion",
+            "noise",
+            "explain myself"
+          ],
+          "objetos": [
+            "mensaje",
+            "correo",
+            "presentación",
+            "pitch",
+            "eslogan",
+            "landing page",
+            "anuncio",
+            "discurso",
+            "nota",
+            "resumen",
+            "propuesta",
+            "idea",
+            "copy",
+            "slide",
+            "email",
+            "tweet",
+            "brief",
+            "frase",
+            "texto",
+            "guion",
+            "message",
+            "tagline",
+            "deck",
+            "headline",
+            "newsletter"
+          ],
+          "contextos": [
+            "junta",
+            "reunión",
+            "trabajo",
+            "oficina",
+            "presentación",
+            "evento",
+            "redes sociales",
+            "ventas",
+            "startup",
+            "marketing",
+            "campaña",
+            "entrevista",
+            "clase",
+            "equipo",
+            "cliente",
+            "meeting",
+            "pitch",
+            "sales call",
+            "office",
+            "launch"
+          ],
+          "verbos": [
+            "explicar",
+            "resumir",
+            "simplificar",
+            "entender",
+            "recordar",
+            "decir",
+            "escribir",
+            "convencer",
+            "acortar",
+            "comunicar",
+            "enfocar",
+            "quitar",
+            "reescribir",
+            "presentar",
+            "vender",
+            "pitch",
+            "explain",
+            "simplify",
+            "summarize",
+            "communicate",
+            "sell",
+            "cut",
+            "focus",
+            "rewrite"
+          ]
+        },
+        "concept_tags": [
+          "simplicidad como trabajo deliberado",
+          "marco de cinco partes para comunicar",
+          "mensajes mínimos pero poderosos",
+          "mensajes bien enfocados empáticos memorables accionables funcionales",
+          "paradoja de lo simple que es difícil",
+          "cerebros programados para complicarse",
+          "mundo que incentiva dar más y más",
+          "Ben Guttmann marketing simplicidad",
+          "comunicación eficaz con una sola frase",
+          "tachar lo que no hace falta en un mensaje",
+          "claridad que evita preguntas del otro",
+          "método para diseñar mensajes memorables",
+          "comunicadores eficaces estructuran mensajes simples",
+          "esfuerzo intencional para comunicarse simple"
+        ],
+        "anti_patterns": [
+          "recetas de cocina o gastronomía",
+          "fitness y entrenamiento físico",
+          "relaciones sentimentales y pareja",
+          "finanzas personales de inversión bursátil",
+          "programación y código técnico",
+          "diagnósticos médicos o salud mental",
+          "idiomas y gramática formal",
+          "manualidades y bricolaje",
+          "viajes y turismo",
+          "astrología y espiritualidad",
+          "jardinería y plantas",
+          "videojuegos"
+        ],
+        "bloques": [
+          {
+            "index": 0,
+            "emoji_specific": "🪢"
+          },
+          {
+            "index": 1,
+            "emoji_specific": "📣"
+          },
+          {
+            "index": 2,
+            "emoji_specific": "✂️"
+          },
+          {
+            "index": 3,
+            "emoji_specific": "💡"
+          }
+        ]
+      },
+      "_voice_judge_extended_verdicts": {
+        "es": {
+          "og_phrases": [
+            {
+              "category": "dentro",
+              "confidence": 0.62,
+              "reason": "Es una afirmación en voz autoral que enuncia una idea directamente, sin describir el libro desde fuera; podría ser moraleja del propio texto, pero no habla sobre el libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.72,
+              "reason": "Es una instrucción directa en segunda persona dentro del texto, con voz autoral que invita al lector a una acción, no una descripción externa del libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una pregunta directa dirigida al lector en voz autoral, como parte del texto mismo y no una descripción externa del libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.6,
+              "reason": "La frase tiene voz autoral directa y aconseja al lector como parte del contenido, sin describir el libro desde afuera; podría ser también una moraleja sobre el libro, por eso la confianza es moderada."
+            }
+          ],
+          "edition_blocks": [
+            {
+              "category": "dentro",
+              "confidence": 0.72,
+              "reason": "Es una sentencia de voz autoral, una máxima que el autor enuncia directamente como parte del texto, no una descripción externa del libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.7,
+              "reason": "Es una pregunta directa al lector en voz autoral, parte del contenido del libro y no una descripción externa sobre el libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "Es una instrucción directa en segunda persona, como un ejercicio o consejo escrito dentro del propio libro, no una descripción externa de su contenido."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.72,
+              "reason": "Suena a voz autoral dentro del libro, enunciando una enseñanza en primera escritura sin describir el libro desde afuera, aunque podría ser una moraleja."
+            }
+          ]
+        },
+        "en": {
+          "og_phrases": [
+            {
+              "category": "dentro",
+              "confidence": 0.72,
+              "reason": "The sentence reads as a direct authorial statement of a principle within the book's voice, not a description of the book itself, though its aphoristic moral tone is close to a summary."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una instrucción en voz directa del autor, como parte del propio texto, no una descripción externa del libro ni una reseña o sinopsis."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.72,
+              "reason": "The sentence is a direct question addressed to the reader in the author's own voice, the kind of line that could sit inside the book's text rather than describe it from outside."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.6,
+              "reason": "Reads as an aphoristic line of the author's own voice within the text, not a description of a book from outside; the moral is stated as prose, though it could be a blurb."
+            }
+          ],
+          "edition_blocks": [
+            {
+              "category": "dentro",
+              "confidence": 0.62,
+              "reason": "La frase es una máxima en voz autoral, formulada como enunciado del propio texto y no como descripción o reseña de un libro externo."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una pregunta directa dirigida al lector dentro de la narración, con voz autoral en primera escritura, no una descripción externa del libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una instrucción directa del autor al lector dentro del texto, como parte del ejercicio, no una descripción externa del libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.72,
+              "reason": "The sentence reads as a direct statement of an insight from within the text, not a description of a book from outside, though it could also be a moral summarizing a lesson."
+            }
+          ]
+        }
+      },
+      "_manual": true,
+      "_manual_generated_at": "2026-12-03T12:06:12.530Z",
+      "_slug": "en-pocas-palabras",
+      "_edicion_numero": 122,
+      "_musica": {
+        "resuelto_el": "2026-12-03",
+        "juez": "claude-haiku-5-5+rescate+completar",
+        "sinfonia": "Solo hay una pieza, My Funny Valentine: bella y sobria, sirve para aterrizar, aunque sin elevar mucho el ánimo.",
+        "candidatos": [
+          {
+            "id": "728250448",
+            "cancion": "My Funny Valentine",
+            "artista": "Chet Baker",
+            "album": "My Funny Valentine",
+            "genero": "Jazz",
+            "dur": 140,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/1b/b5/e11bb5f2-7696-8ca4-66b6-7f100c917383/mzaf_5774520504943714384.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/my-funny-valentine/728250339?i=728250448&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/de/c7/79/dec77944-cd76-5f4c-7739-99fed8184539/00724382826255.jpg/600x600bb.jpg",
+            "armonia": 5,
+            "rol": "aterrizar",
+            "pie": "Una trompeta suave y melancólica: acompaña la lectura, pero el ánimo queda en calma, no sube.",
+            "frase_eco": ""
+          },
+          {
+            "id": "105642123",
+            "cancion": "The Entertainer (Ragtime Two-Step)",
+            "artista": "Guido Nielsen",
+            "album": "Scott Joplin: The Complete Rags, Marches, Waltzes & Songs",
+            "genero": "Clásica",
+            "dur": 247,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/a6/9a/7ba69aec-9abf-5b4c-4f8e-318c2bd4f730/mzaf_5377211003307621253.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/the-entertainer-ragtime-two-step/105645759?i=105642123&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e7/cc/16/e7cc16e8-22dc-f2ad-70de-5ce70bbb09df/mzi.adtkzwkr.tif/600x600bb.jpg",
+            "armonia": 7,
+            "rol": "abrir",
+            "pie": "Joplin limpio y con pulso; sube el ánimo con claridad, sin ruido, como pide el libro.",
+            "frase_eco": ""
+          },
+          {
+            "id": "192528951",
+            "cancion": "Scott Joplin the Entertainer",
+            "artista": "Martin Erzinger",
+            "album": "Martin Erzinger",
+            "genero": "Clásica",
+            "dur": 267,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/2e/bc/702ebc8c-371a-d97e-b3cc-381d12b1e32e/mzaf_14677107200881524435.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/scott-joplin-the-entertainer/192528842?i=192528951&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/fd/6f/04/mzi.jeshterh.tif/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "resonar",
+            "pie": "Otra versión luminosa de The Entertainer; acompaña bien la lectura, aunque repite la misma pieza.",
+            "frase_eco": ""
+          },
+          {
+            "id": "291156956",
+            "cancion": "The Four Seasons, Violin Concerto No. 4 in F Minor, Op. 8, RV 297 - \"Invierno\": I. Allegro",
+            "artista": "Andante Baroque Consort",
+            "album": "Vivaldi: Primavera, Verano, Otoño, Invierno & la Tempestad en el Mar",
+            "genero": "Clásica",
+            "dur": 219,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/67/98/c9/6798c957-8c8c-6325-2cde-b29a7911360c/mzaf_3734101212102712842.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/the-four-seasons-violin-concerto-no-4-in-f-minor-op-8/291156869?i=291156956&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/7c/b4/4f/mzi.rgktjprc.jpg/600x600bb.jpg",
+            "armonia": 5,
+            "rol": "profundizar",
+            "pie": "Vivaldi en modo menor: tensión y frío que pide otra estación, poco eco con un libro sobre simplificar.",
+            "frase_eco": ""
+          },
+          {
+            "id": "1542861721",
+            "cancion": "Scott Joplin : The Entertainer",
+            "artista": "Kim So Hyung",
+            "album": "도도솔솔라라솔 CLASSIC VOL.2 - EP",
+            "genero": "Clásica",
+            "dur": 99,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8a/b3/2b/8ab32bdd-8fa8-22df-de7e-f186fb36c3d4/mzaf_7222386804402020878.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/scott-joplin-the-entertainer/1542861720?i=1542861721&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/e0/a8/afe0a811-24ca-70fd-d755-91126489962c/024543176688_cover.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "abrir",
+            "pie": "Ragtime alegre y brillante; pulso que despierta, aunque nada tiene que ver con el universo del libro.",
+            "frase_eco": ""
+          }
+        ]
+      },
+      "tienda_compra": {
+        "tienda": "gandhi",
+        "url": "https://www.gandhi.com.mx/en-pocas-palabras-9786073848213/p",
+        "isbn": "9786073848213",
+        "revisado": "2026-11-14"
+      },
+      "_video": {
+        "resuelto_el": "2026-12-03",
+        "juez": "claude-haiku-5-5",
+        "sinfonia": "Elegiría RYUocdp4gzg como apertura, tI22yhCbApo para profundizar y yTIVsgOs_WU para aterrizar, porque las tres tratan directamente el libro de Guttmann sobre mensajes claros.",
+        "candidatos": [
+          {
+            "id": "tI22yhCbApo",
+            "titulo": "S2 E28 | Clear Communication Is Uncomfortable | Ben Guttmann | Gaurav Arora",
+            "canal": "Gaurav Arora",
+            "dur": 2432,
+            "armonia": 8,
+            "rol": "profundizar",
+            "tipo": "autor_habla",
+            "relacion": "invita",
+            "idioma": "en",
+            "frase_eco": "🔍 Quita una palabra del mensaje y mira qué se pierde.",
+            "pie": "Guttmann habla de por qué la comunicación clara incomoda y de su libro sobre diseñar mensajes que se entienden a la primera."
+          },
+          {
+            "id": "RYUocdp4gzg",
+            "titulo": "511: Crafting Messages That Connect | Ben Guttmann",
+            "canal": "Nicole Jansen",
+            "dur": 2218,
+            "armonia": 8,
+            "rol": "abrir",
+            "tipo": "autor_habla",
+            "relacion": "invita",
+            "idioma": "en",
+            "frase_eco": "🧭 Nuestro cerebro se complica solo; por eso lo simple cuesta.",
+            "pie": "Guttmann explica cómo diseñar mensajes claros y conectar con la audiencia, sin depender de eslóganes llamativos."
+          },
+          {
+            "id": "F7OyUyZQdtk",
+            "titulo": "How to Craft Clear Messages That Remove Friction & Drive Action with Ben Guttmann",
+            "canal": "Raul Hernandez Ochoa",
+            "dur": 1493,
+            "armonia": 8,
+            "rol": "aterrizar",
+            "tipo": "autor_habla",
+            "relacion": "invita",
+            "idioma": "en",
+            "frase_eco": "💠 ¿Cuántas palabras de más le estás dando a tu mensaje?",
+            "pie": "Entrevista al autor sobre mensajes que eliminan fricción y empujan a la acción, con cinco criterios para diseñarlos."
+          }
+        ]
+      },
+      "portada_app": {
+        "src": "https://app.triggui.com/portadas/en-pocas-palabras.59a9ed9d9b.640.webp",
+        "srcset": "https://app.triggui.com/portadas/en-pocas-palabras.59a9ed9d9b.640.webp 640w, https://app.triggui.com/portadas/en-pocas-palabras.59a9ed9d9b.1280.webp 1280w",
+        "w": 1956,
+        "h": 3000,
+        "origen": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9e/e5/10/9ee5108e-27f8-b9a3-c350-56662b551ebb/9786073849791.jpg/3000x3000bb.jpg",
+        "de": "93668d116158",
+        "fecha": "2026-12-03"
+      }
+    },
+    {
       "titulo": "El cisne negro",
       "autor": "Nassim Nicholas Taleb",
       "tagline": "",
@@ -154,7 +1092,8 @@
             "retrospectiva",
             "incertidumbre"
           ],
-          "authorial_voice_notes": "Taleb escribe como un escéptico provocador, con tono ensayístico, irónico y directo, que confronta las certezas del lector con ejemplos concretos de historia, finanzas y vida cotidiana. Su prosa es combativa contra expertos y modelos predictivos, y alterna anécdotas personales con una lógica casi aforística. No hay narrador ni personajes novelescos: la voz es la del autor-ensayista que se ríe de la pretensión intelectual."
+          "authorial_voice_notes": "Taleb escribe como un escéptico provocador, con tono ensayístico, irónico y directo, que confronta las certezas del lector con ejemplos concretos de historia, finanzas y vida cotidiana. Su prosa es combativa contra expertos y modelos predictivos, y alterna anécdotas personales con una lógica casi aforística. No hay narrador ni personajes novelescos: la voz es la del autor-ensayista que se ríe de la pretensión intelectual.",
+          "authorial_voice_notes_en": "Taleb writes as a provocative skeptic, with an essayistic, ironic, and direct tone that confronts the reader's certainties with concrete examples from history, finance, and everyday life. His prose is combative against experts and predictive models, and alternates personal anecdotes with an almost aphoristic logic. There is no narrator or novelistic characters: the voice is that of the author-essayist who mocks intellectual pretension."
         },
         "og_phrases_es": [
           {
@@ -846,7 +1785,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "Un cisne negro aparece sin aviso y el paisaje ya no es el mismo.",
-            "pie": "Taleb define qué es un cisne negro en FORA.tv: un suceso improbable de enorme impacto, en sus propias palabras."
+            "pie": "Taleb define qué es un cisne negro en FORA.tv: un suceso improbable de enorme impacto, en sus propias palabras.",
+            "pie_en": "Taleb defines what a black swan is on FORA.tv: an improbable event of enormous impact, in his own words."
           },
           {
             "id": "33kET2YPWls",
@@ -859,7 +1799,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "Mucho ruido sobre lo previsible; silencio ante lo que sacude.",
-            "pie": "Taleb presenta en Princeton las ideas de El cisne negro sobre sucesos raros y la ilusión de saber, en voz del propio autor."
+            "pie": "Taleb presenta en Princeton las ideas de El cisne negro sobre sucesos raros y la ilusión de saber, en voz del propio autor.",
+            "pie_en": "Taleb presents the ideas of The Black Swan about rare events and the illusion of knowledge in Princeton, in the author's own voice."
           },
           {
             "id": "SnxKX-io064",
@@ -872,7 +1813,8 @@
             "relacion": "sustituye",
             "idioma": "en",
             "frase_eco": "La explicación perfecta llega siempre después del hecho.",
-            "pie": "Resumen en video de 21 ideas del libro, con capítulos que recorren los outliers, la antibiblioteca y lo escalable."
+            "pie": "Resumen en video de 21 ideas del libro, con capítulos que recorren los outliers, la antibiblioteca y lo escalable.",
+            "pie_en": "Video summary of 21 ideas from the book, with chapters covering outliers, the antilibrary, and the scalable."
           }
         ]
       },
@@ -65763,7 +66705,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-11-30T12:04:53.343Z",
+      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
       "_musica": {
         "resuelto_el": "2026-08-31",
         "juez": "gpt-4o-mini",
@@ -70717,7 +71659,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-11-30T12:04:53.343Z",
+      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
       "_musica": {
         "resuelto_el": "2026-09-19",
         "juez": "gpt-4o-mini+completar",
@@ -73990,7 +74932,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-11-30T12:04:53.343Z",
+      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
       "_musica": {
         "resuelto_el": "2026-09-19",
         "juez": "gpt-4o-mini+rescate+completar",
@@ -87189,7 +88131,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-11-30T12:04:53.343Z",
+      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
       "_musica": {
         "resuelto_el": "2026-08-31",
         "juez": "gpt-4o-mini",
@@ -96105,7 +97047,7 @@
         }
       },
       "_musica": {
-        "resuelto_el": "2026-11-02",
+        "resuelto_el": "2026-12-03",
         "juez": "gpt-4o-mini+rescate+completar",
         "sinfonia": "Elegiría solo esta pieza por su suavidad, pero no logra elevar el ánimo ni acompaña la lectura de manera efectiva.",
         "candidatos": [
@@ -96138,6 +97080,51 @@
             "rol": "abrir",
             "pie": "Bossa nova luminosa y cálida: sube el ánimo sin robar la atención a la lectura sobre señales.",
             "frase_eco": "✨ ¿Qué te dice el lenguaje corporal de la persona frente a ti?"
+          },
+          {
+            "id": "724564727",
+            "cancion": "Mercy, Mercy, Mercy",
+            "artista": "Cannonball Adderley",
+            "album": "Jazz Profile",
+            "genero": "Jazz",
+            "dur": 313,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/7d/50/727d5084-ddd7-871c-eb46-6735cacc9243/mzaf_449745897700363534.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/mercy-mercy-mercy/724564509?i=724564727&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/ea/b0/4d/eab04d98-dfea-ca7b-41d9-71f89a284312/00724385489853.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "abrir",
+            "pie": "Un groove de jazz luminoso y cálido, como una mirada atenta que se abre a lo que el otro expresa sin palabras.",
+            "frase_eco": "✨ ¿Qué te dice el lenguaje corporal de la persona frente a ti?"
+          },
+          {
+            "id": "1440761392",
+            "cancion": "Georgia On My Mind",
+            "artista": "Oscar Peterson",
+            "album": "Night Train",
+            "genero": "Jazz",
+            "dur": 226,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/df/74/36df743d-edfd-95c4-47c8-ac664ecd541f/mzaf_5479987505210751014.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/georgia-on-my-mind/1440761118?i=1440761392&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ab/c4/fc/abc4fc25-9e4e-810b-d438-45722722c3b5/06UMGIM09109.rgb.jpg/600x600bb.jpg",
+            "armonia": 7,
+            "rol": "profundizar",
+            "pie": "Un piano sereno y elegante que acompaña la atención al detalle, como un buen observador que mide cada gesto con calma.",
+            "frase_eco": ""
+          },
+          {
+            "id": "724356381",
+            "cancion": "Smile",
+            "artista": "Nat \"King\" Cole",
+            "album": "The World of Nat King Cole",
+            "genero": "Pop",
+            "dur": 176,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/fb/50/b0fb5033-6dbd-f35a-a222-14fa0c9ee1c4/mzaf_16477248233932991824.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/smile/724356038?i=724356381&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/57/97/60/579760cb-eef3-5c28-cf01-37876a6578de/13UABIM74013.rgb.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "abrir",
+            "pie": "Un clásico cálido y amable que abre el día con sonrisa, aunque sin una conexión directa con las señales del cuerpo.",
+            "frase_eco": ""
           }
         ]
       },
@@ -134911,7 +135898,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-11-30T12:04:53.343Z",
+      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
       "_musica": {
         "resuelto_el": "2026-11-19",
         "juez": "pool-emergencia+completar",
@@ -143095,7 +144082,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-11-30T12:04:53.343Z",
+      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
       "_musica": {
         "resuelto_el": "2026-11-19",
         "juez": "gpt-4o-mini+completar",
@@ -150412,7 +151399,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-11-30T12:04:53.343Z",
+      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
       "_musica": {
         "resuelto_el": "2026-11-23",
         "juez": "pool-emergencia+completar",
@@ -152136,9 +153123,9 @@
     }
   ],
   "meta": {
-    "next_edition_number": 122,
-    "total": 183,
-    "last_audit": "2026-11-30T12:04:53.343Z",
+    "next_edition_number": 123,
+    "total": 184,
+    "last_audit": "2026-12-03T12:06:15.352Z",
     "healing_rotation_idx": 56,
     "last_healing_book": "Wu Wei. La vía del no actuar o cómo seguir el ritmo natural de la vida",
     "last_healing_timestamp": "2026-10-25T19:20:52.219Z"
