@@ -1,6 +1,883 @@
 {
   "libros": [
     {
+      "titulo": "Las cuatro puertas",
+      "autor": "Jorge Benito",
+      "tagline": "",
+      "portada": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/d6/36/5e/d6365e07-f9fc-3b70-0e13-2220db0fde41/9786070794339.jpg/3000x3000bb.jpg",
+      "portada_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/d6/36/5e/d6365e07-f9fc-3b70-0e13-2220db0fde41/9786070794339.jpg/3000x3000bb.jpg",
+      "isbn": "",
+      "titulo_es": "Las cuatro puertas",
+      "titulo_en": "Las cuatro puertas",
+      "idioma_original": "es",
+      "dimension": "Bienestar",
+      "punto": "Creativo",
+      "palabras": [
+        "ansiedad",
+        "aburrimiento",
+        "rumbo",
+        "orden"
+      ],
+      "palabras_en": [
+        "anxiety",
+        "boredom",
+        "direction",
+        "order"
+      ],
+      "frases": [
+        "🫁 Antes de cambiar nada, aquieta la mente y mira qué energía te queda hoy.",
+        "🌌 ¿Hacia qué dirección de vida se mueven tus días, o solo pasan?",
+        "✋ Cada habilidad que practicas es una llave que se gira, paso a paso.",
+        "🕯 Lo que queda en sombra también forma parte de ti, y espera ser mirado."
+      ],
+      "frases_en": [
+        "🫁 Before you change anything, quiet your mind and notice how much energy you have left today.",
+        "🌓 Which way are your days moving, toward something, or are they simply passing?",
+        "🚶 Each skill you practice is a key turning in a lock, one step at a time.",
+        "🗺 What stays in shadow is also part of you, and it waits to be looked at."
+      ],
+      "frases_og": [
+        "⚓ Tu mente manda sobre el rumbo que toma tu vida.",
+        "🔁 Ordena tu energía antes de exigirle resultados a tu día.",
+        "🛡 ¿Qué habilidad estás afilando hoy para tu propio camino?",
+        "🎯 Lo que no miras en tu sombra manda en silencio sobre tus días."
+      ],
+      "frases_og_en": [
+        "⚓ Mental energy leaks away when you live without direction.",
+        "🔁 Put your inner world in order before anything else.",
+        "🛡 Where does your energy go on an ordinary day?",
+        "🎯 Boredom and anxiety fade when your days point somewhere."
+      ],
+      "colores": [
+        "#9490DF",
+        "#CB924D",
+        "#5C962C",
+        "#3B1957"
+      ],
+      "textColors": [
+        "#FFFFFF",
+        "#FFFFFF",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "fondo": "#CFCFD3",
+      "tarjeta": {
+        "titulo": "Las cuatro puertas del orden interno",
+        "parrafoTop": "[H]La energía mental se pierde cuando vives sin dirección.[/H] Ordena primero tu interior, porque de ahí sale todo lo demás. Una vida sin rumbo se llena de ansiedad y de un aburrimiento que no sabe de dónde viene. Empieza por notar dónde se va tu energía hoy.",
+        "subtitulo": "¿Sabes en qué estás gastando la energía que tienes hoy?",
+        "parrafoBot": "Hay una parte de ti que todavía está en sombra. [H]No la temas ni la niegues: mírala con calma y reconócela.[/H] Cuando integras lo que habías dejado afuera, recuperas un orden que nadie más puede darte.",
+        "style": {
+          "accent": "#271FD6",
+          "paper": "#CFCFD3",
+          "ink": "#18171C",
+          "border": "#7C7C7F"
+        }
+      },
+      "tarjeta_base": {
+        "titulo": "Las cuatro puertas del orden interno",
+        "parrafoTop": "[H]La energía mental se pierde cuando vives sin dirección.[/H] Ordena primero tu interior, porque de ahí sale todo lo demás. Una vida sin rumbo se llena de ansiedad y de un aburrimiento que no sabe de dónde viene. Empieza por notar dónde se va tu energía hoy.",
+        "subtitulo": "¿Sabes en qué estás gastando la energía que tienes hoy?",
+        "parrafoBot": "Hay una parte de ti que todavía está en sombra. [H]No la temas ni la niegues: mírala con calma y reconócela.[/H] Cuando integras lo que habías dejado afuera, recuperas un orden que nadie más puede darte.",
+        "style": {
+          "accent": "#271FD6",
+          "paper": "#CFCFD3",
+          "ink": "#18171C",
+          "border": "#7C7C7F"
+        }
+      },
+      "tarjeta_presentacion": {
+        "titulo": "Las cuatro puertas del orden interno",
+        "parrafoTop": "[H]La energía mental se pierde cuando vives sin dirección.[/H] Ordena primero tu interior, porque de ahí sale todo lo demás. Una vida sin rumbo se llena de ansiedad y de un aburrimiento que no sabe de dónde viene. Empieza por notar dónde se va tu energía hoy.",
+        "subtitulo": "¿Sabes en qué estás gastando la energía que tienes hoy?",
+        "parrafoBot": "Hay una parte de ti que todavía está en sombra. [H]No la temas ni la niegues: mírala con calma y reconócela.[/H] Cuando integras lo que habías dejado afuera, recuperas un orden que nadie más puede darte.",
+        "style": {
+          "accent": "#271FD6",
+          "paper": "#CFCFD3",
+          "ink": "#18171C",
+          "border": "#7C7C7F"
+        }
+      },
+      "tarjeta_en": {
+        "titulo": "The Four Doors of Inner Order",
+        "parrafoTop": "[H]Mental energy leaks away when you live without direction.[/H] Put your inner world in order first, because everything else comes from there. A life with no course fills with anxiety and a boredom that does not know where it comes from. Start by noticing where your energy goes today.",
+        "subtitulo": "Do you know where you are spending the energy you have today?",
+        "parrafoBot": "[H]There is a part of you that still stays in shadow.[/H] Do not fear it or deny it. Look at it calmly and recognize it as yours. When you bring back into your life what you had left outside, you recover an order that no one else can give you.",
+        "style": {
+          "accent": "#271FD6",
+          "paper": "#CFCFD3",
+          "ink": "#18171C",
+          "border": "#7C7C7F"
+        }
+      },
+      "tarjeta_base_en": {
+        "titulo": "The Four Doors of Inner Order",
+        "parrafoTop": "[H]Mental energy leaks away when you live without direction.[/H] Put your inner world in order first, because everything else comes from there. A life with no course fills with anxiety and a boredom that does not know where it comes from. Start by noticing where your energy goes today.",
+        "subtitulo": "Do you know where you are spending the energy you have today?",
+        "parrafoBot": "[H]There is a part of you that still stays in shadow.[/H] Do not fear it or deny it. Look at it calmly and recognize it as yours. When you bring back into your life what you had left outside, you recover an order that no one else can give you.",
+        "style": {
+          "accent": "#271FD6",
+          "paper": "#CFCFD3",
+          "ink": "#18171C",
+          "border": "#7C7C7F"
+        }
+      },
+      "tarjeta_presentacion_en": {
+        "titulo": "The Four Doors of Inner Order",
+        "parrafoTop": "[H]Mental energy leaks away when you live without direction.[/H] Put your inner world in order first, because everything else comes from there. A life with no course fills with anxiety and a boredom that does not know where it comes from. Start by noticing where your energy goes today.",
+        "subtitulo": "Do you know where you are spending the energy you have today?",
+        "parrafoBot": "[H]There is a part of you that still stays in shadow.[/H] Do not fear it or deny it. Look at it calmly and recognize it as yours. When you bring back into your life what you had left outside, you recover an order that no one else can give you.",
+        "style": {
+          "accent": "#271FD6",
+          "paper": "#CFCFD3",
+          "ink": "#18171C",
+          "border": "#7C7C7F"
+        }
+      },
+      "videoUrl": "https://duckduckgo.com/?q=!ducky+site:youtube.com+Las%20cuatro%20puertas%20Jorge%20Benito%20entrevista%20espa%C3%B1ol",
+      "videoUrl_en": "https://duckduckgo.com/?q=!ducky+site:youtube.com+Las%20cuatro%20puertas%20Jorge%20Benito%20interview",
+      "_animo_promedio": 0.51,
+      "_valor_predominante": "negocios",
+      "_punto_ciclo_optimo": "activo",
+      "_nucleus": {
+        "book_grounding_anchors": {
+          "concepts": [
+            "el dominio de la energía mental como primera puerta hacia el orden interno",
+            "establecer una dirección de vida significativa para contrarrestar el aburrimiento existencial",
+            "adquirir habilidades relevantes como vía de conquista de la plenitud psicológica",
+            "explorar e integrar las partes del ser envueltas en sombra como cuarta puerta"
+          ],
+          "key_terms": [
+            "orden interno",
+            "energía mental",
+            "dirección de vida",
+            "sombra",
+            "plenitud psicológica"
+          ],
+          "authorial_voice_notes": "Según la sinopsis oficial, la voz es directa y exhortativa, de corte psicológico y de desarrollo personal: habla en segunda persona ('deberás abrir', 'encontrarás') y plantea un método estructurado en cuatro etapas. Tono sobrio pero motivador, con énfasis en la conciencia como territorio a ordenar. No hay evidencia en el ground truth de narrador ficcional ni de personajes."
+        },
+        "og_phrases_es": [
+          {
+            "phrase": "⚓ Tu mente manda sobre el rumbo que toma tu vida.",
+            "rol_sinfonico": "abrir",
+            "eje_animo": 0.5,
+            "eje_valor": "energía mental",
+            "pilar": "salud_emocional",
+            "punto_optimo": "creativo"
+          },
+          {
+            "phrase": "🔁 Ordena tu energía antes de exigirle resultados a tu día.",
+            "rol_sinfonico": "profundizar",
+            "eje_animo": 0.6,
+            "eje_valor": null,
+            "pilar": "negocios",
+            "punto_optimo": "activo"
+          },
+          {
+            "phrase": "🛡 ¿Qué habilidad estás afilando hoy para tu propio camino?",
+            "rol_sinfonico": "aterrizar",
+            "eje_animo": 0.7,
+            "eje_valor": "habilidades",
+            "pilar": "negocios",
+            "punto_optimo": "activo"
+          },
+          {
+            "phrase": "🎯 Lo que no miras en tu sombra manda en silencio sobre tus días.",
+            "rol_sinfonico": "resonar",
+            "eje_animo": 0.35,
+            "eje_valor": "sombra",
+            "pilar": "espiritualidad",
+            "punto_optimo": "cero"
+          }
+        ],
+        "og_phrases_en": [
+          {
+            "phrase": "⚓ Mental energy leaks away when you live without direction.",
+            "role_symphonic": "land",
+            "mood_axis": 0.4,
+            "value_axis": "mental energy",
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero"
+          },
+          {
+            "phrase": "🔁 Put your inner world in order before anything else.",
+            "role_symphonic": "open",
+            "mood_axis": 0.6,
+            "value_axis": "inner order",
+            "pilar": "espiritualidad",
+            "punto_optimo": "activo"
+          },
+          {
+            "phrase": "🛡 Where does your energy go on an ordinary day?",
+            "role_symphonic": "deepen",
+            "mood_axis": 0.5,
+            "value_axis": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "creativo"
+          },
+          {
+            "phrase": "🎯 Boredom and anxiety fade when your days point somewhere.",
+            "role_symphonic": "resonate",
+            "mood_axis": 0.7,
+            "value_axis": "life direction",
+            "pilar": "negocios",
+            "punto_optimo": "activo"
+          }
+        ],
+        "edition_blocks_es": [
+          {
+            "gesture_type": "instruccion_sensorial",
+            "sensory_anchor": "respiracion",
+            "phrase": "🫁 Antes de cambiar nada, aquieta la mente y mira qué energía te queda hoy.",
+            "rol_sinfonico": "abrir",
+            "eje_animo": 0.4,
+            "eje_valor": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero"
+          },
+          {
+            "gesture_type": "pregunta_directa",
+            "sensory_anchor": "espacio",
+            "phrase": "🌌 ¿Hacia qué dirección de vida se mueven tus días, o solo pasan?",
+            "rol_sinfonico": "profundizar",
+            "eje_animo": 0.5,
+            "eje_valor": "sentido",
+            "pilar": "negocios",
+            "punto_optimo": "activo"
+          },
+          {
+            "gesture_type": "imagen_concreta",
+            "sensory_anchor": "tacto",
+            "phrase": "✋ Cada habilidad que practicas es una llave que se gira, paso a paso.",
+            "rol_sinfonico": "aterrizar",
+            "eje_animo": 0.7,
+            "eje_valor": "habilidades",
+            "pilar": "negocios",
+            "punto_optimo": "activo"
+          },
+          {
+            "gesture_type": "aforismo_autorial",
+            "sensory_anchor": "luz",
+            "phrase": "🕯 Lo que queda en sombra también forma parte de ti, y espera ser mirado.",
+            "rol_sinfonico": "resonar",
+            "eje_animo": 0.35,
+            "eje_valor": "sombra",
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero"
+          }
+        ],
+        "edition_blocks_en": [
+          {
+            "gesture_type": "sensory_instruction",
+            "sensory_anchor": "breath",
+            "phrase": "🫁 Before you change anything, quiet your mind and notice how much energy you have left today.",
+            "role_symphonic": "land",
+            "mood_axis": 0.6,
+            "value_axis": "mental energy",
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero"
+          },
+          {
+            "gesture_type": "direct_question",
+            "sensory_anchor": "time",
+            "phrase": "🌓 Which way are your days moving, toward something, or are they simply passing?",
+            "role_symphonic": "open",
+            "mood_axis": 0.4,
+            "value_axis": "life direction",
+            "pilar": "negocios",
+            "punto_optimo": "activo"
+          },
+          {
+            "gesture_type": "concrete_image",
+            "sensory_anchor": "movement",
+            "phrase": "🚶 Each skill you practice is a key turning in a lock, one step at a time.",
+            "role_symphonic": "deepen",
+            "mood_axis": 0.7,
+            "value_axis": "relevant skills",
+            "pilar": "negocios",
+            "punto_optimo": "creativo"
+          },
+          {
+            "gesture_type": "authorial_aphorism",
+            "sensory_anchor": "space",
+            "phrase": "🗺 What stays in shadow is also part of you, and it waits to be looked at.",
+            "role_symphonic": "resonate",
+            "mood_axis": 0.4,
+            "value_axis": "inner shadow",
+            "pilar": "espiritualidad",
+            "punto_optimo": "maximo"
+          }
+        ]
+      },
+      "_grounding_judge": {
+        "es": {
+          "grounded_score": 0.72,
+          "uses_book_specific_concepts": true,
+          "could_apply_to_any_book": false,
+          "feels_like_back_cover_meta_description": false,
+          "reason": "The content echoes several book-specific concepts: energy mental (dominio de nuestra energía mental), dirección de vida, the 'sombra' (partes no develadas envueltas en sombra), and 'orden interno/conciencia'. Phrases like 'una parte de ti que todavía está en sombra' and 'llaves que se gira' map to the synopsis' four doors and keys. However, the 'ordena tu interior' and 'aburrimiento' lines are fairly generic self-help language, and the OG phrases are unrendered placeholders, so grounding is strong but not complete."
+        },
+        "en": {
+          "grounded_score": 0.55,
+          "uses_book_specific_concepts": true,
+          "could_apply_to_any_book": false,
+          "feels_like_back_cover_meta_description": false,
+          "reason": "The content echoes the book's themes of mental energy, direction in life, inner order, and integrating shadow, which map to the four doors in the ground truth. However, it never names the four doors explicitly (energy, direction, skills, shadow) as structure, and phrasing like 'a part of you that stays in shadow' is loosely tied to the synopsis, so grounding is moderate rather than strong."
+        }
+      },
+      "_voice_verdict": {
+        "consolidated": "pagina",
+        "confidence": 0.8,
+        "es": {
+          "verdict": "pagina",
+          "confidence": 0.8,
+          "reason": "Voz directa e imperativa del libro, con preguntas al lector y sin referencias meta al autor.",
+          "elapsed_ms": 1258,
+          "usage": {
+            "prompt_tokens": 906,
+            "completion_tokens": 60,
+            "total_tokens": 966
+          },
+          "error": null
+        },
+        "en": {
+          "verdict": "pagina",
+          "confidence": 0.8,
+          "reason": "Voz directa e imperativa del libro, sin referencias meta al autor ni a la obra.",
+          "elapsed_ms": 1197,
+          "usage": {
+            "prompt_tokens": 858,
+            "completion_tokens": 57,
+            "total_tokens": 915
+          },
+          "error": null
+        },
+        "circuit_tripped": false,
+        "should_reextract": false,
+        "total_tokens": 1881,
+        "total_ms": 1258
+      },
+      "_visual": {
+        "synthesis_inputs": {
+          "hue_primary": 254.84375,
+          "adjusted_hue": 242.84375,
+          "saturation": "balanced",
+          "saturation_value": 0.55,
+          "lightness_paper": "medium_light",
+          "paper_lightness_value": 0.82,
+          "temperature_shift": -12,
+          "palette_strategy": "split_complementary"
+        },
+        "contrast_ratio": "11.47",
+        "paper_is_dark": false,
+        "cssVars": {
+          "--palette-0": "#9490DF",
+          "--palette-1": "#CB924D",
+          "--palette-2": "#5C962C",
+          "--palette-3": "#3B1957",
+          "--accent": "#271FD6",
+          "--accent-soft": "#271FD638",
+          "--accent-glow": "#271FD66b",
+          "--paper": "#CFCFD3",
+          "--ink": "#18171C",
+          "--border": "#7C7C7F",
+          "--highlight-bg": "#221BBCd9",
+          "--highlight-ink": "#FFFFFF",
+          "--typography-stack": "'Source Serif Pro', Georgia, serif",
+          "--line-height": 1.65,
+          "--letter-spacing": 0.2,
+          "--paragraph-gap": 1,
+          "--font-size-scale": 1,
+          "--word-spacing-scale": 1,
+          "--card-radius": "8px",
+          "--highlight-radius": "5px"
+        }
+      },
+      "_edition_meta": {
+        "gesture_types_es": [
+          "instruccion_sensorial",
+          "pregunta_directa",
+          "imagen_concreta",
+          "aforismo_autorial"
+        ],
+        "gesture_types_en": [
+          "sensory_instruction",
+          "direct_question",
+          "concrete_image",
+          "authorial_aphorism"
+        ],
+        "distinct_types_es": 4,
+        "distinct_types_en": 4
+      },
+      "_quality_warning": {
+        "overall": "pass_with_warnings",
+        "warnings": [
+          "voice_judge_extended_degraded_sprint: phrases siguen \"fuera\" después de regenerar (Capa A Pilar 2)"
+        ]
+      },
+      "_inputs_snapshot": "2026-12-07T12-03-42",
+      "_crono": {
+        "dia": "lunes",
+        "hora": 6,
+        "franja": "manana",
+        "energia": 0.8,
+        "modo": "activacion_gentil",
+        "descripcion_dia": "Lunes requiere entrada suave. El lector está reentrando al modo productivo.",
+        "descripcion_franja": "Mañana: cortisol alto, acción. Directo, claro, con propósito."
+      },
+      "_metrics": {
+        "tokens_total": 135359,
+        "tokens_by_phase": {
+          "grounding": 0,
+          "anchors": 28108,
+          "palette": 0,
+          "content_es": 37978,
+          "judge_es": 1890,
+          "content_en": 32332,
+          "judge_en": 1804,
+          "voice": 1881,
+          "voice_extended": 31366,
+          "highlight_judge_es_parrafoTop": 1209,
+          "highlight_judge_es_parrafoBot": 1191,
+          "highlight_judge_en_parrafoTop": 1189,
+          "highlight_judge_en_parrafoBot": 1175,
+          "csal": 6081
+        },
+        "elapsed_ms_total": 39507,
+        "elapsed_ms_by_phase": {
+          "grounding": 2,
+          "anchors": 5287,
+          "palette": 0,
+          "cover_fallback": 2135,
+          "content_es": 16895,
+          "judge_es": 2429,
+          "content_en": 6255,
+          "judge_en": 1641,
+          "voice": 1258,
+          "voice_extended": 3597,
+          "highlight_judge": 6332,
+          "lens_compatibility": 969,
+          "csal": 8674,
+          "post_processing": 15981
+        },
+        "llm_calls_count": 40,
+        "models_used": [
+          "claude-haiku-5-5"
+        ],
+        "pipeline_version": "nucleus-canonical-v3",
+        "final_validation": "pass_with_warnings",
+        "judge_degradations": [],
+        "portada_auto_healed": false,
+        "highlights_auto_corrected": 0,
+        "highlight_degradations": [],
+        "lens_compat_degraded": false,
+        "voice_judge_extended_degraded": true,
+        "voice_judge_extended_regenerations": 1,
+        "csal_degraded": false
+      },
+      "_lens_compatibility": {
+        "chronobiology": 0.2,
+        "game-theory": 0.1,
+        "self-knowledge": 0.8,
+        "pilares": {
+          "cuerpo": 0.1,
+          "mente": 0.9,
+          "negocio": 0.1,
+          "familia": 0.05,
+          "espiritu": 0.5,
+          "relaciones": 0.1,
+          "finanzas": 0.05
+        },
+        "hawkins": 0.3
+      },
+      "_hawkins_range": [
+        150,
+        250
+      ],
+      "_chronobiology_optimal": {
+        "preferred_franjas": [
+          "manana"
+        ],
+        "preferred_dias": [],
+        "energy_minimum_required": 0.4
+      },
+      "_csal": {
+        "trigger_situations": [
+          "cuando la ansiedad no me deja pensar con claridad",
+          "cuando siento que mis días pasan sin dirección",
+          "cuando el aburrimiento existencial me pesa",
+          "cuando no sé en qué invertir mi energía mental",
+          "cuando quiero aprender una habilidad nueva pero no sé por dónde empezar",
+          "cuando siento que mi vida carece de sentido",
+          "cuando la desesperación me gana por las mañanas",
+          "cuando me siento mediocre comparado con lo que quiero ser",
+          "antes de tomar una decisión importante sobre mi futuro",
+          "después de un periodo largo de nihilismo o desánimo",
+          "cuando noto que estoy disperso y no logro concentrarme",
+          "cuando quiero ordenar mi mente antes de cambiar algo en mi vida",
+          "cuando sé que hay partes de mí que evito mirar",
+          "cuando siento miedo de explorar lo que soy por dentro",
+          "cuando busco recuperar el control de mis emociones",
+          "cuando mis pensamientos se vuelven caóticos y repetitivos",
+          "cuando siento que la sociedad me empuja a vivir sin propósito",
+          "cuando quiero dejar de sentirme atrapado en la rutina",
+          "cuando no tengo energía para empezar mis proyectos",
+          "cuando necesito un método claro para ordenar mi vida interior",
+          "cuando la ansiedad me impide disfrutar el presente",
+          "cuando siento que me falta coraje para cambiar de rumbo",
+          "cuando quiero entender por qué repito los mismos patrones",
+          "cuando busco plenitud psicológica y no sé cómo alcanzarla",
+          "cuando el vacío existencial aparece de noche",
+          "cuando quiero desarrollar disciplina mental de forma gradual",
+          "cuando me cuesta sostener una dirección en mis metas",
+          "cuando siento que mis habilidades no están a la altura de mis aspiraciones",
+          "cuando quiero integrar mis sombras en vez de reprimirlas",
+          "cuando la mediocridad se instala en mi forma de trabajar",
+          "después de una crisis personal y necesito reconstruirme por dentro",
+          "cuando busco una guía práctica de desarrollo personal con pasos concretos",
+          "cuando quiero conocer mi energía mental antes de exigirme más"
+        ],
+        "trigger_keywords": {
+          "emociones": [
+            "ansiedad",
+            "angustia",
+            "desesperación",
+            "aburrimiento",
+            "nihilismo",
+            "vacío",
+            "desánimo",
+            "frustración",
+            "miedo",
+            "inquietud",
+            "apatía",
+            "tristeza",
+            "estrés",
+            "desorden interno",
+            "incertidumbre",
+            "anxiety",
+            "boredom",
+            "hopelessness",
+            "emptiness",
+            "restlessness",
+            "despair",
+            "orden"
+          ],
+          "objetos": [
+            "mente",
+            "energía mental",
+            "conciencia",
+            "sombra",
+            "dirección de vida",
+            "habilidades",
+            "llaves",
+            "puertas",
+            "rumbo",
+            "orden interno",
+            "anxiety",
+            "direction",
+            "order"
+          ],
+          "contextos": [
+            "vida cotidiana",
+            "rutina diaria",
+            "trabajo",
+            "mañanas",
+            "noches",
+            "crisis personal",
+            "desarrollo personal",
+            "sociedad",
+            "proyecto de vida",
+            "daily routine",
+            "self-improvement"
+          ],
+          "verbos": [
+            "ordenar",
+            "dirigir",
+            "aprender",
+            "integrar",
+            "explorar",
+            "abrir",
+            "enfocar",
+            "recuperar",
+            "practicar",
+            "despertar",
+            "soltar",
+            "organizar",
+            "develar",
+            "entender",
+            "avanzar"
+          ]
+        },
+        "concept_tags": [
+          "dominio de la energía mental como primera puerta",
+          "dirección de vida significativa como antídoto al aburrimiento existencial",
+          "adquisición de habilidades relevantes para la plenitud psicológica",
+          "integración de las partes del ser envueltas en sombra",
+          "las cuatro puertas interiores del orden de la conciencia",
+          "orden interno como condición de la plenitud psicológica",
+          "recuperar el orden interno frente al nihilismo",
+          "conquista de la conciencia a través de cuatro etapas",
+          "sombra como territorio a integrar en la conciencia",
+          "método estructurado de cuatro puertas para el orden interior"
+        ],
+        "anti_patterns": [
+          "recetas médicas o tratamiento clínico de la ansiedad",
+          "diagnóstico psiquiátrico",
+          "finanzas personales o inversiones",
+          "recetas de cocina o gastronomía",
+          "fitness o rutinas de entrenamiento físico",
+          "relaciones de pareja como tema central",
+          "viajes y turismo",
+          "programación o tecnología",
+          "ficción narrativa o novela",
+          "resolución de problemas legales"
+        ],
+        "bloques": [
+          {
+            "index": 0,
+            "emoji_specific": "🫁"
+          },
+          {
+            "index": 1,
+            "emoji_specific": "🧭"
+          },
+          {
+            "index": 2,
+            "emoji_specific": "🗝️"
+          },
+          {
+            "index": 3,
+            "emoji_specific": "🌑"
+          }
+        ]
+      },
+      "_voice_judge_extended_verdicts": {
+        "es": {
+          "og_phrases": [
+            {
+              "category": "fuera",
+              "confidence": 0.72,
+              "reason": "La frase enuncia la moraleja o lección central del libro desde fuera, como resumen o reseña, en lugar de presentarse como escritura narrativa interna."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es un consejo en segunda persona escrito como voz autoral del libro, enseñando directamente al lector sin describir el libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.82,
+              "reason": "Es una pregunta directa al lector en voz autoral, como la que aparecería dentro de un libro de autoayuda; no describe ni comenta el libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase se formula como sentencia de voz autoral en primera escritura, como lo haría un narrador del libro, no como descripción externa de su contenido."
+            }
+          ],
+          "edition_blocks": [
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una instrucción directa en voz autoral, como si el autor hablara al lector dentro de la página, no una descripción del libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una pregunta directa al lector en voz autoral, como parte del contenido del libro, no una descripción de la obra desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una afirmación en voz autoral que parece escrita dentro del libro como enseñanza directa, no una descripción externa del texto."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una voz autoral en primera escritura, con tono introspectivo y poético, sin describir ni comentar el libro desde afuera."
+            }
+          ]
+        },
+        "en": {
+          "og_phrases": [
+            {
+              "category": "dentro",
+              "confidence": 0.72,
+              "reason": "La frase enuncia una verdad general en voz autoral, como si el autor la afirmara dentro del texto, no describe ni resume el libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una exhortación directa en segunda persona, como consejo que forma parte del contenido del libro, no una descripción externa de la obra."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.72,
+              "reason": "La frase es una pregunta directa al lector en segunda persona, como las que aparecen dentro de un libro de autoayuda o reflexión; no describe el libro desde afuera.</reasoning_effort>"
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una afirmación de voz autoral sobre la vida misma, no una descripción del libro ni de su contenido; suena como una página del texto."
+            }
+          ],
+          "edition_blocks": [
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase se dirige directamente al lector con voz de instrucción interna del texto, como parte del contenido del libro y no como descripción externa de él."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una pregunta directa al lector en voz autoral, como parte del texto mismo, no una descripción o comentario sobre el libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.72,
+              "reason": "La frase es una metáfora en voz directa que podría estar escrita dentro del libro como parte de su contenido, no describe el libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.82,
+              "reason": "La frase tiene voz autoral en segunda persona directa, reflexiva e interior; parece una línea del propio texto y no una descripción externa del libro."
+            }
+          ]
+        }
+      },
+      "_manual": true,
+      "_manual_generated_at": "2026-12-07T12:04:38.115Z",
+      "_slug": "las-cuatro-puertas",
+      "_edicion_numero": 123,
+      "_musica": {
+        "resuelto_el": "2026-12-07",
+        "juez": "claude-haiku-5-5",
+        "sinfonia": "Elegiría Valsa (Bebel) como profundizar por su calidez bossa; Isn't She Lovely no aporta al universo del libro.",
+        "candidatos": [
+          {
+            "id": "1249033654",
+            "cancion": "Valsa (Bebel)",
+            "artista": "Ithamara Koorax & Juarez Moreira",
+            "album": "Bim Bom (The Complete Joao Gilberto Songbook)",
+            "genero": "Latin",
+            "dur": 271,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d0/68/75/d068759c-e5e7-b6f0-bdd7-13bf772c3a3e/mzaf_4384432413165858605.plus.aac.p.m4a",
+            "link": "https://music.apple.com/us/album/valsa-bebel/1249033324?i=1249033654&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/e3/54/7f/e3547f03-9d67-3d6d-2461-b15b4a6cd61b/886446437378.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "profundizar",
+            "pie": "Bossa nova suave y bella, cálida pero sin el empuje que pide abrir un libro sobre el rumbo.",
+            "frase_eco": ""
+          },
+          {
+            "id": "79103806",
+            "cancion": "Pink Panther Theme",
+            "artista": "Laurence Juber",
+            "album": "Henry Mancini: Pink Guitar",
+            "genero": "Jazz",
+            "dur": 151,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1d/62/98/1d6298b8-bf3e-cb2a-d015-333d32a9bbab/mzaf_8148691424353270955.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/pink-panther-theme/79103835?i=79103806&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m08/d19/h20/mzi.swchyqtu.jpg/600x600bb.jpg",
+            "armonia": 7,
+            "rol": "aterrizar",
+            "pie": "Guitarra juguetona y elegante que asienta el ánimo con gracia; ligera, sin robar la atención.",
+            "frase_eco": ""
+          },
+          {
+            "id": "513860291",
+            "cancion": "Pink Panther (Arr. for Violin)",
+            "artista": "Vanessa-Mae, Nicholas Cleobury & New Belgian Chamber Orchestra",
+            "album": "Tchaikovsky - Bach - Kreisler - Paganini: Kids' Classics",
+            "genero": "Clásica",
+            "dur": 150,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/77/1b/4a771b75-f431-2b30-7a1a-191aa48e4989/mzaf_16268411959781834295.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/pink-panther-arr-for-violin/513860052?i=513860291&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/36/2e/57/362e57ce-38b3-ea3d-0412-8bc396096d83/Vanessa_Mae.jpg/600x600bb.jpg",
+            "armonia": 7,
+            "rol": "resonar",
+            "pie": "Versión de violín con chispa infantil; un eco luminoso y claro que pide sonreír mientras se lee.",
+            "frase_eco": ""
+          },
+          {
+            "id": "203304387",
+            "cancion": "Mrs. Robinson",
+            "artista": "Simon & Garfunkel",
+            "album": "Bookends",
+            "genero": "Cantautores",
+            "dur": 247,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/34/a1/dc34a184-84c0-fc47-712a-bb1ac83dec72/mzaf_4775604353249705315.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/mrs-robinson/203303421?i=203304387&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1c/3c/09/1c3c0934-8ae5-fc87-2647-e104057d41f4/074640952920.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "profundizar",
+            "pie": "Melancolía con puertas abiertas: suave, luminosa al final, sostiene la pausa sin invadirla.",
+            "frase_eco": ""
+          }
+        ]
+      },
+      "tienda_compra": {
+        "tienda": "casadelibro",
+        "url": "https://casadelibro.com.mx/productos/las-cuatro-puertas/",
+        "isbn": "9786075693750",
+        "revisado": "2026-11-14"
+      },
+      "_video": {
+        "resuelto_el": "2026-12-07",
+        "juez": "claude-haiku-5-5",
+        "sinfonia": "Elegiría \"Cómo superar tus miedos\" para aterrizar, \"Cómo alcanzar la plenitud psicológica\" para profundizar y \"Meditación guiada para dormir\" para resonar, porque juntos recorren la habilidad, la sombra y la quietud de la edición.",
+        "candidatos": [
+          {
+            "id": "7kciO6e_LAQ",
+            "titulo": "Cómo superar tus miedos, fortalecer tu mente y actuar con VALENTÍA | Vencer al dragón en s",
+            "canal": "Jorge Benito",
+            "dur": 514,
+            "armonia": 8,
+            "rol": "aterrizar",
+            "tipo": "autor_habla",
+            "relacion": "invita",
+            "idioma": "es",
+            "frase_eco": "🛡 ¿Qué habilidad estás afilando hoy para tu propio camino?",
+            "pie": "Benito narra un cuento propio sobre enfrentar al miedo en su propia guarida; eco directo de la idea de adquirir habilidades para avanzar."
+          },
+          {
+            "id": "mR6hC8OfAi0",
+            "titulo": "Cómo alcanzar la plenitud psicológica | El proceso de la INDIVIDUACIÓN de Carl G. Jung",
+            "canal": "Jorge Benito",
+            "dur": 672,
+            "armonia": 8,
+            "rol": "profundizar",
+            "tipo": "autor_habla",
+            "relacion": "invita",
+            "idioma": "es",
+            "frase_eco": "🕯 Lo que queda en sombra también forma parte de ti, y espera ser mirado.",
+            "pie": "Benito explica el proceso de individuación de Jung, el camino hacia la plenitud integrando la sombra; eco directo de la cuarta puerta."
+          },
+          {
+            "id": "yhwUevA_4kw",
+            "titulo": "Meditación guiada para DORMIR | Logra un sueño profundo y reconfortante en pocos minutos",
+            "canal": "Jorge Benito",
+            "dur": 1206,
+            "armonia": 5,
+            "rol": "resonar",
+            "tipo": "autor_habla",
+            "relacion": "acompana",
+            "idioma": "es",
+            "frase_eco": "🫁 Antes de cambiar nada, aquieta la mente y mira qué energía te queda hoy.",
+            "pie": "Meditación guiada de Benito para dormir; comparte con la edición el gesto de aquietar la mente, sin tratar el libro."
+          }
+        ]
+      },
+      "portada_app": {
+        "src": "https://app.triggui.com/portadas/las-cuatro-puertas.0d5c094adf.640.webp",
+        "srcset": "https://app.triggui.com/portadas/las-cuatro-puertas.0d5c094adf.640.webp 640w, https://app.triggui.com/portadas/las-cuatro-puertas.0d5c094adf.1280.webp 1280w",
+        "w": 1956,
+        "h": 3000,
+        "origen": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/d6/36/5e/d6365e07-f9fc-3b70-0e13-2220db0fde41/9786070794339.jpg/3000x3000bb.jpg",
+        "de": "87b8f8010d97",
+        "fecha": "2026-12-07"
+      }
+    },
+    {
       "titulo": "En pocas palabras",
       "autor": "Ben Guttmann",
       "tagline": "",
@@ -153,7 +1030,8 @@
             "claridad",
             "comunicación eficaz"
           ],
-          "authorial_voice_notes": "Guttmann escribe como consultor de marketing con oficio, directo y práctico. Su voz es pedagógica pero no académica: plantea preguntas simples, usa paradojas cortas (la simplicidad es difícil) y construye su argumento con ejemplos de comunicadores eficaces. Tono seguro, sin grandilocuencia, orientado a que el lector aplique el método de inmediato."
+          "authorial_voice_notes": "Guttmann escribe como consultor de marketing con oficio, directo y práctico. Su voz es pedagógica pero no académica: plantea preguntas simples, usa paradojas cortas (la simplicidad es difícil) y construye su argumento con ejemplos de comunicadores eficaces. Tono seguro, sin grandilocuencia, orientado a que el lector aplique el método de inmediato.",
+          "authorial_voice_notes_en": "Guttmann writes as a seasoned marketing consultant: direct and practical. His voice is pedagogical but not academic. He asks simple questions, uses short paradoxes (simplicity is hard), and builds his argument with examples of effective communicators. The tone is confident, without grandiloquence, aimed at getting the reader to apply the method right away."
         },
         "og_phrases_es": [
           {
@@ -898,7 +1776,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🔍 Quita una palabra del mensaje y mira qué se pierde.",
-            "pie": "Guttmann habla de por qué la comunicación clara incomoda y de su libro sobre diseñar mensajes que se entienden a la primera."
+            "pie": "Guttmann habla de por qué la comunicación clara incomoda y de su libro sobre diseñar mensajes que se entienden a la primera.",
+            "pie_en": "Guttmann talks about why clear communication makes people uncomfortable and about his book on designing messages that are understood on the first try."
           },
           {
             "id": "RYUocdp4gzg",
@@ -911,7 +1790,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🧭 Nuestro cerebro se complica solo; por eso lo simple cuesta.",
-            "pie": "Guttmann explica cómo diseñar mensajes claros y conectar con la audiencia, sin depender de eslóganes llamativos."
+            "pie": "Guttmann explica cómo diseñar mensajes claros y conectar con la audiencia, sin depender de eslóganes llamativos.",
+            "pie_en": "Guttmann explains how to design clear messages and connect with the audience, without relying on flashy slogans."
           },
           {
             "id": "F7OyUyZQdtk",
@@ -924,7 +1804,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "💠 ¿Cuántas palabras de más le estás dando a tu mensaje?",
-            "pie": "Entrevista al autor sobre mensajes que eliminan fricción y empujan a la acción, con cinco criterios para diseñarlos."
+            "pie": "Entrevista al autor sobre mensajes que eliminan fricción y empujan a la acción, con cinco criterios para diseñarlos.",
+            "pie_en": "Interview with the author about messages that remove friction and push people to act, with five criteria for designing them."
           }
         ]
       },
@@ -66705,7 +67586,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
+      "_audit_timestamp": "2026-12-07T12:04:41.825Z",
       "_musica": {
         "resuelto_el": "2026-08-31",
         "juez": "gpt-4o-mini",
@@ -71659,7 +72540,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
+      "_audit_timestamp": "2026-12-07T12:04:41.825Z",
       "_musica": {
         "resuelto_el": "2026-09-19",
         "juez": "gpt-4o-mini+completar",
@@ -74932,7 +75813,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
+      "_audit_timestamp": "2026-12-07T12:04:41.825Z",
       "_musica": {
         "resuelto_el": "2026-09-19",
         "juez": "gpt-4o-mini+rescate+completar",
@@ -88131,7 +89012,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
+      "_audit_timestamp": "2026-12-07T12:04:41.825Z",
       "_musica": {
         "resuelto_el": "2026-08-31",
         "juez": "gpt-4o-mini",
@@ -108103,7 +108984,7 @@
         }
       },
       "_musica": {
-        "resuelto_el": "2026-11-07",
+        "resuelto_el": "2026-12-07",
         "juez": "gpt-4o-mini+completar",
         "sinfonia": "Elegiría esta pieza por su capacidad de profundizar en la reflexión, acompañando el viaje de transformación del lector.",
         "candidatos": [
@@ -108136,6 +109017,51 @@
             "rol": "abrir",
             "pie": "La Primavera de Vivaldi despierta brío y luz; el arranque perfecto para reconocer el potencial que ya tienes.",
             "frase_eco": "El primer paso hacia el cambio es reconocer tu potencial."
+          },
+          {
+            "id": "6802264437",
+            "cancion": "Summer",
+            "artista": "Marshmello",
+            "album": "Joytime",
+            "genero": "Electrónica",
+            "dur": 233,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/89/fb/e189fb73-25d0-78b1-63c6-4b224479531a/mzaf_10432777350372879206.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/summer/6802264072?i=6802264437&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/96/39/ab96394c-de76-c250-b9f5-644505c5bfa8/859716236469_Cover.jpg/600x600bb.jpg",
+            "armonia": 8,
+            "rol": "abrir",
+            "pie": "Pulso electrónico luminoso que despierta brío para abrir el libro; eco directo de la invitación a escribir la propia historia.",
+            "frase_eco": "🕊 ¿Qué historia cuenta tu vida hoy?"
+          },
+          {
+            "id": "1629189042",
+            "cancion": "Atlanta Kaira",
+            "artista": "Taj Mahal & Toumani Diabate",
+            "album": "Kulanjan",
+            "genero": "Jazz",
+            "dur": 299,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/43/03/95430367-d4a0-a8a7-3bb1-6a44fc028fe0/mzaf_2577431476764967508.plus.aac.p.m4a",
+            "link": "https://music.apple.com/us/album/atlanta-kaira/1629188882?i=1629189042&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/51/7b/86517be1-bec0-8a23-d103-93c88760f48a/0031257144469.png/600x600bb.jpg",
+            "armonia": 7,
+            "rol": "resonar",
+            "pie": "Jazz de kora y blues con calidez luminosa; cabe en el clima creativo y acompaña sin pedir atención.",
+            "frase_eco": ""
+          },
+          {
+            "id": "693524535",
+            "cancion": "Swara-Kakali (Based On Raga Tilang)",
+            "artista": "Yehudi Menuhin & Ravi Shankar",
+            "album": "The Very Best of Ravi Shankar (Remastered)",
+            "genero": "Música clásica de la India",
+            "dur": 530,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/ac/86/dcac8663-66ce-bdb6-ad86-4f8df1ac952a/mzaf_6017219852130507330.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/swara-kakali-based-on-raga-tilang/693524163?i=693524535&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dd/a0/89/dda08923-708f-ddff-01c7-de54458659cf/dj.jrtcpbwi.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "profundizar",
+            "pie": "Raga de sitar y violín de contemplación amplia; sostiene una lectura reflexiva sin subir el pulso del libro.",
+            "frase_eco": ""
           }
         ]
       },
@@ -135898,7 +136824,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
+      "_audit_timestamp": "2026-12-07T12:04:41.825Z",
       "_musica": {
         "resuelto_el": "2026-11-19",
         "juez": "pool-emergencia+completar",
@@ -144082,7 +145008,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
+      "_audit_timestamp": "2026-12-07T12:04:41.825Z",
       "_musica": {
         "resuelto_el": "2026-11-19",
         "juez": "gpt-4o-mini+completar",
@@ -151399,7 +152325,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-03T12:06:15.352Z",
+      "_audit_timestamp": "2026-12-07T12:04:41.825Z",
       "_musica": {
         "resuelto_el": "2026-11-23",
         "juez": "pool-emergencia+completar",
@@ -153123,9 +154049,9 @@
     }
   ],
   "meta": {
-    "next_edition_number": 123,
-    "total": 184,
-    "last_audit": "2026-12-03T12:06:15.352Z",
+    "next_edition_number": 124,
+    "total": 185,
+    "last_audit": "2026-12-07T12:04:41.825Z",
     "healing_rotation_idx": 56,
     "last_healing_book": "Wu Wei. La vía del no actuar o cómo seguir el ritmo natural de la vida",
     "last_healing_timestamp": "2026-10-25T19:20:52.219Z"
