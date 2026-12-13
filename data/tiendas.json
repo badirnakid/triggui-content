@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-10T12:06:26.548Z",
+ "generado": "2026-12-13T22:41:23.639Z",
  "regla": "En México, «Comprar» lleva a Casa del Libro si tiene el libro físico con existencias; si no, a Gandhi; si ninguna, a la búsqueda de Gandhi por título (Badir, 2 y 14 de noviembre de 2026, B417).",
  "fuentes": {
   "contenido.json": 179,
@@ -10,13 +10,13 @@
   "libros_master_kids.csv": 342
  },
  "resumen": {
-  "ninguna": 701,
-  "gandhi": 160,
-  "casadelibro": 338,
+  "ninguna": 710,
+  "gandhi": 162,
+  "casadelibro": 341,
   "motivos": {
-   "agotado": 307,
-   "sin_coincidencia": 386,
-   "autor_desconocido": 8
+   "agotado": 309,
+   "sin_coincidencia": 392,
+   "autor_desconocido": 9
   }
  },
  "libros": {
@@ -1565,6 +1565,21 @@
     "libros_master_kids.csv"
    ]
   },
+  "blancanieves y los siete enanitos__hermanos grimm": {
+   "titulo": "Blancanieves y los siete enanitos",
+   "autor": "Hermanos Grimm",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": null,
+   "motivo": "sin_coincidencia",
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
+   ]
+  },
   "blancanieves y los siete enanitos__the brothers grimm": {
    "titulo": "Blancanieves y los Siete Enanitos",
    "autor": "The Brothers Grimm",
@@ -2655,6 +2670,32 @@
    "fuentes": [
     "contenido_kids.json",
     "libros_master_kids.csv"
+   ]
+  },
+  "clifford, el gran perro rojo__norman bridwell": {
+   "titulo": "Clifford, el gran perro rojo",
+   "autor": "Norman Bridwell",
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/clifford-el-gran-perro-rojo-9788412480603/p",
+   "isbn": "9788412480603",
+   "idioma": "Español",
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "Clifford el gran perro rojo",
+    "autores": [
+     "Norman Bridwell"
+    ],
+    "url": "https://www.gandhi.com.mx/clifford-el-gran-perro-rojo-9788412480603/p",
+    "isbn": "9788412480603",
+    "idioma": "Español",
+    "tipo": "Tapa dura",
+    "disponible": true,
+    "precio": 348
+   },
+   "motivo": null,
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
    ]
   },
   "clockwork: design your business to run itself__mike michalowicz": {
@@ -7218,6 +7259,37 @@
     "libros_master_kids.csv"
    ]
   },
+  "el gato ensombrerado__dr. seuss": {
+   "titulo": "El gato ensombrerado",
+   "autor": "Dr. Seuss",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/el-gato-ensombrerado-ha-regresado/",
+   "isbn": "9781984831033",
+   "idioma": "Español",
+   "casadelibro": {
+    "nombre": "El Gato ensombrerado ha regresado",
+    "url": "https://casadelibro.com.mx/productos/el-gato-ensombrerado-ha-regresado/",
+    "isbn": "9781984831033",
+    "disponible": true
+   },
+   "gandhi": {
+    "nombre": "El Gato Ensombrerado (The Cat In the Hat Spanish Edition)",
+    "autores": [
+     "Dr. Seuss"
+    ],
+    "url": "https://www.gandhi.com.mx/el-gato-ensombrerado--the-cat-in-the-hat-spanish-edition--9780553509793/p",
+    "isbn": "9780553509793",
+    "idioma": "Español",
+    "tipo": "Tapa blanda",
+    "disponible": true,
+    "precio": 229
+   },
+   "motivo": null,
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
+   ]
+  },
   "el gato que amaba los libros__sosuke natsukawa": {
    "titulo": "El gato que amaba los libros",
    "autor": "Sosuke Natsukawa",
@@ -10257,6 +10329,21 @@
     "libros_master_kids.csv"
    ]
   },
+  "el ruiseñor del emperador__hans christian andersen": {
+   "titulo": "El ruiseñor del emperador",
+   "autor": "Hans Christian Andersen",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": null,
+   "motivo": "sin_coincidencia",
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
+   ]
+  },
   "el ruiseñor y la rosa__oscar wilde": {
    "titulo": "El ruiseñor y la rosa",
    "autor": "Oscar Wilde",
@@ -12163,6 +12250,21 @@
    "fuentes": [
     "contenido_kids.json",
     "libros_master_kids.csv"
+   ]
+  },
+  "fantástico sr. fox__roald dahl": {
+   "titulo": "Fantástico Sr. Fox",
+   "autor": "Roald Dahl",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": null,
+   "motivo": "sin_coincidencia",
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
    ]
   },
   "finance for non-financial managers__gene siciliano": {
@@ -14487,6 +14589,21 @@
     "libros_master_kids.csv"
    ]
   },
+  "jorge el curioso__h. a. rey": {
+   "titulo": "Jorge el curioso",
+   "autor": "H. A. Rey",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": null,
+   "motivo": "sin_coincidencia",
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
+   ]
+  },
   "juan salvador gaviota / ilusiones__richard bach": {
    "titulo": "Juan Salvador Gaviota / Ilusiones",
    "autor": "Richard Bach",
@@ -14547,6 +14664,21 @@
    "fuentes": [
     "contenido_kids.json",
     "libros_master_kids.csv"
+   ]
+  },
+  "junie b. jones__barbara park": {
+   "titulo": "Junie B. Jones",
+   "autor": "Barbara Park",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": null,
+   "motivo": "sin_coincidencia",
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
    ]
   },
   "juntos: el poder de la conexión humana__vivek h. murthy": {
@@ -14958,6 +15090,21 @@
    "revisado": "2026-11-14",
    "fuentes": [
     "libros_master_kids.csv"
+   ]
+  },
+  "la casa del árbol mágico__mary pope osborne": {
+   "titulo": "La casa del árbol mágico",
+   "autor": "Mary Pope Osborne",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": null,
+   "motivo": "sin_coincidencia",
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
    ]
   },
   "la casa del árbol piratas al atardecer__mary pope osborne": {
@@ -16385,6 +16532,32 @@
    "revisado": "2026-11-14",
    "fuentes": [
     "libros_master_kids.csv"
+   ]
+  },
+  "la pequeña locomotora que sí pudo__watty piper": {
+   "titulo": "La pequeña locomotora que sí pudo",
+   "autor": "Watty Piper",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "LA PEQUENA LOCOMOTORA QUE SI PUDO = THE LITTLE ENGINE THAT COULD",
+    "autores": [
+     "Watty Piper"
+    ],
+    "url": "https://www.gandhi.com.mx/la-pequena-locomotora-que-si-pudo---the-little-engine-that-could-9780448451091/p",
+    "isbn": "9780448451091",
+    "idioma": "Inglés",
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
    ]
   },
   "la pequeña oruga glotona__eric carle": {
@@ -21180,6 +21353,37 @@
     "libros_master.csv"
    ]
   },
+  "orejas de mariposa__luisa aguilar": {
+   "titulo": "Orejas de mariposa",
+   "autor": "Luisa Aguilar",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/orejas-de-mariposa/",
+   "isbn": "9788496388727",
+   "idioma": "Español",
+   "casadelibro": {
+    "nombre": "OREJAS DE MARIPOSA",
+    "url": "https://casadelibro.com.mx/productos/orejas-de-mariposa/",
+    "isbn": "9788496388727",
+    "disponible": true
+   },
+   "gandhi": {
+    "nombre": "OREJAS DE MARIPOSA",
+    "autores": [
+     "Luisa Aguilar"
+    ],
+    "url": "https://www.gandhi.com.mx/orejas-de-mariposa-9788496388727/p",
+    "isbn": "9788496388727",
+    "idioma": "Español",
+    "tipo": "Tapa dura",
+    "disponible": true,
+    "precio": 261
+   },
+   "motivo": null,
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "detonacion"
+   ]
+  },
   "originals: how non-conformists move the world__adam m. grant": {
    "titulo": "Originals: How Non-Conformists Move the World",
    "autor": "Adam M. Grant",
@@ -23052,6 +23256,21 @@
     "libros_master_kids.csv"
    ]
   },
+  "ricitos de oro y los tres osos__anónimo": {
+   "titulo": "Ricitos de Oro y los tres osos",
+   "autor": "Anónimo",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": null,
+   "motivo": "autor_desconocido",
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
+   ]
+  },
   "robin hood__disney books": {
    "titulo": "Robin Hood",
    "autor": "Disney Books",
@@ -23751,6 +23970,32 @@
     "contenido_kids.json",
     "ediciones_publicadas",
     "libros_master_kids.csv"
+   ]
+  },
+  "si le das una galletita a un ratón__laura numeroff": {
+   "titulo": "Si le das una galletita a un ratón",
+   "autor": "Laura Numeroff",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "SI LE DAS UNA GALLETITA A UN RATON",
+    "autores": [
+     "Laura Joffe Numeroff"
+    ],
+    "url": "https://www.gandhi.com.mx/si-le-das-una-galletita-a-un-raton-9780060254384/p",
+    "isbn": "9780060254384",
+    "idioma": "Inglés",
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": 380
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
    ]
   },
   "si lo crees lo creas__brian tracy": {
@@ -28470,6 +28715,32 @@
     "libros_master.csv"
    ]
   },
+  "¡horton escucha a quién!__dr. seuss": {
+   "titulo": "¡Horton escucha a Quién!",
+   "autor": "Dr. Seuss",
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/horton-escucha-a-quien--9781984831347/p",
+   "isbn": "9781984831347",
+   "idioma": "Español",
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "Horton escucha a Quien!",
+    "autores": [
+     "Dr. Seuss"
+    ],
+    "url": "https://www.gandhi.com.mx/horton-escucha-a-quien--9781984831347/p",
+    "isbn": "9781984831347",
+    "idioma": "Español",
+    "tipo": "Tapa blanda",
+    "disponible": true,
+    "precio": 369
+   },
+   "motivo": null,
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
+   ]
+  },
   "¡me vale madres! reloaded__prem dayal": {
    "titulo": "¡Me vale madres! Reloaded",
    "autor": "Prem Dayal",
@@ -28598,6 +28869,37 @@
    "revisado": "2026-11-14",
    "fuentes": [
     "libros_master.csv"
+   ]
+  },
+  "¿a qué sabe la luna?__michael grejniec": {
+   "titulo": "¿A qué sabe la luna?",
+   "autor": "Michael Grejniec",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/a-que-sabe-la-luna/",
+   "isbn": "9788484645641",
+   "idioma": "Español",
+   "casadelibro": {
+    "nombre": "¿A QUE SABE LA LUNA?",
+    "url": "https://casadelibro.com.mx/productos/a-que-sabe-la-luna/",
+    "isbn": "9788484645641",
+    "disponible": true
+   },
+   "gandhi": {
+    "nombre": "¿A QUE SABE LA LUNA?",
+    "autores": [
+     "Michael Grejniec"
+    ],
+    "url": "https://www.gandhi.com.mx/¿a-que-sabe-la-luna--9788484645641/p",
+    "isbn": "9788484645641",
+    "idioma": "Español",
+    "tipo": "Tapa dura",
+    "disponible": true,
+    "precio": 348
+   },
+   "motivo": null,
+   "revisado": "2026-12-13",
+   "fuentes": [
+    "contenido_kids.json"
    ]
   },
   "¿demasiado inteligente para ser feliz?__jeanne siaud-facchin": {
