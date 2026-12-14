@@ -21,6 +21,7 @@
             "rol",
             "frase_eco",
             "pie",
+            "reserva",
             "descartar",
             "motivo_descarte",
             "cantada",
@@ -50,7 +51,11 @@
             },
             "pie": {
               "type": "string",
-              "description": "Una línea sobria en español, ≤140, sin emojis."
+              "description": "Público: lo lee la persona junto a la pieza. Una línea sobria en español, ≤140, sin emojis, que dice solo lo que la pieza da; nunca una reserva."
+            },
+            "reserva": {
+              "type": "string",
+              "description": "Interna, nunca se publica: tu duda sobre la pieza (qué le falta, por qué no cabe exacto). Vacía si no hay."
             },
             "descartar": {
               "type": "boolean"

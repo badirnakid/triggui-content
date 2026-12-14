@@ -12,7 +12,7 @@
         "items": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["id", "armonia", "rol", "tipo", "relacion", "idioma", "frase_eco", "pie", "descartar", "motivo_descarte"],
+          "required": ["id", "armonia", "rol", "tipo", "relacion", "idioma", "frase_eco", "pie", "reserva", "descartar", "motivo_descarte"],
           "properties": {
             "id": { "type": "string", "description": "El id de YouTube tal cual se recibió (11 caracteres)." },
             "armonia": { "type": "integer", "description": "Entero de 0 a 10 según las anclas del prompt." },
@@ -21,7 +21,8 @@
             "relacion": { "type": "string", "enum": ["invita", "acompana", "sustituye"] },
             "idioma": { "type": "string", "enum": ["es", "en", "otro"] },
             "frase_eco": { "type": "string", "description": "La frase de la edición con la que más resuena, copiada tal cual, o cadena vacía si no resuena con ninguna en particular." },
-            "pie": { "type": "string", "description": "Pie de video: una línea sobria y específica en español, máximo 140 caracteres, sin emojis." },
+            "pie": { "type": "string", "description": "Público: pie de video, una línea sobria y específica en español, máximo 140 caracteres, sin emojis, que dice lo que el video sí contiene; nunca una reserva." },
+            "reserva": { "type": "string", "description": "Interna, nunca se publica: tu duda sobre el video (qué le falta, por qué no cabe exacto). Vacía si no hay." },
             "descartar": { "type": "boolean" },
             "motivo_descarte": { "type": "string", "description": "Vacío si descartar es false; si es true, una razón corta." }
           }

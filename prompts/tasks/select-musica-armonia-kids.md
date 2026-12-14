@@ -44,6 +44,9 @@ abrir · despierta y da brío / profundizar · sostiene con calidez / aterrizar 
 
 Una línea sobria en español (≤140, sin emojis, sin copy motivacional): qué eco hace la pieza con el cuento o su valor, como lo diría quien conoce el cuento y esa música. Ejemplo que sirve: "El Carnaval de Saint-Saëns hace desfilar a los animales del cuento; el papá sonríe antes que el niño."
 
+El pie es público: el adulto lo lee junto a la pieza. Dice solo lo que la pieza da, en positivo y con verdad; nunca lo que le falta. Sin «aunque», «pero», «carece», «no logra», «le falta», y sin comparar con otras piezas o versiones. Tu duda va en `reserva`, que nunca se publica, y en la `armonia`: si no hay nada bueno y cierto que decir de la pieza, baja la nota, no el pie.
+Ejemplo que no sirve: "La Danza del Hada de Azúcar es encantadora, pero su ritmo puede distraer de la lectura."
+
 ---
 
 ## Sensores de hecho (no de juicio)
@@ -57,4 +60,4 @@ Marca `descartar: true` solo si: fantasma (karaoke/tributo/cover suplantador), e
 
 ## Salida
 
-JSON exacto según el esquema: un veredicto por CADA pieza, `id` tal cual, mismo orden, con `cantada` y `pelea_lectura`; más `sinfonia` (≤200) nombrando las piezas por título corto.
+JSON exacto según el esquema: un veredicto por CADA pieza, `id` tal cual, mismo orden, con `cantada`, `pelea_lectura` y `reserva` (vacía si no hay); más `sinfonia` (≤200) nombrando las piezas por título corto.
