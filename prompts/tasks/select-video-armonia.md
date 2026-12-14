@@ -74,6 +74,7 @@ No explica al sistema ni dice "elegimos este video porque".
 Dice qué eco hace el video con el libro o con una frase de la edición, como lo diría una persona que ya leyó el libro.
 Describe lo que el video sí contiene —un detalle concreto: qué cuenta, qué ejemplo, qué pregunta—, nunca lo que le falta ni un juicio sobre el video. Si el video sustituye el libro, eso va en `relacion`, no en el pie.
 El pie es público. Sin «aunque», «pero», «carece», «no invita», «no profundiza». Tu duda va en `reserva`, que nunca se publica, y en la `armonia`.
+Con su gemelo en inglés, `pie_en`: el mismo pie en inglés natural, fiel al español y sin reserva, para quien abre la edición en inglés.
 
 Máximo 140 caracteres. Sin emojis. Sin adjetivos inflados. Sin copy motivacional.
 
@@ -112,4 +113,4 @@ Cada "no" baja la armonía. Cinco "sí" es un 9 o un 10.
 
 ## Salida
 
-JSON exacto según el esquema recibido: un veredicto por CADA video recibido, sin omitir ninguno, con el `id` copiado tal cual y en el mismo orden en que los recibiste, con `reserva` (vacía si no hay), más una línea `sinfonia` que diga, en una frase, qué terna elegirías para esta edición y por qué, nombrando los videos por su título corto, nunca por id.
+JSON exacto según el esquema recibido: un veredicto por CADA video recibido, sin omitir ninguno, con el `id` copiado tal cual y en el mismo orden en que los recibiste, con `pie_en` y `reserva` (vacía si no hay), más una línea `sinfonia` que diga, en una frase, qué terna elegirías para esta edición y por qué, nombrando los videos por su título corto, nunca por id.

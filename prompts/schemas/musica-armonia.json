@@ -21,6 +21,7 @@
             "rol",
             "frase_eco",
             "pie",
+            "pie_en",
             "reserva",
             "descartar",
             "motivo_descarte",
@@ -52,6 +53,10 @@
             "pie": {
               "type": "string",
               "description": "Público: lo lee la persona junto a la pieza. Una línea sobria en español, ≤140, sin emojis, que dice solo lo que la pieza da; nunca una reserva."
+            },
+            "pie_en": {
+              "type": "string",
+              "description": "Público: el mismo pie en inglés natural, fiel al español, sin emojis y sin reserva; lo lee quien abre la edición en inglés."
             },
             "reserva": {
               "type": "string",

@@ -52,7 +52,9 @@ Una línea sobria y específica en español (≤140 caracteres, sin emojis, sin 
 
 El pie es público: la persona lo lee junto a la pieza. Dice solo lo que la pieza da, en positivo y con verdad; nunca lo que le falta. Sin «aunque», «pero», «carece», «no logra», «le falta», y sin comparar con otras piezas o versiones («más viva que…», «otra versión de…»). Tu duda va en `reserva`, que nunca se publica, y en la `armonia`: si no hay nada bueno y cierto que decir de la pieza, baja la nota, no el pie.
 
-Pie que sirve: "Bach sereno y ordenado; acompaña la reflexión."
+Con su gemelo en inglés, `pie_en`: el mismo pie en inglés natural, fiel al español y sin reserva, para quien abre la edición en inglés.
+
+Pie que sirve: "Bach sereno y ordenado; acompaña la reflexión." · `pie_en`: "Serene, orderly Bach; it keeps reflection company."
 Pie que no sirve: "Bach sereno y ordenado; acompaña la reflexión sin subir mucho el ánimo."
 
 ---
@@ -68,4 +70,4 @@ Marca `descartar: true` solo si: fantasma (karaoke/tributo/cover suplantador), e
 
 ## Salida
 
-JSON exacto según el esquema: un veredicto por CADA pieza, `id` tal cual, mismo orden, con `cantada`, `pelea_lectura` y `reserva` (vacía si no hay); más `sinfonia` (≤200) nombrando las piezas por título corto.
+JSON exacto según el esquema: un veredicto por CADA pieza, `id` tal cual, mismo orden, con `pie_en`, `cantada`, `pelea_lectura` y `reserva` (vacía si no hay); más `sinfonia` (≤200) nombrando las piezas por título corto.
