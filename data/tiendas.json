@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-13T23:28:56.689Z",
+ "generado": "2026-12-16T22:26:44.639Z",
  "regla": "En México, «Comprar» lleva a Casa del Libro si tiene el libro físico con existencias; si no, a Gandhi; si ninguna, a la búsqueda de Gandhi por título (Badir, 2 y 14 de noviembre de 2026, B417).",
  "fuentes": {
   "contenido.json": 179,
@@ -11,7 +11,7 @@
  },
  "resumen": {
   "ninguna": 710,
-  "gandhi": 162,
+  "gandhi": 163,
   "casadelibro": 341,
   "motivos": {
    "agotado": 309,
@@ -10213,6 +10213,37 @@
    "revisado": "2026-11-14",
    "fuentes": [
     "ediciones_publicadas"
+   ]
+  },
+  "el pájaro del alma - 1. edición__michal snunit": {
+   "titulo": "El pájaro del alma - 1. edición",
+   "autor": "Michal Snunit",
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/el-pajaro-del-alma-9789681640590/p",
+   "isbn": "9789681640590",
+   "idioma": "Español",
+   "casadelibro": {
+    "nombre": "EL PAJARO DEL ALMA",
+    "url": "https://casadelibro.com.mx/productos/el-pajaro-del-alma/",
+    "isbn": "9789681640590",
+    "disponible": false
+   },
+   "gandhi": {
+    "nombre": "EL PAJARO DEL ALMA",
+    "autores": [
+     "Mijal Snuit"
+    ],
+    "url": "https://www.gandhi.com.mx/el-pajaro-del-alma-9789681640590/p",
+    "isbn": "9789681640590",
+    "idioma": "Español",
+    "tipo": "Tapa dura",
+    "disponible": true,
+    "precio": 179
+   },
+   "motivo": null,
+   "revisado": "2026-12-16",
+   "fuentes": [
+    "detonacion"
    ]
   },
   "el reino del dragón de oro__isabel allende": {
