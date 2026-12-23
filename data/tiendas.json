@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-20T23:29:33.048Z",
+ "generado": "2026-12-23T22:26:53.045Z",
  "regla": "En México, «Comprar» lleva a Casa del Libro si tiene el libro físico con existencias; si no, a Gandhi; si ninguna, a la búsqueda de Gandhi por título (Badir, 2 y 14 de noviembre de 2026, B417).",
  "fuentes": {
   "contenido.json": 179,
@@ -12,7 +12,7 @@
  "resumen": {
   "ninguna": 710,
   "gandhi": 163,
-  "casadelibro": 341,
+  "casadelibro": 342,
   "motivos": {
    "agotado": 309,
    "sin_coincidencia": 392,
@@ -10249,6 +10249,37 @@
     "detonacion"
    ]
   },
+  "el pájaro del alma__michal snunit": {
+   "titulo": "El pájaro del alma",
+   "autor": "Michal Snunit",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/el-pajaro-del-alma/",
+   "isbn": "9789681640590",
+   "idioma": null,
+   "casadelibro": {
+    "nombre": "EL PAJARO DEL ALMA",
+    "url": "https://casadelibro.com.mx/productos/el-pajaro-del-alma/",
+    "isbn": "9789681640590",
+    "disponible": true
+   },
+   "gandhi": {
+    "nombre": "EL PAJARO DEL ALMA",
+    "autores": [
+     "Mijal Snuit"
+    ],
+    "url": "https://www.gandhi.com.mx/el-pajaro-del-alma-9789681640590/p",
+    "isbn": "9789681640590",
+    "idioma": null,
+    "tipo": "Tapa dura",
+    "disponible": true,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-23",
+   "fuentes": [
+    "contenido_kids.json"
+   ]
+  },
   "el reino del dragón de oro__isabel allende": {
    "titulo": "El reino del dragón de oro",
    "autor": "Isabel Allende",
@@ -11044,7 +11075,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-viento-en-los-sauces/",
    "isbn": "9788414036693",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El viento en los sauces",
     "url": "https://casadelibro.com.mx/productos/el-viento-en-los-sauces/",
@@ -11052,21 +11083,22 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "El Viento en los Sauces: Una Aventura Inolvidable en la Campiña Inglesa",
+    "nombre": "El viento en los sauces",
     "autores": [
      "Kenneth Grahame"
     ],
-    "url": "https://www.gandhi.com.mx/el-viento-en-los-sauces-9788414036693/p",
+    "url": "https://www.gandhi.com.mx/el-viento-en-los-sauces-3/p",
     "isbn": "9788414036693",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 675
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-23",
    "fuentes": [
-    "libros_master_kids.csv"
+    "libros_master_kids.csv",
+    "detonacion"
    ]
   },
   "el vuelo del ave kenix__federico perez castillo": {

@@ -1,6 +1,990 @@
 {
   "libros": [
     {
+      "titulo": "El viento en los sauces",
+      "autor": "Kenneth Grahame",
+      "tagline": "",
+      "portada": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/8a/84/c7/8a84c780-d098-3e3f-a520-19f38c18f9b9/cover.jpeg/3000x3000bb.jpg",
+      "portada_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/8a/84/c7/8a84c780-d098-3e3f-a520-19f38c18f9b9/cover.jpeg/3000x3000bb.jpg",
+      "isbn": "",
+      "titulo_es": "El viento en los sauces",
+      "titulo_en": "The Wind in the Willows",
+      "idioma_original": "en",
+      "dimension": "Conexion",
+      "punto": "Activo",
+      "palabras": [
+        "hogar",
+        "amistad",
+        "aventura",
+        "miedo"
+      ],
+      "palabras_en": [
+        "home",
+        "friendship",
+        "adventure",
+        "fear"
+      ],
+      "frases": [
+        "💡 Una casa con la lámpara encendida espera al que vuelve de andar.",
+        "🎧 ¿Quién te espera en la orilla cuando vuelves cansado de andar por el mundo?",
+        "🗺 Al otro lado de la orilla siempre hay algo que asusta, y aun así se cruza.",
+        "🧘 Respira despacio, mira el agua un minuto y deja que el miedo se quede al otro lado."
+      ],
+      "frases_en": [
+        "💡 The lamp was still lit in the window, as if the house had never been left.",
+        "🎧 Sit by the water for one minute and just listen to it talk.",
+        "🗺 Who has ever gone past the bend and come home quite the same?",
+        "🌌 Fear keeps to the far bank, where we need not go today."
+      ],
+      "frases_og": [
+        "🌿 El peligro siempre queda al otro lado de la orilla.",
+        "🧭 Sal a la orilla y mira el río un rato sin prisa.",
+        "🔍 ¿Quién te espera en casa cuando sales a lo desconocido?",
+        "💠 Afuera hay mucho mundo; adentro, una lámpara encendida."
+      ],
+      "frases_og_en": [
+        "🌿 The river keeps its own quiet, even when the world is loud.",
+        "🧭 Sit down by the water and let the afternoon go slow.",
+        "🔍 Why do we ever leave a home that waits so patiently?",
+        "💠 Home is the lamp we carry back, even from the farthest bank."
+      ],
+      "colores": [
+        "#F1BB7E",
+        "#E86130",
+        "#AE8F13",
+        "#650E0B"
+      ],
+      "textColors": [
+        "#000000",
+        "#FFFFFF",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "fondo": "#D3D1CF",
+      "tarjeta": {
+        "titulo": "El hogar que se defiende y se extraña",
+        "parrafoTop": "Nada se extraña tanto como la casa cuando uno la deja atrás para ir a lo desconocido. Mientras uno anda por el Bosque Salvaje o se asoma al Ancho Mundo, la puerta queda cerrada y la lámpara encendida en la orilla. [H]Y uno siempre vuelve a buscarla.[/H]",
+        "subtitulo": "¿Qué parte de tu casa te espera cuando vuelves de salir?",
+        "parrafoBot": "Quien tiene un refugio puede salir al mundo sin perder el camino, porque sabe a dónde volver. [H]Abre el libro en cualquier página, ahora mismo.[/H]",
+        "style": {
+          "accent": "#E28112",
+          "paper": "#D3D1CF",
+          "ink": "#1C1A17",
+          "border": "#7F7D7C"
+        }
+      },
+      "tarjeta_base": {
+        "titulo": "El hogar que se defiende y se extraña",
+        "parrafoTop": "Nada se extraña tanto como la casa cuando uno la deja atrás para ir a lo desconocido. Mientras uno anda por el Bosque Salvaje o se asoma al Ancho Mundo, la puerta queda cerrada y la lámpara encendida en la orilla. [H]Y uno siempre vuelve a buscarla.[/H]",
+        "subtitulo": "¿Qué parte de tu casa te espera cuando vuelves de salir?",
+        "parrafoBot": "Quien tiene un refugio puede salir al mundo sin perder el camino, porque sabe a dónde volver. [H]Abre el libro en cualquier página, ahora mismo.[/H]",
+        "style": {
+          "accent": "#E28112",
+          "paper": "#D3D1CF",
+          "ink": "#1C1A17",
+          "border": "#7F7D7C"
+        }
+      },
+      "tarjeta_presentacion": {
+        "titulo": "El hogar que se defiende y se extraña",
+        "parrafoTop": "Nada se extraña tanto como la casa cuando uno la deja atrás para ir a lo desconocido. Mientras uno anda por el Bosque Salvaje o se asoma al Ancho Mundo, la puerta queda cerrada y la lámpara encendida en la orilla. [H]Y uno siempre vuelve a buscarla.[/H]",
+        "subtitulo": "¿Qué parte de tu casa te espera cuando vuelves de salir?",
+        "parrafoBot": "Quien tiene un refugio puede salir al mundo sin perder el camino, porque sabe a dónde volver. [H]Abre el libro en cualquier página, ahora mismo.[/H]",
+        "style": {
+          "accent": "#E28112",
+          "paper": "#D3D1CF",
+          "ink": "#1C1A17",
+          "border": "#7F7D7C"
+        }
+      },
+      "tarjeta_en": {
+        "titulo": "The Lamp Left Burning in the Window",
+        "parrafoTop": "[H]When the road grows long and strange, the mind goes home first.[/H] Past the Wild Wood, past the edge of the Wide World, the little house keeps its door shut and a lamp lit. Nobody ever really forgets the way back to it.",
+        "subtitulo": "What part of your home still waits for you when you return?",
+        "parrafoBot": "[H]A traveller who knows the way home can go far without losing the road.[/H] Read the first paragraph aloud tonight, slowly, as if you were coming in from the cold.",
+        "style": {
+          "accent": "#E28112",
+          "paper": "#D3D1CF",
+          "ink": "#1C1A17",
+          "border": "#7F7D7C"
+        }
+      },
+      "tarjeta_base_en": {
+        "titulo": "The Lamp Left Burning in the Window",
+        "parrafoTop": "[H]When the road grows long and strange, the mind goes home first.[/H] Past the Wild Wood, past the edge of the Wide World, the little house keeps its door shut and a lamp lit. Nobody ever really forgets the way back to it.",
+        "subtitulo": "What part of your home still waits for you when you return?",
+        "parrafoBot": "[H]A traveller who knows the way home can go far without losing the road.[/H] Read the first paragraph aloud tonight, slowly, as if you were coming in from the cold.",
+        "style": {
+          "accent": "#E28112",
+          "paper": "#D3D1CF",
+          "ink": "#1C1A17",
+          "border": "#7F7D7C"
+        }
+      },
+      "tarjeta_presentacion_en": {
+        "titulo": "The Lamp Left Burning in the Window",
+        "parrafoTop": "[H]When the road grows long and strange, the mind goes home first.[/H] Past the Wild Wood, past the edge of the Wide World, the little house keeps its door shut and a lamp lit. Nobody ever really forgets the way back to it.",
+        "subtitulo": "What part of your home still waits for you when you return?",
+        "parrafoBot": "[H]A traveller who knows the way home can go far without losing the road.[/H] Read the first paragraph aloud tonight, slowly, as if you were coming in from the cold.",
+        "style": {
+          "accent": "#E28112",
+          "paper": "#D3D1CF",
+          "ink": "#1C1A17",
+          "border": "#7F7D7C"
+        }
+      },
+      "videoUrl": "https://duckduckgo.com/?q=!ducky+site:youtube.com+El%20viento%20en%20los%20sauces%20Kenneth%20Grahame%20entrevista%20espa%C3%B1ol",
+      "videoUrl_en": "https://duckduckgo.com/?q=!ducky+site:youtube.com+The%20Wind%20in%20the%20Willows%20Kenneth%20Grahame%20interview",
+      "_curator_meta": {
+        "timestamp": "2026-12-23T22:24:47.985Z",
+        "workflow_run_id": "51452385385",
+        "catalog_mode": "kids",
+        "modo": "single_book",
+        "punto_ciclo": "auto",
+        "pilar": "auto",
+        "hawkins_target": "auto",
+        "lentes_activos": [
+          "chronobiology",
+          "hawkins",
+          "pilares",
+          "game-theory",
+          "self-knowledge"
+        ],
+        "lente_extra": "",
+        "nota_libro": "",
+        "sentimiento": ""
+      },
+      "_animo_promedio": 0.64,
+      "_valor_predominante": "familia",
+      "_punto_ciclo_optimo": "cero",
+      "_nucleus": {
+        "book_identity": {
+          "titulo_es": "El viento en los sauces",
+          "titulo_en": "The Wind in the Willows",
+          "autor_completo": "Kenneth Grahame",
+          "idioma_original": "en"
+        },
+        "book_grounding_anchors": {
+          "concepts": [
+            "el río como Arcadia tranquila, un 'nuncajamás' fuera del tiempo donde animales humanizados conviven en paz",
+            "la frontera entre la Orilla del Río, el Bosque Salvaje y el Ancho Mundo como geografía del miedo y la aventura",
+            "las locuras de Sapo y las idas y vueltas de Topo, Ratón y Tejón como comedia de amistad cotidiana",
+            "el hogar como refugio que se defiende y se extraña al salir a lo desconocido"
+          ],
+          "key_terms": [
+            "nuncajamás",
+            "Orilla del Río",
+            "Bosque Salvaje",
+            "Ancho Mundo",
+            "Sapo",
+            "Topo",
+            "Tejón"
+          ],
+          "authorial_voice_notes": "Grahame escribe con gracia pausada y lirismo sobre la naturaleza, mezclando humor de sobremesa con una nostalgia de edad dorada. El narrador es afectuoso y casi paternal, observa a sus animales humanizados con ternura irónica, sin cinismo. Sapo funciona como el personaje cómico y exuberante, Topo y Ratón como el vínculo sereno de amistad, y Tejón como la figura sabia y protectora del hogar. La prosa se detiene en paisajes y sensaciones, y el peligro siempre aparece lejos, al otro lado de la orilla."
+        },
+        "lens_analysis": {
+          "lens_provided": true,
+          "analysis": "El libro encaja de forma directa con el lente de pilares, sobre todo Relaciones y Espíritu, a través de la amistad entre Topo, Ratón y Tejón y del sentido de hogar y naturaleza. Con chronobiology sirve bien para lecturas de tarde o noche, cuando la nostalgia y el ritmo lento resuenan mejor. Con hawkins conecta con niveles de Aceptación y Amor, pues la obra celebra la paz de lo cotidiano sin necesidad de heroísmo. No aplica a game-theory de forma central, aunque la tensión entre el hogar y el mundo exterior puede leerse como elección de riesgo.",
+          "decision": "apply_directly"
+        },
+        "visual_intent": {
+          "hue_primary": 201.875,
+          "saturation": "balanced",
+          "lightness_paper": "medium_light",
+          "temperature_shift": -8,
+          "palette_strategy": "analogous",
+          "typography_family": "serif_literario",
+          "density": "aireado",
+          "rhythm": "lento",
+          "era": "clasico",
+          "genre_visual": "narrativa"
+        },
+        "surface_hints": {
+          "dimension": "Conexion",
+          "punto_hawkins": "Activo",
+          "franja_ideal": "tarde"
+        },
+        "card_es": {
+          "titulo": "El hogar que se defiende y se extraña",
+          "parrafoTop": "Nada se extraña tanto como la casa cuando uno la deja atrás para ir a lo desconocido. Mientras uno anda por el Bosque Salvaje o se asoma al Ancho Mundo, la puerta queda cerrada y la lámpara encendida en la orilla. Y uno siempre vuelve a buscarla.",
+          "subtitulo": "¿Qué parte de tu casa te espera cuando vuelves de salir?",
+          "parrafoBot": "Quien tiene un refugio puede salir al mundo sin perder el camino, porque sabe a dónde volver. Abre el libro en cualquier página, ahora mismo."
+        },
+        "card_en": {
+          "titulo": "The Lamp Left Burning in the Window",
+          "parrafoTop": "When the road grows long and strange, the mind goes home first. Past the Wild Wood, past the edge of the Wide World, the little house keeps its door shut and a lamp lit. Nobody ever really forgets the way back to it.",
+          "subtitulo": "What part of your home still waits for you when you return?",
+          "parrafoBot": "A traveller who knows the way home can go far without losing the road. Read the first paragraph aloud tonight, slowly, as if you were coming in from the cold."
+        },
+        "emotional_words_es": [
+          "hogar",
+          "amistad",
+          "aventura",
+          "miedo"
+        ],
+        "emotional_words_en": [
+          "home",
+          "friendship",
+          "adventure",
+          "fear"
+        ],
+        "og_phrases_es": [
+          {
+            "phrase": "🌿 El peligro siempre queda al otro lado de la orilla.",
+            "rol_sinfonico": "aterrizar",
+            "eje_animo": 0.5,
+            "eje_valor": "calma",
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero"
+          },
+          {
+            "phrase": "🧭 Sal a la orilla y mira el río un rato sin prisa.",
+            "rol_sinfonico": "abrir",
+            "eje_animo": 0.8,
+            "eje_valor": "curiosidad",
+            "pilar": "salud_fisica",
+            "punto_optimo": "activo"
+          },
+          {
+            "phrase": "🔍 ¿Quién te espera en casa cuando sales a lo desconocido?",
+            "rol_sinfonico": "profundizar",
+            "eje_animo": 0.7,
+            "eje_valor": "gratitud",
+            "pilar": "familia",
+            "punto_optimo": "creativo"
+          },
+          {
+            "phrase": "💠 Afuera hay mucho mundo; adentro, una lámpara encendida.",
+            "rol_sinfonico": "resonar",
+            "eje_animo": 0.6,
+            "eje_valor": "calma",
+            "pilar": "espiritualidad",
+            "punto_optimo": "cero"
+          }
+        ],
+        "og_phrases_en": [
+          {
+            "phrase": "🌿 The river keeps its own quiet, even when the world is loud.",
+            "role_symphonic": "land",
+            "mood_axis": 0.6,
+            "value_axis": "peace",
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero"
+          },
+          {
+            "phrase": "🧭 Sit down by the water and let the afternoon go slow.",
+            "role_symphonic": "deepen",
+            "mood_axis": 0.8,
+            "value_axis": "calm",
+            "pilar": "relaciones_clave",
+            "punto_optimo": "activo"
+          },
+          {
+            "phrase": "🔍 Why do we ever leave a home that waits so patiently?",
+            "role_symphonic": "open",
+            "mood_axis": 0.5,
+            "value_axis": "belonging",
+            "pilar": "familia",
+            "punto_optimo": "creativo"
+          },
+          {
+            "phrase": "💠 Home is the lamp we carry back, even from the farthest bank.",
+            "role_symphonic": "resonate",
+            "mood_axis": 0.7,
+            "value_axis": "hope",
+            "pilar": "familia",
+            "punto_optimo": "maximo"
+          }
+        ],
+        "edition_blocks_es": [
+          {
+            "gesture_type": "imagen_concreta",
+            "sensory_anchor": "luz",
+            "phrase": "💡 Una casa con la lámpara encendida espera al que vuelve de andar.",
+            "rol_sinfonico": "profundizar",
+            "eje_animo": 0.7,
+            "eje_valor": "calma",
+            "pilar": "familia",
+            "punto_optimo": "cero"
+          },
+          {
+            "gesture_type": "pregunta_directa",
+            "sensory_anchor": "oido",
+            "phrase": "🎧 ¿Quién te espera en la orilla cuando vuelves cansado de andar por el mundo?",
+            "rol_sinfonico": "abrir",
+            "eje_animo": 0.8,
+            "eje_valor": "amistad",
+            "pilar": "relaciones_clave",
+            "punto_optimo": "activo"
+          },
+          {
+            "gesture_type": "aforismo_autorial",
+            "sensory_anchor": "espacio",
+            "phrase": "🗺 Al otro lado de la orilla siempre hay algo que asusta, y aun así se cruza.",
+            "rol_sinfonico": "aterrizar",
+            "eje_animo": 0.6,
+            "eje_valor": "valentía",
+            "pilar": "negocios",
+            "punto_optimo": "activo"
+          },
+          {
+            "gesture_type": "instruccion_sensorial",
+            "sensory_anchor": "respiracion",
+            "phrase": "🧘 Respira despacio, mira el agua un minuto y deja que el miedo se quede al otro lado.",
+            "rol_sinfonico": "resonar",
+            "eje_animo": 0.4,
+            "eje_valor": "paciencia",
+            "pilar": "salud_emocional",
+            "punto_optimo": "creativo"
+          }
+        ],
+        "edition_blocks_en": [
+          {
+            "gesture_type": "concrete_image",
+            "sensory_anchor": "light",
+            "phrase": "💡 The lamp was still lit in the window, as if the house had never been left.",
+            "role_symphonic": "deepen",
+            "mood_axis": 0.7,
+            "value_axis": "belonging",
+            "pilar": "familia",
+            "punto_optimo": "cero"
+          },
+          {
+            "gesture_type": "sensory_instruction",
+            "sensory_anchor": "hearing",
+            "phrase": "🎧 Sit by the water for one minute and just listen to it talk.",
+            "role_symphonic": "resonate",
+            "mood_axis": 0.8,
+            "value_axis": "friendship",
+            "pilar": "relaciones_clave",
+            "punto_optimo": "activo"
+          },
+          {
+            "gesture_type": "direct_question",
+            "sensory_anchor": "space",
+            "phrase": "🗺 Who has ever gone past the bend and come home quite the same?",
+            "role_symphonic": "open",
+            "mood_axis": 0.5,
+            "value_axis": "courage",
+            "pilar": "salud_emocional",
+            "punto_optimo": "creativo"
+          },
+          {
+            "gesture_type": "authorial_aphorism",
+            "sensory_anchor": "space",
+            "phrase": "🌌 Fear keeps to the far bank, where we need not go today.",
+            "role_symphonic": "land",
+            "mood_axis": 0.3,
+            "value_axis": "calm",
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero"
+          }
+        ],
+        "confidence": {
+          "book_grounding": 0.95,
+          "voice_authenticity": 0.33,
+          "specificity": 0.95,
+          "grounding_judge": 0.66,
+          "combined": 0.74,
+          "signals": {
+            "bookIdentityConfidence": 0.95,
+            "voiceSignal": 0.32999999999999996,
+            "specificitySignal": 0.95,
+            "judgeScore": 0.6599999999999999
+          }
+        }
+      },
+      "_grounding": {
+        "source": "apple_books",
+        "tier_reached": 2,
+        "book_identity_confidence": 0.95,
+        "resolution_path": [
+          "evidence_preloaded"
+        ],
+        "verified_identity": {
+          "titulo_real": "El viento en los sauces",
+          "autor_completo": "Kenneth Grahame",
+          "titulo_api": "El viento en los sauces",
+          "autor_api": "Kenneth Grahame",
+          "año": "2016",
+          "editorial": null,
+          "isbn": "",
+          "apple_track_id": "1087989350",
+          "categorias": [
+            "Acción y aventura",
+            "Libros",
+            "Ficción y literatura"
+          ],
+          "track_view_url": "https://books.apple.com/mx/book/el-viento-en-los-sauces/id1087989350?uo=4"
+        },
+        "match_score": 1,
+        "from_cache": false
+      },
+      "_grounding_judge": {
+        "es": {
+          "grounded_score": 0.6,
+          "uses_book_specific_concepts": true,
+          "could_apply_to_any_book": false,
+          "feels_like_back_cover_meta_description": false,
+          "reason": "The content references 'Bosque Salvaje', 'Ancho Mundo', and 'la orilla' from the ground truth, anchoring it to the book's setting. However, the core emotional themes (home, return, fear of the unknown) are broadly universal, and the 'Abre el libro en cualquier página' line is a promotional call to action rather than content from the book."
+        },
+        "en": {
+          "grounded_score": 0.72,
+          "uses_book_specific_concepts": true,
+          "could_apply_to_any_book": false,
+          "feels_like_back_cover_meta_description": false,
+          "reason": "The content draws on book-specific concepts: the Wild Wood, the Wide World, the little house by the river, and the 'edge' and 'bend' of the riverbank all mirror the ground truth's named geography (Bosque Salvaje, Ancho Mundo, Orilla del Río). Phrases like 'Sit by the water' and 'Fear keeps to the far bank' echo the river-life setting. However, the card titles and reflective framing are more atmospheric than plot-anchored, and nothing references Topo, Ratón, Tejón, Sapo, or the nuncajamás idea directly."
+        }
+      },
+      "_voice_verdict": {
+        "consolidated": "resena",
+        "confidence": 0.85,
+        "es": {
+          "verdict": "resena",
+          "confidence": 0.72,
+          "reason": "Habla de la obra desde afuera con tono temático y una invitación final al lector sobre el libro.",
+          "elapsed_ms": 1142,
+          "usage": {
+            "prompt_tokens": 895,
+            "completion_tokens": 58,
+            "total_tokens": 953
+          },
+          "error": null
+        },
+        "en": {
+          "verdict": "pagina",
+          "confidence": 0.85,
+          "reason": "Voz directa del libro, narración y apelación al lector sin referencias meta ni descripción de la obra.",
+          "elapsed_ms": 1155,
+          "usage": {
+            "prompt_tokens": 836,
+            "completion_tokens": 61,
+            "total_tokens": 897
+          },
+          "error": null
+        },
+        "circuit_tripped": false,
+        "should_reextract": true,
+        "total_tokens": 1850,
+        "total_ms": 1155
+      },
+      "_visual": {
+        "synthesis_inputs": {
+          "hue_primary": 31.9,
+          "adjusted_hue": 31.9,
+          "saturation": "vivid",
+          "saturation_value": 0.8,
+          "lightness_paper": "medium_light",
+          "paper_lightness_value": 0.82,
+          "temperature_shift": 0,
+          "palette_strategy": "portada"
+        },
+        "contrast_ratio": "11.40",
+        "paper_is_dark": false,
+        "cssVars": {
+          "--palette-0": "#F1BB7E",
+          "--palette-1": "#E86130",
+          "--palette-2": "#AE8F13",
+          "--palette-3": "#650E0B",
+          "--accent": "#E28112",
+          "--accent-soft": "#E2811238",
+          "--accent-glow": "#E281126b",
+          "--paper": "#D3D1CF",
+          "--ink": "#1C1A17",
+          "--border": "#7F7D7C",
+          "--highlight-bg": "#C77210d9",
+          "--highlight-ink": "#FFFFFF",
+          "--typography-stack": "'Crimson Pro', 'Source Serif Pro', Georgia, serif",
+          "--line-height": 1.85,
+          "--letter-spacing": 0.4,
+          "--paragraph-gap": 1.4,
+          "--font-size-scale": 1.04,
+          "--word-spacing-scale": 1.05,
+          "--card-radius": "12px",
+          "--highlight-radius": "5px"
+        }
+      },
+      "_edition_meta": {
+        "gesture_types_es": [
+          "imagen_concreta",
+          "pregunta_directa",
+          "aforismo_autorial",
+          "instruccion_sensorial"
+        ],
+        "gesture_types_en": [
+          "concrete_image",
+          "sensory_instruction",
+          "direct_question",
+          "authorial_aphorism"
+        ],
+        "distinct_types_es": 4,
+        "distinct_types_en": 4
+      },
+      "_quality_warning": null,
+      "_inputs_snapshot": "2026-12-23T22-24-47",
+      "_crono": {
+        "dia": "jueves",
+        "hora": 7,
+        "franja": "manana",
+        "energia": 1.2,
+        "modo": "ejecucion_pico",
+        "descripcion_dia": "Jueves 9-11 AM es el peak de ejecución. Contenido directo y accionable.",
+        "descripcion_franja": "Mañana: cortisol alto, acción. Directo, claro, con propósito."
+      },
+      "_metrics": {
+        "tokens_total": 133335,
+        "tokens_by_phase": {
+          "grounding": 0,
+          "anchors": 30882,
+          "palette": 0,
+          "content_es": 43036,
+          "judge_es": 1887,
+          "content_en": 38734,
+          "judge_en": 1916,
+          "voice": 1850,
+          "voice_extended": 15030,
+          "highlight_judge_es_parrafoTop": 1187,
+          "highlight_judge_es_parrafoBot": 1212,
+          "highlight_judge_en_parrafoTop": 1181,
+          "highlight_judge_en_parrafoBot": 1192,
+          "csal": 6233
+        },
+        "elapsed_ms_total": 54960,
+        "elapsed_ms_by_phase": {
+          "grounding": 1,
+          "anchors": 6806,
+          "palette": 0,
+          "cover_fallback": 1716,
+          "content_es": 20948,
+          "judge_es": 1820,
+          "content_en": 19218,
+          "judge_en": 1725,
+          "voice": 1156,
+          "voice_extended": 1567,
+          "highlight_judge": 5049,
+          "lens_compatibility": 791,
+          "csal": 8710,
+          "post_processing": 14556
+        },
+        "llm_calls_count": 23,
+        "models_used": [
+          "claude-haiku-5-5"
+        ],
+        "pipeline_version": "nucleus-canonical-v3",
+        "final_validation": "pass",
+        "judge_degradations": [],
+        "portada_auto_healed": false,
+        "highlights_auto_corrected": 0,
+        "highlight_degradations": [],
+        "lens_compat_degraded": false,
+        "voice_judge_extended_degraded": false,
+        "voice_judge_extended_regenerations": 0,
+        "csal_degraded": false
+      },
+      "_lens_compatibility": {
+        "chronobiology": 0.35,
+        "game-theory": 0.05,
+        "self-knowledge": 0.3,
+        "pilares": {
+          "cuerpo": 0.2,
+          "mente": 0.2,
+          "negocio": 0.02,
+          "familia": 0.6,
+          "espiritu": 0.3,
+          "relaciones": 0.7,
+          "finanzas": 0.02
+        },
+        "hawkins": 0.15
+      },
+      "_hawkins_range": [
+        310,
+        500
+      ],
+      "_chronobiology_optimal": {
+        "preferred_franjas": [
+          "tarde"
+        ],
+        "preferred_dias": [],
+        "energy_minimum_required": 0.6
+      },
+      "_csal": {
+        "trigger_situations": [
+          "cuando añoras el hogar después de un viaje largo",
+          "cuando necesitas un lugar tranquilo donde sentirte a salvo",
+          "cuando un amigo cercano te espera para compartir una tarde",
+          "cuando sientes miedo de salir a lo desconocido",
+          "antes de emprender una aventura que te da nervios",
+          "después de andar mucho y quieres volver a casa",
+          "cuando la vida cotidiana te parece más valiosa que cualquier viaje",
+          "cuando extrañas la calma de la orilla del río",
+          "cuando un amigo tiene una ocurrencia exagerada y te hace reír",
+          "cuando alguien a quien quieres se mete en un lío tonto",
+          "cuando quieres olvidar las preocupaciones del mundo por un rato",
+          "cuando sientes que el peligro está cerca pero no quieres huir",
+          "cuando buscas compañía sencilla sin complicaciones",
+          "cuando necesitas recordar que el hogar se defiende",
+          "cuando te cuesta cruzar al otro lado de lo conocido",
+          "cuando te preguntas si vale la pena arriesgarte a explorar",
+          "antes de salir de casa a un lugar que no conoces",
+          "cuando la nostalgia de la infancia te invade",
+          "cuando quieres sentirte protegido por alguien sabio",
+          "cuando la amistad te sostiene en momentos difíciles",
+          "cuando deseas un paisaje tranquilo para descansar la mente",
+          "cuando el miedo te paraliza ante un cambio",
+          "cuando tu familia o tus amigos te dan refugio",
+          "cuando disfrutas de la compañía de quienes te conocen de siempre",
+          "cuando sientes curiosidad por lo que hay más allá del río",
+          "cuando buscas historias cálidas para leer antes de dormir",
+          "cuando una tarde al aire libre te devuelve la paz",
+          "cuando te das cuenta de que tu casa es tu lugar favorito",
+          "cuando las locuras de un amigo te alegran el día",
+          "cuando tienes que decidir entre quedarte o salir a explorar"
+        ],
+        "trigger_keywords": {
+          "emociones": [
+            "nostalgia",
+            "añoranza",
+            "calma",
+            "paz",
+            "ternura",
+            "alegría",
+            "miedo",
+            "temor",
+            "cariño",
+            "melancolía",
+            "gusto",
+            "alivio",
+            "seguridad",
+            "curiosidad",
+            "risa",
+            "contento",
+            "sosiego",
+            "tranquilidad",
+            "homesick",
+            "cozy",
+            "fear",
+            "peace",
+            "fondness",
+            "longing",
+            "amistad",
+            "aventura",
+            "friendship",
+            "adventure"
+          ],
+          "objetos": [
+            "casa",
+            "río",
+            "orilla",
+            "bote",
+            "sauces",
+            "madriguera",
+            "lámpara",
+            "puerta",
+            "camino",
+            "bosque",
+            "mapa",
+            "hogar",
+            "agua",
+            "nido",
+            "sombrero",
+            "home",
+            "river",
+            "riverbank",
+            "boat",
+            "willows",
+            "burrow",
+            "forest"
+          ],
+          "contextos": [
+            "sobremesa",
+            "tarde de verano",
+            "orilla del río",
+            "bosque",
+            "viaje",
+            "hogar",
+            "casa de campo",
+            "atardecer",
+            "paseo",
+            "afuera",
+            "camino largo",
+            "riverside",
+            "home",
+            "countryside",
+            "summer afternoon",
+            "woods"
+          ],
+          "verbos": [
+            "volver",
+            "salir",
+            "explorar",
+            "esperar",
+            "cruzar",
+            "descansar",
+            "pasear",
+            "huir",
+            "proteger",
+            "remar",
+            "recordar",
+            "andar",
+            "come back",
+            "go out",
+            "explore",
+            "wait",
+            "rest",
+            "cross"
+          ]
+        },
+        "concept_tags": [
+          "Topo y Ratón en la orilla del río",
+          "Sapo y sus locuras de automóviles",
+          "Tejón como guardián del hogar",
+          "el nuncajamás de la Orilla del Río",
+          "el Bosque Salvaje como frontera del miedo",
+          "el Ancho Mundo al que es mejor no asomarse",
+          "las nutrias y la vida cotidiana del río",
+          "animales humanizados en el río de Grahame",
+          "la amistad de Topo y Ratón",
+          "la Edad Dorada de la literatura infantil inglesa",
+          "El viento en los sauces de Kenneth Grahame",
+          "el río como Arcadia tranquila",
+          "la casa de Topo y su lámpara encendida",
+          "las aventuras cotidianas de la Orilla del Río"
+        ],
+        "anti_patterns": [
+          "consejos financieros o inversiones",
+          "programación o tecnología",
+          "dietas y salud física",
+          "gestión empresarial o productividad laboral",
+          "manuales técnicos o científicos",
+          "ciencia política o economía",
+          "estrategia de negocios",
+          "entrenamiento deportivo de alto rendimiento",
+          "resolución de conflictos laborales"
+        ],
+        "bloques": [
+          {
+            "index": 0,
+            "emoji_specific": "🛖"
+          },
+          {
+            "index": 1,
+            "emoji_specific": "🛶"
+          },
+          {
+            "index": 2,
+            "emoji_specific": "🌾"
+          },
+          {
+            "index": 3,
+            "emoji_specific": "🦔"
+          }
+        ]
+      },
+      "_voice_judge_extended_verdicts": {
+        "es": {
+          "og_phrases": [
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase tiene voz narrativa y metafórica propia de la escritura literaria, sin describir el libro desde fuera; podría ser una línea del texto mismo."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "Es una frase en segunda persona imperativa que se dirige directamente al lector como parte de la narración, sin describir el libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "Es una pregunta directa al lector en voz autoral, como la que aparecería en el texto del libro, no una descripción externa de su contenido."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "La frase es una imagen poética en voz narrativa, como si el autor la escribiera dentro de la escena del libro, no una descripción externa sobre el libro."
+            }
+          ],
+          "edition_blocks": [
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "Es una imagen poética en primera escritura, con voz narrativa propia del texto; no describe ni comenta el libro desde afuera, sino que forma parte de su contenido."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una pregunta retórica en segunda persona que forma parte de la voz narrativa del texto, no una descripción externa del libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase tiene voz narrativa de primera escritura, con una imagen poética que parece estar dentro del texto y no describir el libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "La frase es una instrucción directa en voz autoral que invita al lector a practicar algo, como si fuera parte del texto mismo y no una descripción externa del libro."
+            }
+          ]
+        },
+        "en": {
+          "og_phrases": [
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "La frase es una imagen poética en voz narrativa que describe el mundo del libro, no habla sobre el libro desde afuera; suena a texto escrito dentro de la obra."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.82,
+              "reason": "La frase es una imperativa narrativa en voz autoral, como una línea de la historia que invita al lector a vivir la escena, no describe el libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.82,
+              "reason": "Es una pregunta en primera persona plural con voz lírica propia, como si el narrador reflexionara dentro del texto, no una descripción externa del libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase tiene voz autoral en primera escritura, como una imagen o reflexión que el autor formula dentro de la obra, no una descripción externa del libro."
+            }
+          ],
+          "edition_blocks": [
+            {
+              "category": "dentro",
+              "confidence": 0.93,
+              "reason": "La frase describe una escena directamente, con voz narrativa en primera escritura (la lámpara encendida, la casa), sin hablar del libro desde afuera; está dentro del texto."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "The imperative voice speaks directly to the reader as an experience within the text, not describing the book from outside, so it reads as the author's own writing."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una pregunta retórica en voz narrativa que se siente escrita dentro de la obra, reflexionando como parte del texto y no describiéndolo desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.9,
+              "reason": "La frase es una imagen narrativa en voz autoral, dicha por un personaje o narrador dentro de la historia, no una descripción del libro desde afuera."
+            }
+          ]
+        }
+      },
+      "_manual": true,
+      "_manual_generated_at": "2026-12-23T22:25:57.500Z",
+      "_slug": "el-viento-en-los-sauces",
+      "_edicion_numero": 131,
+      "_musica": {
+        "resuelto_el": "2026-12-23",
+        "juez": "claude-haiku-5-5",
+        "sinfonia": "Elegiría The Greatest Great Escape para abrir, luego As if in a Dream, Morgenstimmung de Grieg y el Acuario de Saint-Saëns; el Gran Escape despierta la aventura y la onírica invita a volver a casa.",
+        "candidatos": [
+          {
+            "id": "1248298943",
+            "cancion": "The Greatest Great Escape",
+            "artista": "Original London Cast of The Wind in the Willows, Toby Higgins, Gary Wi",
+            "album": "The Wind in the Willows (Original London Cast Recording)",
+            "genero": "Bandas sonoras",
+            "dur": 535,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/7d/97/717d97e4-7837-1cfd-b7af-4ce880ff8e80/mzaf_18398942064702205187.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/the-greatest-great-escape/1248297564?i=1248298943&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/f5/37/b1/f537b1aa-af41-569d-d355-2376b9692ec2/886446498546.jpg/600x600bb.jpg",
+            "canon": true,
+            "armonia": 9,
+            "rol": "abrir",
+            "pie": "La canción del Gran Escape del musical lleva al lector al río y a la aventura de Sapo.",
+            "pie_en": "The Greatest Great Escape from the musical takes the listener to the river and Toad's adventure; the adult who hears it catches his enthusiasm.",
+            "frase_eco": "🧭 Sal a la orilla y mira el río un rato sin prisa."
+          },
+          {
+            "id": "1248298808",
+            "cancion": "As if in a Dream",
+            "artista": "Original London Cast of The Wind in the Willows, Toby Higgins, Rufus H",
+            "album": "The Wind in the Willows (Original London Cast Recording)",
+            "genero": "Bandas sonoras",
+            "dur": 381,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/39/ac/4639acc4-5dcc-5e3d-ab65-025cdbdb2b42/mzaf_1944039751369329127.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/as-if-in-a-dream/1248297564?i=1248298808&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/f5/37/b1/f537b1aa-af41-569d-d355-2376b9692ec2/886446498546.jpg/600x600bb.jpg",
+            "canon": true,
+            "armonia": 8,
+            "rol": "profundizar",
+            "pie": "Lo onírico de esta pieza del musical evoca la orilla y la casa que aguarda; invita a volver con calma.",
+            "pie_en": "This dreamlike number from the musical evokes the riverbank and the home that waits; it invites a return with calm.",
+            "frase_eco": "🔍 ¿Quién te espera en casa cuando sales a lo desconocido?"
+          },
+          {
+            "id": "412376037",
+            "cancion": "It Might As Well Be Spring",
+            "artista": "Sarah Vaughan",
+            "album": "20 Years of Original Oscar Winning Songs",
+            "genero": "Bandas sonoras",
+            "dur": 189,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/0f/95/7a/0f957a57-9d2f-ea17-2a28-6bedfde921bd/mzaf_8330415319963517101.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/it-might-as-well-be-spring/412375931?i=412376037&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/1b/5e/ed/mzi.zxtqhyrt.jpg/600x600bb.jpg",
+            "canon": true,
+            "armonia": 6,
+            "rol": "aterrizar",
+            "pie": "Una balada de primavera con voz cálida que asienta el ánimo tras la aventura.",
+            "pie_en": "A warm spring ballad that settles the mood after the adventure.",
+            "frase_eco": ""
+          },
+          {
+            "id": "1169217543",
+            "cancion": "Peer Gynt Suite No. 1, Op. 46: I. Morgenstimmung (Morning Mood)",
+            "artista": "London Symphony Orchestra & Øivin Fjelstad",
+            "album": "Grieg: Peer Gynt Suites, Nos. 1 & 2 - Spohr: Clarinet Concerto No. 1 - Weber: Clarinet Con",
+            "genero": "Clásica",
+            "dur": 273,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/f2/74/4bf27465-6d0f-8580-57fa-85a5029191d4/mzaf_1949464751022955166.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/peer-gynt-suite-no-1-op-46-i-morgenstimmung-morning-mood/1169217523?i=1169217543&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/18/03/9e180308-84bc-ae61-743a-433060e89ddd/4040741013972.png/600x600bb.jpg",
+            "armonia": 7,
+            "rol": "abrir",
+            "pie": "La Mañana de Grieg abre el día con luz; el niño se despierta y el adulto sale a la orilla con calma.",
+            "pie_en": "Grieg's Morning Mood opens the day with light; the child wakes and the adult steps out to the riverbank with calm.",
+            "frase_eco": "🧭 Sal a la orilla y mira el río un rato sin prisa."
+          },
+          {
+            "id": "1040278385",
+            "cancion": "Carnival of the Animals: Aquarium",
+            "artista": "Philippe Entremont, Gaby Casadesus, Yo-Yo Ma, Michel Cerruti, Michel C",
+            "album": "Saint-Saens: Carnival of the Animals (Remastered)",
+            "genero": "Clásica",
+            "dur": 125,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/f7/6f/c9f76fea-126d-dc64-6207-e7c64a850015/mzaf_13974504563358406438.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/carnival-of-the-animals-aquarium/1040277273?i=1040278385&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/fc/86/ad/fc86ad82-fa03-40ba-34f2-978c698c72f3/884977495379.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "abrir",
+            "pie": "El Acuario de Saint-Saëns, con sus peces flotando, lleva la orilla del río a la sala y hace sonreír al niño.",
+            "pie_en": "Saint-Saëns's Aquarium, with its floating fish, brings the riverbank into the room and makes the child smile.",
+            "frase_eco": ""
+          }
+        ]
+      },
+      "tienda_compra": {
+        "tienda": "casadelibro",
+        "url": "https://casadelibro.com.mx/productos/el-viento-en-los-sauces/",
+        "isbn": "9788414036693",
+        "revisado": "2026-12-23"
+      },
+      "portada_app": {
+        "src": "https://app.triggui.com/portadas/el-viento-en-los-sauces.215fe3af72.640.webp",
+        "srcset": "https://app.triggui.com/portadas/el-viento-en-los-sauces.215fe3af72.640.webp 640w, https://app.triggui.com/portadas/el-viento-en-los-sauces.215fe3af72.1280.webp 1280w",
+        "w": 1400,
+        "h": 2100,
+        "origen": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/8a/84/c7/8a84c780-d098-3e3f-a520-19f38c18f9b9/cover.jpeg/3000x3000bb.jpg",
+        "de": "60ec56767343",
+        "fecha": "2026-12-23"
+      }
+    },
+    {
       "titulo": "El príncipe feliz",
       "autor": "Oscar Wilde",
       "tagline": "",
@@ -180,7 +1164,8 @@
             "compasión",
             "sacrificio"
           ],
-          "authorial_voice_notes": "Wilde escribe un cuento de tono fabulesco y lírico, con una prosa ornamentada pero de frases limpias y ritmo de cuento oral. El narrador es omnisciente, cálido y levemente irónico, y no moraliza en exceso: deja que la imagen del príncipe despojado y la golondrina muriendo de frío hagan el trabajo emocional. Los personajes hablan con sencillez y gravedad; la golondrina es directa y práctica, el príncipe es melancólico y sincero. La sensación final es de belleza que se consume por caridad."
+          "authorial_voice_notes": "Wilde escribe un cuento de tono fabulesco y lírico, con una prosa ornamentada pero de frases limpias y ritmo de cuento oral. El narrador es omnisciente, cálido y levemente irónico, y no moraliza en exceso: deja que la imagen del príncipe despojado y la golondrina muriendo de frío hagan el trabajo emocional. Los personajes hablan con sencillez y gravedad; la golondrina es directa y práctica, el príncipe es melancólico y sincero. La sensación final es de belleza que se consume por caridad.",
+          "authorial_voice_notes_en": "Wilde writes a tale with a fabulist and lyrical tone, in an ornate prose of clean sentences and the rhythm of an oral story. The narrator is omniscient, warm, and slightly ironic, and does not moralize excessively: he lets the image of the stripped-down prince and the swallow dying of cold do the emotional work. The characters speak with simplicity and gravity; the swallow is direct and practical, the prince is melancholy and sincere. The final sensation is of beauty consumed out of charity."
         },
         "lens_analysis": {
           "lens_provided": true,
@@ -1960,10 +2945,10 @@
         ]
       },
       "tienda_compra": {
-        "tienda": "gandhi",
-        "url": "https://www.gandhi.com.mx/el-pajaro-del-alma-9789681640590/p",
+        "tienda": "casadelibro",
+        "url": "https://casadelibro.com.mx/productos/el-pajaro-del-alma/",
         "isbn": "9789681640590",
-        "revisado": "2026-12-16"
+        "revisado": "2026-12-23"
       },
       "portada_app": {
         "src": "https://app.triggui.com/portadas/el-pajaro-del-alma-1-edicion.3dcf148e55.640.webp",
@@ -6847,10 +7832,10 @@
     }
   ],
   "meta": {
-    "next_edition_number": 130,
-    "total": 70,
+    "next_edition_number": 132,
+    "total": 71,
     "svg_cleanup": "20260516-200328",
-    "last_audit": "2026-12-20T22:26:31.928Z",
+    "last_audit": "2026-12-23T22:25:58.750Z",
     "last_updated": "2026-08-27T17:51:24.076Z",
     "healing_rotation_idx": 12,
     "last_healing_book": "La Bella y la Bestia",
