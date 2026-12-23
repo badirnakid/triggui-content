@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-23T22:26:53.045Z",
+ "generado": "2026-12-23T23:26:14.824Z",
  "regla": "En México, «Comprar» lleva a Casa del Libro si tiene el libro físico con existencias; si no, a Gandhi; si ninguna, a la búsqueda de Gandhi por título (Badir, 2 y 14 de noviembre de 2026, B417).",
  "fuentes": {
   "contenido.json": 179,
@@ -10,12 +10,12 @@
   "libros_master_kids.csv": 342
  },
  "resumen": {
-  "ninguna": 710,
+  "ninguna": 714,
   "gandhi": 163,
   "casadelibro": 342,
   "motivos": {
-   "agotado": 309,
-   "sin_coincidencia": 392,
+   "agotado": 311,
+   "sin_coincidencia": 394,
    "autor_desconocido": 9
   }
  },
@@ -4031,6 +4031,21 @@
     "libros_master.csv"
    ]
   },
+  "cómo ganarle al estrés__josé cruz": {
+   "titulo": "Cómo ganarle al estrés",
+   "autor": "José Cruz",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": null,
+   "motivo": "sin_coincidencia",
+   "revisado": "2026-12-23",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "cómo hablar bien en público e influir en los hombres de negocios__dale carnegie": {
    "titulo": "Cómo hablar bien en público e influir en los hombres de negocios",
    "autor": "Dale Carnegie",
@@ -5855,7 +5870,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-alquimista-biblioteca-paulo-coelho/",
    "isbn": "9786073158602",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El Alquimista ( Biblioteca Paulo Coelho )",
     "url": "https://casadelibro.com.mx/productos/el-alquimista-biblioteca-paulo-coelho/",
@@ -5863,21 +5878,22 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "El Alquimista: Encuentra tu Tesoro Interior con Paulo Coelho",
+    "nombre": "El Alquimista ( Biblioteca Paulo Coelho )",
     "autores": [
      "Paulo Coelho"
     ],
-    "url": "https://www.gandhi.com.mx/el-alquimista-9786073809603/p",
-    "isbn": "9786073809603",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/el-alquimista---biblioteca-paulo-coelho---9786073158602/p",
+    "isbn": "9786073158602",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 279
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-23",
    "fuentes": [
-    "libros_master.csv"
+    "libros_master.csv",
+    "detonacion"
    ]
   },
   "el amor a si mismo__matthew mckay": {
@@ -21357,6 +21373,32 @@
     "libros_master.csv"
    ]
   },
+  "opción b__sheryl sandberg": {
+   "titulo": "Opción B",
+   "autor": "Sheryl Sandberg",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "Opcion B",
+    "autores": [
+     "Sheryl Sandberg"
+    ],
+    "url": "https://www.gandhi.com.mx/opcion-b-9786073161756/p",
+    "isbn": "9786073161756",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-23",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "open__andre agassi": {
    "titulo": "Open",
    "autor": "Andre Agassi",
@@ -24831,6 +24873,32 @@
     "libros_master.csv"
    ]
   },
+  "steve jobs: la biografía ilustrada__jessie hartland": {
+   "titulo": "Steve Jobs: La biografía ilustrada",
+   "autor": "Jessie Hartland",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "Steve Jobs",
+    "autores": [
+     "Jessie Hartland"
+    ],
+    "url": "https://www.gandhi.com.mx/steve-jobs-9786070731549/p",
+    "isbn": "9786070731549",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-23",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "steve jobs: un libro inspirador para los jovenes que no estan dispuestos a renunciar a sus sueños__karen blumenthal": {
    "titulo": "Steve Jobs: Un libro inspirador para los jovenes que no estan dispuestos a renunciar a sus sueños",
    "autor": "Karen Blumenthal",
@@ -25957,6 +26025,21 @@
    "fuentes": [
     "contenido.json",
     "libros_master.csv"
+   ]
+  },
+  "the creator's code: the six essential skills of extraordinary entrepreneurs__amy wilkinson": {
+   "titulo": "The Creator's Code: The Six Essential Skills of Extraordinary Entrepreneurs",
+   "autor": "Amy Wilkinson",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": null,
+   "motivo": "sin_coincidencia",
+   "revisado": "2026-12-23",
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "the creators code__amy wilkinson": {
