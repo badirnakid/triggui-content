@@ -1,6 +1,890 @@
 {
   "libros": [
     {
+      "titulo": "Juntos: El poder de la conexión humana",
+      "autor": "Vivek H. Murthy",
+      "tagline": "",
+      "portada": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/62/c2/be/62c2be8f-6ff3-5a4b-7549-5c4e45c08a7b/9788491992813.jpg/3000x3000bb.jpg",
+      "portada_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/62/c2/be/62c2be8f-6ff3-5a4b-7549-5c4e45c08a7b/9788491992813.jpg/3000x3000bb.jpg",
+      "isbn": "",
+      "titulo_es": "Juntos: El poder de la conexión humana",
+      "titulo_en": "Together: The Healing Power of Human Connection in a Sometimes Lonely World",
+      "idioma_original": "en",
+      "dimension": "Conexion",
+      "punto": "Activo",
+      "palabras": [
+        "soledad",
+        "conexión",
+        "comunidad",
+        "pertenecer"
+      ],
+      "palabras_en": [
+        "loneliness",
+        "connection",
+        "community",
+        "belonging"
+      ],
+      "frases": [
+        "🔭 ¿Cuándo fue la última vez que alguien supo cómo estabas sin que se lo dijeras?",
+        "🧶 Un abrazo, una mano en el hombro, una voz conocida: el cuerpo también lo registra.",
+        "🏛️ Fuimos hechos para vivir en comunidad, y la soledad es una señal, no una falla personal.",
+        "🌊 Quédate un segundo más con quien tienes enfrente; el cuerpo nota la diferencia."
+      ],
+      "frases_en": [
+        "🕰️ When was the last time someone knew how you were doing without you saying a word?",
+        "🧶 Put a hand on your shoulder and hold it there. Your body registers a kind touch, even from yourself.",
+        "🎧 Human beings are built to live in groups. Loneliness is a signal that something needs tending, not a personal failure.",
+        "🗺️ Stay one second longer with the person in front of you. Notice how the moment feels different when you do."
+      ],
+      "frases_og": [
+        "🔍 Llama a alguien hoy. Un vínculo pequeño también sostiene.",
+        "💠 ¿Cuántas personas sabrían si hoy no apareces?",
+        "✨ La soledad no es cuestión de carácter, es un problema de todos.",
+        "⚓ Cargamos más liviano cuando alguien camina a nuestro lado."
+      ],
+      "frases_og_en": [
+        "🔍 Loneliness is a signal, not a personal failure.",
+        "💠 Call someone today. Let them hear your voice.",
+        "✨ Who in your life would notice if you went quiet?",
+        "⚓ Alone we feel the weight; together, we carry it."
+      ],
+      "colores": [
+        "#F1CF7E",
+        "#E83530",
+        "#AEA013",
+        "#65200B"
+      ],
+      "textColors": [
+        "#000000",
+        "#FFFFFF",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "fondo": "#D3D2CF",
+      "tarjeta": {
+        "titulo": "Estamos mejor si estamos juntos",
+        "parrafoTop": "[H]La soledad no siempre se ve.[/H] Muchas veces llega en medio de la gente, con el teléfono en la mano y nadie al otro lado que nos conozca de verdad. Los seres humanos somos criaturas sociales; necesitamos a otros para sostenernos.",
+        "subtitulo": "¿Qué lazos sostienen hoy tu vida, aunque no los notes?",
+        "parrafoBot": "[H]Podemos empezar pequeño.[/H] Una llamada, una comida compartida, un vecino al que saludamos por su nombre. Cada gesto de conexión le dice al cuerpo que no estamos solos, y eso también cuida la salud.",
+        "style": {
+          "accent": "#E2A512",
+          "paper": "#D3D2CF",
+          "ink": "#1C1A17",
+          "border": "#7F7E7C"
+        },
+        "marca": "Qué lazos sostienen"
+      },
+      "tarjeta_base": {
+        "titulo": "Estamos mejor si estamos juntos",
+        "parrafoTop": "[H]La soledad no siempre se ve.[/H] Muchas veces llega en medio de la gente, con el teléfono en la mano y nadie al otro lado que nos conozca de verdad. Los seres humanos somos criaturas sociales; necesitamos a otros para sostenernos.",
+        "subtitulo": "¿Qué lazos sostienen hoy tu vida, aunque no los notes?",
+        "parrafoBot": "[H]Podemos empezar pequeño.[/H] Una llamada, una comida compartida, un vecino al que saludamos por su nombre. Cada gesto de conexión le dice al cuerpo que no estamos solos, y eso también cuida la salud.",
+        "style": {
+          "accent": "#E2A512",
+          "paper": "#D3D2CF",
+          "ink": "#1C1A17",
+          "border": "#7F7E7C"
+        },
+        "marca": "Qué lazos sostienen"
+      },
+      "tarjeta_presentacion": {
+        "titulo": "Estamos mejor si estamos juntos",
+        "parrafoTop": "[H]La soledad no siempre se ve.[/H] Muchas veces llega en medio de la gente, con el teléfono en la mano y nadie al otro lado que nos conozca de verdad. Los seres humanos somos criaturas sociales; necesitamos a otros para sostenernos.",
+        "subtitulo": "¿Qué lazos sostienen hoy tu vida, aunque no los notes?",
+        "parrafoBot": "[H]Podemos empezar pequeño.[/H] Una llamada, una comida compartida, un vecino al que saludamos por su nombre. Cada gesto de conexión le dice al cuerpo que no estamos solos, y eso también cuida la salud.",
+        "style": {
+          "accent": "#E2A512",
+          "paper": "#D3D2CF",
+          "ink": "#1C1A17",
+          "border": "#7F7E7C"
+        },
+        "marca": "Qué lazos sostienen"
+      },
+      "tarjeta_en": {
+        "titulo": "We are better off together, really",
+        "parrafoTop": "[H]Loneliness does not always show.[/H] It often comes in the middle of a crowd, with a phone in hand and no one on the other end who truly knows us. We were made to be social creatures. We need others to hold us up, and we always have.",
+        "subtitulo": "Which bonds are holding your life up today, even if you do not notice them?",
+        "parrafoBot": "We can start small. [H]A phone call, a shared meal, a neighbor we greet by name.[/H] Each small act of connection tells the body that we are not alone, and that also looks after our health.",
+        "style": {
+          "accent": "#E2A512",
+          "paper": "#D3D2CF",
+          "ink": "#1C1A17",
+          "border": "#7F7E7C"
+        },
+        "marca": "even if you"
+      },
+      "tarjeta_base_en": {
+        "titulo": "We are better off together, really",
+        "parrafoTop": "[H]Loneliness does not always show.[/H] It often comes in the middle of a crowd, with a phone in hand and no one on the other end who truly knows us. We were made to be social creatures. We need others to hold us up, and we always have.",
+        "subtitulo": "Which bonds are holding your life up today, even if you do not notice them?",
+        "parrafoBot": "We can start small. [H]A phone call, a shared meal, a neighbor we greet by name.[/H] Each small act of connection tells the body that we are not alone, and that also looks after our health.",
+        "style": {
+          "accent": "#E2A512",
+          "paper": "#D3D2CF",
+          "ink": "#1C1A17",
+          "border": "#7F7E7C"
+        },
+        "marca": "even if you"
+      },
+      "tarjeta_presentacion_en": {
+        "titulo": "We are better off together, really",
+        "parrafoTop": "[H]Loneliness does not always show.[/H] It often comes in the middle of a crowd, with a phone in hand and no one on the other end who truly knows us. We were made to be social creatures. We need others to hold us up, and we always have.",
+        "subtitulo": "Which bonds are holding your life up today, even if you do not notice them?",
+        "parrafoBot": "We can start small. [H]A phone call, a shared meal, a neighbor we greet by name.[/H] Each small act of connection tells the body that we are not alone, and that also looks after our health.",
+        "style": {
+          "accent": "#E2A512",
+          "paper": "#D3D2CF",
+          "ink": "#1C1A17",
+          "border": "#7F7E7C"
+        },
+        "marca": "even if you"
+      },
+      "videoUrl": "https://duckduckgo.com/?q=!ducky+site:youtube.com+Juntos%3A%20El%20poder%20de%20la%20conexi%C3%B3n%20humana%20Vivek%20H.%20Murthy%20entrevista%20espa%C3%B1ol",
+      "videoUrl_en": "https://duckduckgo.com/?q=!ducky+site:youtube.com+Together%3A%20The%20Healing%20Power%20of%20Human%20Connection%20in%20a%20Sometimes%20Lonely%20World%20Vivek%20H.%20Murthy%20interview",
+      "_animo_promedio": 0.54,
+      "_valor_predominante": "relaciones_clave",
+      "_punto_ciclo_optimo": "cero",
+      "_nucleus": {
+        "book_grounding_anchors": {
+          "concepts": [
+            "la soledad como problema de salud pública que alimenta alcoholismo, depresión y ansiedad",
+            "el ser humano como criatura social que evolucionó para formar lazos duraderos",
+            "la conexión como práctica concreta que se puede construir incluso a distancia",
+            "la soledad como efecto visible en la escuela, el trabajo y la polarización social"
+          ],
+          "key_terms": [
+            "soledad",
+            "conexión humana",
+            "comunidad",
+            "salud pública",
+            "vínculos"
+          ],
+          "authorial_voice_notes": "Voz de médico y funcionario público que escribe con datos, historias personales y un tono cercano y esperanzador. Murthy combina su experiencia como cirujano general con relatos de pacientes y comunidades para mostrar que la soledad es una epidemia silenciosa. No es un libro académico frío: habla desde la empatía y la responsabilidad colectiva, invitando a actuar sin culpar, con la idea central de que estamos mejor si estamos juntos."
+        },
+        "og_phrases_es": [
+          {
+            "phrase": "🔍 Llama a alguien hoy. Un vínculo pequeño también sostiene.",
+            "rol_sinfonico": "profundizar",
+            "eje_animo": 0.6,
+            "eje_valor": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "activo",
+            "marca": "Un vínculo pequeño"
+          },
+          {
+            "phrase": "💠 ¿Cuántas personas sabrían si hoy no apareces?",
+            "rol_sinfonico": "abrir",
+            "eje_animo": 0.4,
+            "eje_valor": null,
+            "pilar": "familia",
+            "punto_optimo": "creativo",
+            "marca": "no apareces"
+          },
+          {
+            "phrase": "✨ La soledad no es cuestión de carácter, es un problema de todos.",
+            "rol_sinfonico": "aterrizar",
+            "eje_animo": 0.3,
+            "eje_valor": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero",
+            "marca": "no es cuestión"
+          },
+          {
+            "phrase": "⚓ Cargamos más liviano cuando alguien camina a nuestro lado.",
+            "rol_sinfonico": "resonar",
+            "eje_animo": 0.8,
+            "eje_valor": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "maximo",
+            "marca": "Cargamos más liviano"
+          }
+        ],
+        "og_phrases_en": [
+          {
+            "phrase": "🔍 Loneliness is a signal, not a personal failure.",
+            "role_symphonic": "land",
+            "mood_axis": 0.5,
+            "value_axis": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "activo",
+            "marca": "a signal"
+          },
+          {
+            "phrase": "💠 Call someone today. Let them hear your voice.",
+            "role_symphonic": "deepen",
+            "mood_axis": 0.7,
+            "value_axis": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "creativo",
+            "marca": "your voice"
+          },
+          {
+            "phrase": "✨ Who in your life would notice if you went quiet?",
+            "role_symphonic": "open",
+            "mood_axis": 0.4,
+            "value_axis": null,
+            "pilar": "familia",
+            "punto_optimo": "cero",
+            "marca": "went quiet"
+          },
+          {
+            "phrase": "⚓ Alone we feel the weight; together, we carry it.",
+            "role_symphonic": "resonate",
+            "mood_axis": 0.8,
+            "value_axis": null,
+            "pilar": "espiritualidad",
+            "punto_optimo": "maximo",
+            "marca": "we carry it"
+          }
+        ],
+        "edition_blocks_es": [
+          {
+            "gesture_type": "pregunta_directa",
+            "sensory_anchor": "vista",
+            "phrase": "🔭 ¿Cuándo fue la última vez que alguien supo cómo estabas sin que se lo dijeras?",
+            "rol_sinfonico": "abrir",
+            "eje_animo": 0.4,
+            "eje_valor": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "creativo",
+            "marca": "cómo estabas"
+          },
+          {
+            "gesture_type": "imagen_concreta",
+            "sensory_anchor": "tacto",
+            "phrase": "🧶 Un abrazo, una mano en el hombro, una voz conocida: el cuerpo también lo registra.",
+            "rol_sinfonico": "profundizar",
+            "eje_animo": 0.6,
+            "eje_valor": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero",
+            "marca": "una voz conocida"
+          },
+          {
+            "gesture_type": "aforismo_autorial",
+            "sensory_anchor": "espacio",
+            "phrase": "🏛️ Fuimos hechos para vivir en comunidad, y la soledad es una señal, no una falla personal.",
+            "rol_sinfonico": "aterrizar",
+            "eje_animo": 0.5,
+            "eje_valor": null,
+            "pilar": "familia",
+            "punto_optimo": "activo",
+            "marca": "vivir en comunidad"
+          },
+          {
+            "gesture_type": "instruccion_sensorial",
+            "sensory_anchor": "movimiento",
+            "phrase": "🌊 Quédate un segundo más con quien tienes enfrente; el cuerpo nota la diferencia.",
+            "rol_sinfonico": "resonar",
+            "eje_animo": 0.7,
+            "eje_valor": null,
+            "pilar": "salud_fisica",
+            "punto_optimo": "cero",
+            "marca": "la diferencia"
+          }
+        ],
+        "edition_blocks_en": [
+          {
+            "gesture_type": "direct_question",
+            "sensory_anchor": "time",
+            "phrase": "🕰️ When was the last time someone knew how you were doing without you saying a word?",
+            "role_symphonic": "open",
+            "mood_axis": 0.3,
+            "value_axis": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "cero",
+            "marca": "how you were doing"
+          },
+          {
+            "gesture_type": "sensory_instruction",
+            "sensory_anchor": "touch",
+            "phrase": "🧶 Put a hand on your shoulder and hold it there. Your body registers a kind touch, even from yourself.",
+            "role_symphonic": "deepen",
+            "mood_axis": 0.6,
+            "value_axis": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "activo",
+            "marca": "even from yourself"
+          },
+          {
+            "gesture_type": "concrete_image",
+            "sensory_anchor": "hearing",
+            "phrase": "🎧 Human beings are built to live in groups. Loneliness is a signal that something needs tending, not a personal failure.",
+            "role_symphonic": "land",
+            "mood_axis": 0.5,
+            "value_axis": "social_bonds",
+            "pilar": "familia",
+            "punto_optimo": "activo",
+            "marca": "something needs tending"
+          },
+          {
+            "gesture_type": "sensory_instruction",
+            "sensory_anchor": "space",
+            "phrase": "🗺️ Stay one second longer with the person in front of you. Notice how the moment feels different when you do.",
+            "role_symphonic": "resonate",
+            "mood_axis": 0.7,
+            "value_axis": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "creativo",
+            "marca": "one second longer"
+          }
+        ]
+      },
+      "_grounding_judge": {
+        "es": {
+          "grounded_score": 0.55,
+          "uses_book_specific_concepts": true,
+          "could_apply_to_any_book": false,
+          "feels_like_back_cover_meta_description": false,
+          "reason": "The content draws on concepts from the ground truth: loneliness as a condition, humans as social creatures, the body registering connection, and the idea that we are better together. However, several phrases (e.g., 'Podemos empezar pequeño', 'Quédate un segundo más') are generic wellness language, and the book-specific terms like public health epidemic, Covid-19, polarization, and schools are absent."
+        },
+        "en": {
+          "grounded_score": 0.35,
+          "uses_book_specific_concepts": false,
+          "could_apply_to_any_book": true,
+          "feels_like_back_cover_meta_description": false,
+          "reason": "The content touches on loneliness and human social nature, which echo the book's theme, but never references its specific concepts such as loneliness as a public health epidemic, the Surgeon General framing, Covid-19 polarization, or its named strategies. Phrases like 'we are better off together' and 'stay one second longer' are generic self-help language that could fit any connection-themed book."
+        }
+      },
+      "_voice_verdict": {
+        "consolidated": "pagina",
+        "confidence": 0.85,
+        "es": {
+          "verdict": "pagina",
+          "confidence": 0.85,
+          "reason": "Voz directa del libro con preguntas al lector, sin referencias meta al libro ni al autor.",
+          "elapsed_ms": 977,
+          "usage": {
+            "prompt_tokens": 904,
+            "completion_tokens": 59,
+            "total_tokens": 963
+          },
+          "error": null
+        },
+        "en": {
+          "verdict": "pagina",
+          "confidence": 0.85,
+          "reason": "Voz directa del libro, pregunta retórica al lector, sin referencias meta ni resumen externo.",
+          "elapsed_ms": 1349,
+          "usage": {
+            "prompt_tokens": 845,
+            "completion_tokens": 61,
+            "total_tokens": 906
+          },
+          "error": null
+        },
+        "circuit_tripped": false,
+        "should_reextract": false,
+        "total_tokens": 1869,
+        "total_ms": 1349
+      },
+      "_visual": {
+        "synthesis_inputs": {
+          "hue_primary": 42.3,
+          "adjusted_hue": 42.3,
+          "saturation": "vivid",
+          "saturation_value": 0.8,
+          "lightness_paper": "medium_light",
+          "paper_lightness_value": 0.82,
+          "temperature_shift": 0,
+          "palette_strategy": "portada",
+          "hue_secondary": 1.6
+        },
+        "contrast_ratio": "11.48",
+        "paper_is_dark": false,
+        "cssVars": {
+          "--palette-0": "#F1CF7E",
+          "--palette-1": "#E83530",
+          "--palette-2": "#AEA013",
+          "--palette-3": "#65200B",
+          "--accent": "#E2A512",
+          "--accent-soft": "#E2A51238",
+          "--accent-glow": "#E2A5126b",
+          "--paper": "#D3D2CF",
+          "--ink": "#1C1A17",
+          "--border": "#7F7E7C",
+          "--highlight-bg": "#C79110d9",
+          "--highlight-ink": "#FFFFFF",
+          "--typography-stack": "'Crimson Pro', 'Source Serif Pro', Georgia, serif",
+          "--line-height": 1.65,
+          "--letter-spacing": 0.2,
+          "--paragraph-gap": 1,
+          "--font-size-scale": 1,
+          "--word-spacing-scale": 1,
+          "--card-radius": "8px",
+          "--highlight-radius": "5px"
+        }
+      },
+      "_edition_meta": {
+        "gesture_types_es": [
+          "pregunta_directa",
+          "imagen_concreta",
+          "aforismo_autorial",
+          "instruccion_sensorial"
+        ],
+        "gesture_types_en": [
+          "direct_question",
+          "sensory_instruction",
+          "concrete_image",
+          "sensory_instruction"
+        ],
+        "distinct_types_es": 4,
+        "distinct_types_en": 3
+      },
+      "_quality_warning": {
+        "overall": "pass_with_warnings",
+        "warnings": [
+          "voice_judge_extended_degraded_sprint: phrases siguen \"fuera\" después de regenerar (Capa A Pilar 2)"
+        ]
+      },
+      "_inputs_snapshot": "2026-12-27T23-22-42",
+      "_crono": {
+        "dia": "lunes",
+        "hora": 7,
+        "franja": "manana",
+        "energia": 0.8,
+        "modo": "activacion_gentil",
+        "descripcion_dia": "Lunes requiere entrada suave. El lector está reentrando al modo productivo.",
+        "descripcion_franja": "Mañana: cortisol alto, acción. Directo, claro, con propósito."
+      },
+      "_metrics": {
+        "tokens_total": 138863,
+        "tokens_by_phase": {
+          "grounding": 0,
+          "anchors": 29206,
+          "palette": 0,
+          "content_es": 39221,
+          "judge_es": 2091,
+          "content_en": 32976,
+          "judge_en": 2049,
+          "voice": 1869,
+          "voice_extended": 31451,
+          "highlight_judge_es_parrafoTop": 1201,
+          "highlight_judge_es_parrafoBot": 1217,
+          "highlight_judge_en_parrafoTop": 1162,
+          "highlight_judge_en_parrafoBot": 1186,
+          "csal": 6455
+        },
+        "elapsed_ms_total": 34250,
+        "elapsed_ms_by_phase": {
+          "grounding": 2,
+          "anchors": 4172,
+          "palette": 0,
+          "cover_fallback": 2013,
+          "content_es": 16612,
+          "judge_es": 1540,
+          "content_en": 4897,
+          "judge_en": 1216,
+          "voice": 1350,
+          "voice_extended": 2443,
+          "highlight_judge": 4005,
+          "lens_compatibility": 769,
+          "csal": 9085,
+          "post_processing": 13865
+        },
+        "llm_calls_count": 40,
+        "models_used": [
+          "claude-haiku-5-5"
+        ],
+        "pipeline_version": "nucleus-canonical-v3",
+        "final_validation": "pass_with_warnings",
+        "judge_degradations": [],
+        "portada_auto_healed": false,
+        "highlights_auto_corrected": 0,
+        "highlight_degradations": [],
+        "lens_compat_degraded": false,
+        "voice_judge_extended_degraded": true,
+        "voice_judge_extended_regenerations": 1,
+        "csal_degraded": false
+      },
+      "_lens_compatibility": {
+        "chronobiology": 0.1,
+        "game-theory": 0.1,
+        "self-knowledge": 0.4,
+        "pilares": {
+          "cuerpo": 0.5,
+          "mente": 0.6,
+          "negocio": 0.1,
+          "familia": 0.5,
+          "espiritu": 0.3,
+          "relaciones": 0.95,
+          "finanzas": 0.05
+        },
+        "hawkins": 0.1
+      },
+      "_hawkins_range": [
+        310,
+        500
+      ],
+      "_chronobiology_optimal": {
+        "preferred_franjas": [
+          "tarde"
+        ],
+        "preferred_dias": [],
+        "energy_minimum_required": 0.6
+      },
+      "_csal": {
+        "trigger_situations": [
+          "cuando te sientes solo aunque estés rodeado de gente",
+          "cuando extrañas a alguien y no sabes cómo acercarte",
+          "cuando las redes sociales te hacen sentir más aislado",
+          "cuando la pandemia te dejó sin tu círculo de siempre",
+          "cuando trabajas a distancia y casi no hablas con nadie",
+          "cuando tus hijos sienten soledad en el colegio",
+          "cuando notas que tu comunidad se está dividiendo",
+          "cuando la polarización te aleja de tu familia",
+          "antes de llamar a un amigo que hace tiempo no ves",
+          "después de mudarte y no conocer a nadie",
+          "cuando sientes que nadie sabe realmente cómo estás",
+          "cuando bebes o te refugias en algo para no sentirte solo",
+          "cuando la ansiedad te hace encerrarte",
+          "cuando tu pareja y tú se sienten distantes",
+          "cuando cuidas a un familiar y pierdes tu vida social",
+          "cuando envejeces y tus amistades se van apagando",
+          "cuando te cuesta pedir ayuda a otros",
+          "cuando quieres formar lazos más profundos con tus vecinos",
+          "después de una pérdida y no sabes con quién hablar",
+          "cuando tu trabajo te consume y no tienes tiempo para otros",
+          "cuando sientes que pertenecer a algo ya no es posible",
+          "cuando quieres ayudar a alguien que se ve aislado",
+          "cuando buscas una comunidad donde sentirte aceptado",
+          "cuando la vida digital reemplaza las conversaciones cara a cara",
+          "cuando dudas si tu soledad es un problema de salud",
+          "cuando quieres reconectar con viejos amigos después de años",
+          "cuando te sientes invisible en tu lugar de trabajo",
+          "cuando tu familia está lejos y la extrañas cada día",
+          "cuando buscas formas concretas de conectar sin estar presente",
+          "cuando reconoces que la soledad te afecta el cuerpo",
+          "cuando quieres entender por qué necesitamos a otros",
+          "cuando te preguntas cómo construir relaciones duraderas",
+          "cuando te sientes desconectado de tu propia familia"
+        ],
+        "trigger_keywords": {
+          "emociones": [
+            "soledad",
+            "solo",
+            "sola",
+            "aislado",
+            "aislada",
+            "vacío",
+            "vacía",
+            "abandonado",
+            "abandonada",
+            "extrañar",
+            "nostalgia",
+            "tristeza",
+            "ansiedad",
+            "desconexión",
+            "invisible",
+            "incomprendido",
+            "incomprendida",
+            "pertenecer",
+            "loneliness",
+            "lonely",
+            "isolated",
+            "empty",
+            "disconnected",
+            "belonging",
+            "conexión",
+            "connection",
+            "community"
+          ],
+          "objetos": [
+            "celular",
+            "redes sociales",
+            "pantalla",
+            "grupo de WhatsApp",
+            "amigos",
+            "familia",
+            "vecinos",
+            "comunidad",
+            "colegio",
+            "hijos",
+            "pareja",
+            "abrazo",
+            "mensaje",
+            "llamada",
+            "mesa",
+            "café",
+            "pandemia"
+          ],
+          "contextos": [
+            "en casa",
+            "trabajo remoto",
+            "home office",
+            "la escuela",
+            "la oficina",
+            "mudanza",
+            "pandemia",
+            "Covid",
+            "barrio",
+            "colonia",
+            "reunión familiar",
+            "fin de semana",
+            "noche",
+            "después del trabajo",
+            "distancia",
+            "grupo de amigos",
+            "comunidad",
+            "polarización"
+          ],
+          "verbos": [
+            "extrañar",
+            "llamar",
+            "reconectar",
+            "encerrarse",
+            "aislarse",
+            "acercarse",
+            "convivir",
+            "platicar",
+            "visitar",
+            "escuchar",
+            "pedir ayuda",
+            "compartir",
+            "abrazar",
+            "reunirse",
+            "construir"
+          ]
+        },
+        "concept_tags": [
+          "la soledad como problema de salud pública",
+          "soledad como epidemia silenciosa",
+          "la soledad y el alcoholismo",
+          "la soledad y la depresión y ansiedad",
+          "el ser humano como criatura social",
+          "la conexión como necesidad evolutiva",
+          "lazos duraderos y pertenencia",
+          "conexión a distancia durante la pandemia",
+          "soledad y rendimiento escolar infantil",
+          "soledad y rendimiento laboral",
+          "polarización social y aislamiento",
+          "Vivek Murthy cirujano general",
+          "la soledad no es una falla personal",
+          "comunidad como antídoto a la soledad",
+          "estamos mejor si estamos juntos",
+          "estrategias concretas para conectar",
+          "soledad y salud física",
+          "el ser humano evolucionó para compartir experiencias vitales"
+        ],
+        "anti_patterns": [
+          "recetas de productividad laboral",
+          "finanzas personales e inversiones",
+          "dietas y pérdida de peso",
+          "manuales de programación",
+          "técnicas de meditación para dormir",
+          "tratamiento clínico de depresión mayor",
+          "diagnóstico psiquiátrico individual",
+          "consejos legales o médicos específicos",
+          "estrategias de marketing digital",
+          "crianza con enfoque en disciplina estricta"
+        ],
+        "bloques": [
+          {
+            "index": 0,
+            "emoji_specific": "🫂"
+          },
+          {
+            "index": 1,
+            "emoji_specific": "🤝"
+          },
+          {
+            "index": 2,
+            "emoji_specific": "🏘️"
+          },
+          {
+            "index": 3,
+            "emoji_specific": "🧑‍🤝‍🧑"
+          }
+        ]
+      },
+      "_voice_judge_extended_verdicts": {
+        "es": {
+          "og_phrases": [
+            {
+              "category": "dentro",
+              "confidence": 0.7,
+              "reason": "Es una exhortación directa del autor al lector, escrita como voz propia del texto y no como descripción del libro desde afuera; podría ser moraleja, lo que añade ambigüedad."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "Es una pregunta retórica en voz directa dirigida al lector, dentro de la narración, no una descripción externa del libro."
+            },
+            {
+              "category": "fuera",
+              "confidence": 0.8,
+              "reason": "Suena a una moraleja o tesis que resume el mensaje del libro, hablando sobre su contenido desde afuera en lugar de ser una frase narrada dentro de la obra."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una afirmación en primera persona plural con voz autoral que parece escrita dentro del libro como reflexión, no una descripción externa del contenido."
+            }
+          ],
+          "edition_blocks": [
+            {
+              "category": "dentro",
+              "confidence": 0.82,
+              "reason": "Es una pregunta retórica en voz directa del narrador, no una descripción externa; parece escrita dentro de la obra para interpelar al lector."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una imagen poética en primera escritura que el autor pone dentro del texto, no una descripción externa del libro ni su sinopsis o reseña."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.7,
+              "reason": "Es una afirmación en voz autoral que presenta una idea directamente, no describe el libro desde afuera; funciona como moraleja interna del texto."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una exhortación directa en voz autoral, como si estuviera escrita en el cuerpo del libro, no describiendo el libro desde afuera."
+            }
+          ]
+        },
+        "en": {
+          "og_phrases": [
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una afirmación de voz autoral que enuncia una idea como parte del contenido, no describe el libro desde afuera; se lee como texto interno del libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.72,
+              "reason": "The sentence is an imperative addressed directly to the reader, reading as the author's own exhortation inside the text rather than a description of the book from outside."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "The sentence is a direct second-person question addressed to the reader, sounding like the author's own voice inside the text rather than commentary describing the book from outside."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una máxima en voz autoral que aparece como contenido del libro, no como descripción externa; reflexiona directamente en lugar de hablar del texto."
+            }
+          ],
+          "edition_blocks": [
+            {
+              "category": "dentro",
+              "confidence": 0.82,
+              "reason": "The sentence is a direct rhetorical question addressed to the reader in the author's own voice, reading like text inside the book rather than a description of it."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "La frase es una instrucción en segunda persona que forma parte del contenido del libro, guiando al lector directamente, no habla sobre el libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.72,
+              "reason": "The sentences read as the author's own voice making a claim within the text, a thesis or insight stated directly rather than a description of a book written by someone else."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una exhortación directa en voz autoral, como si fuera parte del texto del libro, no una descripción externa sobre el libro."
+            }
+          ]
+        }
+      },
+      "_manual": true,
+      "_manual_generated_at": "2026-12-27T23:23:30.870Z",
+      "_slug": "juntos-el-poder-de-la-conexion-humana",
+      "_edicion_numero": 134,
+      "_musica": {
+        "resuelto_el": "2026-12-27",
+        "juez": "claude-haiku-5-5+completar",
+        "sinfonia": "Bridge Over Troubled Water: una voz que tiende la mano, justo lo que pide el libro sobre la conexión.",
+        "candidatos": [
+          {
+            "id": "324127934",
+            "cancion": "Bridge Over Troubled Water",
+            "artista": "Simon & Garfunkel",
+            "album": "Bridge Over Troubled Water",
+            "genero": "Pop",
+            "dur": 296,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/9b/60/e79b60c4-4971-aed9-92aa-db57d453cd42/mzaf_12057489393656620288.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/bridge-over-troubled-water/324127933?i=324127934&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a3/84/0a/a3840a6d-44e8-0afe-fc3e-316c517dddfe/5099749521421.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "resonar",
+            "pie": "Dos voces que se turnan para cruzar el puente.",
+            "pie_en": "Two voices take turns crossing the bridge together.",
+            "frase_eco": "Cargamos más liviano cuando alguien camina a nuestro lado."
+          }
+        ]
+      },
+      "tienda_compra": {
+        "tienda": "casadelibro",
+        "url": "https://casadelibro.com.mx/productos/juntos/",
+        "isbn": "9786075691794",
+        "revisado": "2026-12-27"
+      },
+      "_marcas": "guion",
+      "_video": {
+        "resuelto_el": "2026-12-27",
+        "juez": "claude-haiku-5-5",
+        "sinfonia": "Elegiría 'Murthy en Commonwealth Club' para abrir, '4-Pel_rL9Tc' para profundizar y 'Murthy con Simon Sinek' para resonar, porque los tres tocan vínculo, cuerpo y pertenencia con la voz del autor.",
+        "candidatos": [
+          {
+            "id": "ADx_3nivkJU",
+            "titulo": "Former U.S. Surgeon General Vivek Murthy: Fighting Loneliness During COVID-19 And Beyond",
+            "canal": "Commonwealth Club World Affairs of California",
+            "dur": 3493,
+            "armonia": 9,
+            "rol": "aterrizar",
+            "tipo": "autor_habla",
+            "relacion": "acompana",
+            "idioma": "en",
+            "frase_eco": "🏛️ Fuimos hechos para vivir en comunidad, y la soledad es una señal, no una falla personal.",
+            "pie": "Murthy presenta sus cuatro estrategias contra la soledad en una charla con Lucy Kalanithi.",
+            "pie_en": "Murthy lays out four strategies against loneliness in a conversation with Lucy Kalanithi."
+          },
+          {
+            "id": "7xsueRaWSa8",
+            "titulo": "The Cure for Loneliness with U.S. Surgeon General Vivek Murthy | A Bit of Optimism Podcast",
+            "canal": "Simon Sinek",
+            "dur": 3021,
+            "armonia": 8,
+            "rol": "resonar",
+            "tipo": "autor_habla",
+            "relacion": "acompana",
+            "idioma": "en",
+            "frase_eco": "⚓ Cargamos más liviano cuando alguien camina a nuestro lado.",
+            "pie": "Murthy y Simon Sinek hablan de dónde encontrar pertenencia cuando la soledad es epidemia. Cincuenta minutos.",
+            "pie_en": "Murthy and Simon Sinek talk about where to find belonging when loneliness is an epidemic. Fifty minutes."
+          },
+          {
+            "id": "4-Pel_rL9Tc",
+            "titulo": "Obama's Surgeon General Reveals The Power Of Human Connection in a Lonely World | Vivek Mu",
+            "canal": "Dr Rangan Chatterjee",
+            "dur": 4850,
+            "armonia": 8,
+            "rol": "profundizar",
+            "tipo": "autor_habla",
+            "relacion": "acompana",
+            "idioma": "en",
+            "frase_eco": "🧶 Un abrazo, una mano en el hombro, una voz conocida: el cuerpo también lo registra.",
+            "pie": "Murthy conversa a fondo sobre la autenticidad y la vulnerabilidad. Hora y veinte, en inglés.",
+            "pie_en": "Murthy talks at length about authenticity and vulnerability. An hour and twenty minutes, in English."
+          }
+        ]
+      },
+      "portada_app": {
+        "src": "https://app.triggui.com/portadas/juntos-el-poder-de-la-conexion-humana.1ce380bb2d.640.webp",
+        "srcset": "https://app.triggui.com/portadas/juntos-el-poder-de-la-conexion-humana.1ce380bb2d.640.webp 640w, https://app.triggui.com/portadas/juntos-el-poder-de-la-conexion-humana.1ce380bb2d.1280.webp 1280w",
+        "w": 1999,
+        "h": 3000,
+        "origen": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/62/c2/be/62c2be8f-6ff3-5a4b-7549-5c4e45c08a7b/9788491992813.jpg/3000x3000bb.jpg",
+        "de": "e8a4b3303c83",
+        "fecha": "2026-12-27"
+      }
+    },
+    {
       "titulo": "El Alquimista",
       "autor": "Paulo Coelho",
       "tagline": "",
@@ -73206,7 +74090,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-23T23:23:25.337Z",
+      "_audit_timestamp": "2026-12-27T23:23:33.775Z",
       "_musica": {
         "resuelto_el": "2026-08-31",
         "juez": "gpt-4o-mini",
@@ -81773,7 +82657,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-23T23:23:25.337Z",
+      "_audit_timestamp": "2026-12-27T23:23:33.775Z",
       "_musica": {
         "resuelto_el": "2026-09-19",
         "juez": "gpt-4o-mini+rescate+completar",
@@ -83471,7 +84355,7 @@
         }
       },
       "_musica": {
-        "resuelto_el": "2026-11-26",
+        "resuelto_el": "2026-12-27",
         "juez": "gpt-4o-mini+completar",
         "sinfonia": "Elegiría esta pieza por su capacidad de profundizar en la reflexión sobre el tiempo, acompañando la lectura con su calma y belleza.",
         "candidatos": [
@@ -83506,6 +84390,54 @@
             "pie": "De las que se cantan con los brazos arriba.",
             "pie_en": "The kind you sing with your arms up.",
             "frase_eco": "🧭 ¿Qué pasaría si comenzarás a ser amable contigo mismo con el tiempo?"
+          },
+          {
+            "id": "1108278678",
+            "cancion": "Summer - Piano Solo Feature - (Arr. for Symphonic Band By Taiki Saijo)",
+            "artista": "オリタ ノボッタ指揮 シエナ・ウインド・オーケストラ",
+            "album": "Super Sound Collection 2016",
+            "genero": "Classical",
+            "dur": 226,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/50/cf/dd/50cfddf9-3143-d12f-ec6c-3f1e85593018/mzaf_17458965375189798572.plus.aac.p.m4a",
+            "link": "https://music.apple.com/us/album/summer-piano-solo-feature-arr-for-symphonic-band-by/1108278580?i=1108278678&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4e/dc/32/4edc3213-c4eb-6d2f-89bf-92a8a49122c1/AVCL-25891.jpg/600x600bb.jpg",
+            "armonia": 7,
+            "rol": "abrir",
+            "pie": "Un piano que canta mientras la tarde se abre.",
+            "pie_en": "A piano singing while the afternoon opens up.",
+            "frase_eco": "🕰️ Terminó a las tres y no llenó el hueco con otra junta."
+          },
+          {
+            "id": "1833150987",
+            "cancion": "Speak Softly Love (From \"The Godfather\")",
+            "artista": "Claire Jones",
+            "album": "Screen Serenade",
+            "genero": "Clásica",
+            "dur": 110,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/b5/cc/5bb5cc43-ecb9-322c-ef2c-fb30abcfec16/mzaf_16215849584991176242.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/speak-softly-love-from-the-godfather/1833150797?i=1833150987&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/cb/b9/9ecbb93e-b7c5-9771-c170-2a0294c777db/717.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "profundizar",
+            "pie": "Un piano que se queda a tu lado mientras piensas.",
+            "pie_en": "A piano that stays beside you while you think.",
+            "frase_eco": ""
+          },
+          {
+            "id": "267097786",
+            "cancion": "Summer",
+            "artista": "Angèle Dubeau & La Pietà",
+            "album": "Fairy Tale",
+            "genero": "Clásica",
+            "dur": 240,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/33/2a/8d332ab8-3a96-3fce-8026-7031905f1353/mzaf_13591382784380977284.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/summer/267097773?i=267097786&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/8b/66/cd/8b66cdff-7c5a-2d36-5181-ada310025411/dj.kepdhpsv.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "abrir",
+            "pie": "Suena a tarde libre sin nada pendiente.",
+            "pie_en": "It sounds like an afternoon with nothing pending.",
+            "frase_eco": "🕰️ Terminó a las tres y no llenó el hueco con otra junta."
           }
         ]
       },
@@ -94625,7 +95557,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-23T23:23:25.337Z",
+      "_audit_timestamp": "2026-12-27T23:23:33.775Z",
       "_musica": {
         "resuelto_el": "2026-08-31",
         "juez": "gpt-4o-mini",
@@ -159862,7 +160794,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-23T23:23:25.337Z",
+      "_audit_timestamp": "2026-12-27T23:23:33.775Z",
       "_musica": {
         "resuelto_el": "2026-11-23",
         "juez": "pool-emergencia+completar",
@@ -161648,9 +162580,9 @@
     }
   ],
   "meta": {
-    "next_edition_number": 133,
-    "total": 190,
-    "last_audit": "2026-12-23T23:23:25.337Z",
+    "next_edition_number": 135,
+    "total": 187,
+    "last_audit": "2026-12-27T23:23:33.775Z",
     "healing_rotation_idx": 56,
     "last_healing_book": "Wu Wei. La vía del no actuar o cómo seguir el ritmo natural de la vida",
     "last_healing_timestamp": "2026-10-25T19:20:52.219Z"
