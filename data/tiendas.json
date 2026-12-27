@@ -1,18 +1,18 @@
 {
  "version": 1,
- "generado": "2026-12-27T08:56:34.245Z",
+ "generado": "2026-12-27T11:52:46.878Z",
  "regla": "En México, «Comprar» lleva a Casa del Libro si tiene el libro físico con existencias; si no, a Gandhi; si ninguna, a la búsqueda de Gandhi por título (Badir, 2 y 14 de noviembre de 2026, B417).",
  "fuentes": {
   "contenido.json": 186,
   "contenido_kids.json": 71
  },
  "resumen": {
-  "ninguna": 697,
+  "ninguna": 700,
   "gandhi": 181,
   "casadelibro": 359,
   "motivos": {
-   "agotado": 323,
-   "sin_coincidencia": 368,
+   "agotado": 325,
+   "sin_coincidencia": 369,
    "autor_desconocido": 6
   }
  },
@@ -2499,6 +2499,10 @@
    "gandhi": null,
    "motivo": "sin_coincidencia",
    "revisado": "2026-12-27",
+   "titulos_tienda": [
+    "CEO H.U.M.A.N.",
+    "CEO Human"
+   ],
    "fuentes": [
     "contenido.json"
    ]
@@ -2855,11 +2859,11 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido.json"
-   ],
    "titulos_tienda": [
     "El sistema Clockwork"
+   ],
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "cocomelon jj__cocomelon": {
@@ -3313,11 +3317,11 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido.json"
-   ],
    "titulos_tienda": [
     "Contagioso"
+   ],
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "conversaciones con steve jobs un revolucionario silencioso__angela caramanzana gonzalez": {
@@ -5573,13 +5577,13 @@
    "titulo": "Don't Believe Everything You Think",
    "autor": "Joseph Nguyen",
    "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/no-te-creas-todo-lo-que-piensas1/",
-   "isbn": "9786073847391",
+   "url": "https://casadelibro.com.mx/productos/no-te-creas-todo-lo-que-piensas/",
+   "isbn": "9786073853033",
    "idioma": null,
    "casadelibro": {
     "nombre": "No te creas todo lo que piensas",
-    "url": "https://casadelibro.com.mx/productos/no-te-creas-todo-lo-que-piensas1/",
-    "isbn": "9786073847391",
+    "url": "https://casadelibro.com.mx/productos/no-te-creas-todo-lo-que-piensas/",
+    "isbn": "9786073853033",
     "disponible": true
    },
    "gandhi": {
@@ -5596,11 +5600,11 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido.json"
-   ],
    "titulos_tienda": [
     "No te creas todo lo que piensas"
+   ],
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "donde acaba el arcoíris__cornelia funke": {
@@ -6865,7 +6869,7 @@
     "autores": [
      "Robin Sharma"
     ],
-    "url": "https://www.gandhi.com.mx/el-club-de-las-5-de-la-mañana-9786073830300/p",
+    "url": "https://www.gandhi.com.mx/el-club-de-las-5-de-la-ma%C3%B1ana-9786073830300/p",
     "isbn": "9786073830300",
     "idioma": null,
     "tipo": "Tapa blanda",
@@ -7014,10 +7018,10 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
+   "autor_tienda": "*",
    "fuentes": [
     "contenido_kids.json"
-   ],
-   "autor_tienda": "*"
+   ]
   },
   "el curioso incidente del perro a medianoche__mark haddon": {
    "titulo": "El curioso incidente del perro a medianoche",
@@ -9508,7 +9512,7 @@
     "autores": [
      "René Goscinny"
     ],
-    "url": "https://www.gandhi.com.mx/el-pequeño-nicolas-9791387996185/p",
+    "url": "https://www.gandhi.com.mx/el-peque%C3%B1o-nicolas-9791387996185/p",
     "isbn": "9791387996185",
     "idioma": null,
     "tipo": "Tapa blanda",
@@ -10218,7 +10222,10 @@
     "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-27"
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido_kids.json"
+   ]
   },
   "el prozac de séneca__clay newman": {
    "titulo": "El prozac de Séneca",
@@ -10873,10 +10880,10 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
+   "autor_tienda": "*",
    "fuentes": [
     "contenido_kids.json"
-   ],
-   "autor_tienda": "*"
+   ]
   },
   "el sueño de alicia__eduardo punset": {
    "titulo": "El sueño de Alicia",
@@ -11402,11 +11409,11 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido_kids.json"
-   ],
    "titulos_tienda": [
     "Fábulas de Esopo"
+   ],
+   "fuentes": [
+    "contenido_kids.json"
    ]
   },
   "el árbol generoso__shel silverstein": {
@@ -12570,11 +12577,11 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido.json"
-   ],
    "titulos_tienda": [
     "Aprender a fluir"
+   ],
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "finding the next steve jobs: how to find hire keep and nurture creative talent__nolan bushnell": {
@@ -12932,6 +12939,37 @@
     "libros_master_kids.csv"
    ]
   },
+  "geronimo stilton: el gran libro del espacio__geronimo stilton": {
+   "titulo": "Geronimo Stilton: El gran libro del espacio",
+   "autor": "Geronimo Stilton",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/geronimo-stilton-el-gran-libro-del-espacio/",
+   "isbn": "9786070792618",
+   "idioma": null,
+   "casadelibro": {
+    "nombre": "Geronimo Stilton. El gran libro del espacio",
+    "url": "https://casadelibro.com.mx/productos/geronimo-stilton-el-gran-libro-del-espacio/",
+    "isbn": "9786070792618",
+    "disponible": true
+   },
+   "gandhi": {
+    "nombre": "Geronimo Stilton. El amor es como el queso",
+    "autores": [
+     "Geronimo Stilton"
+    ],
+    "url": "https://www.gandhi.com.mx/geronimo-stilton--el-amor-es-como-el-queso-9786070706691/p",
+    "isbn": "9786070706691",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": true,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido_kids.json"
+   ]
+  },
   "gestalt para principiantes__sergio sinay": {
    "titulo": "Gestalt para Principiantes",
    "autor": "Sergio Sinay",
@@ -13068,11 +13106,11 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido.json"
-   ],
    "titulos_tienda": [
     "Haz espacio en tu vida"
+   ],
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "goosebumps__r l stine": {
@@ -15238,13 +15276,13 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido_kids.json"
-   ],
    "titulos_tienda": [
     "La bella durmiente"
    ],
-   "autor_tienda": "*"
+   "autor_tienda": "*",
+   "fuentes": [
+    "contenido_kids.json"
+   ]
   },
   "la bella durmiente__charles perrault": {
    "titulo": "La bella durmiente",
@@ -15467,6 +15505,36 @@
    "revisado": "2026-11-14",
    "fuentes": [
     "libros_master_kids.csv"
+   ]
+  },
+  "la casa del árbol: dinosaurios al atardecer__mary pope osborne": {
+   "titulo": "La casa del árbol: Dinosaurios al atardecer",
+   "autor": "Mary Pope Osborne",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "DINOSAURIOS AL ATARDECER = DINOSAURS BEFORE DARK",
+    "autores": [
+     "Mary Pope Osborne"
+    ],
+    "url": "https://www.gandhi.com.mx/dinosaurios-al-atardecer---dinosaurs-before-dark-9781930332492/p",
+    "isbn": "9781930332492",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
+   "titulos_tienda": [
+    "Dinosaurios al atardecer",
+    "La casa del árbol 1 Dinosaurios al atardecer"
+   ],
+   "fuentes": [
+    "contenido_kids.json"
    ]
   },
   "la ciencia de hacerse rico__wallace d. wattles": {
@@ -16133,13 +16201,13 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido_kids.json"
-   ],
    "titulos_tienda": [
     "La cigarra y la hormiga"
    ],
-   "autor_tienda": "*"
+   "autor_tienda": "*",
+   "fuentes": [
+    "contenido_kids.json"
+   ]
   },
   "la inflamación de la mente__edward bullmore": {
    "titulo": "La inflamación de la mente",
@@ -18515,11 +18583,11 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido.json"
-   ],
    "titulos_tienda": [
     "Las leyes del éxito"
+   ],
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "lead like jesus: lessons from the greatest leadership role model of all time__kenneth h. blanchard": {
@@ -20158,6 +20226,21 @@
     "contenido_kids.json"
    ]
   },
+  "max your brain: the complete visual programme__james harrison y mike hobbs": {
+   "titulo": "Max Your Brain: The complete visual programme",
+   "autor": "James Harrison y Mike Hobbs",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": null,
+   "motivo": "sin_coincidencia",
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "max your brain: the complete visual programme__tony buzan": {
    "titulo": "Max Your Brain: The complete visual programme",
    "autor": "Tony Buzan",
@@ -20309,11 +20392,11 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido.json"
-   ],
    "titulos_tienda": [
     "Metahumano"
+   ],
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "mi primer libro de astrología__david pond": {
@@ -23380,6 +23463,35 @@
     "contenido_kids.json"
    ]
   },
+  "que te sobre dinero__rich bertheau": {
+   "titulo": "Que te sobre dinero",
+   "autor": "Rich Bertheau",
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/que-te-sobre-dinero-9781637658703/p",
+   "isbn": "9781637658703",
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "Que te sobre dinero: La guía definitiva para tu paz financiera",
+    "autores": [
+     "Rich Bertheau"
+    ],
+    "url": "https://www.gandhi.com.mx/que-te-sobre-dinero-9781637658703/p",
+    "isbn": "9781637658703",
+    "idioma": null,
+    "tipo": null,
+    "disponible": true,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-27",
+   "titulos_tienda": [
+    "Que te sobre dinero: La guía definitiva para tu paz financiera"
+   ],
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "que te sobre el dinero__rich bertheau": {
    "titulo": "Que Te Sobre El Dinero",
    "autor": "Rich Bertheau",
@@ -23906,13 +24018,13 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido_kids.json"
-   ],
    "titulos_tienda": [
     "Ricitos de Oro"
    ],
-   "autor_tienda": "*"
+   "autor_tienda": "*",
+   "fuentes": [
+    "contenido_kids.json"
+   ]
   },
   "robin hood__disney books": {
    "titulo": "Robin Hood",
@@ -25984,28 +26096,25 @@
   "te quiero (casi siempre)__anna llenas": {
    "titulo": "Te quiero (casi siempre)",
    "autor": "Anna Llenas",
-   "tienda": "gandhi",
-   "url": "https://www.gandhi.com.mx/te-quiero--casi-siempre---un-libro-pop-up-9788408212935/p",
-   "isbn": "9788408212935",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
    "idioma": null,
    "casadelibro": null,
    "gandhi": {
-    "nombre": "Te Quiero (Casi Siempre): Un Libro Pop-Up",
+    "nombre": "Te quiero (casi siempre)",
     "autores": [
      "Anna Llenas"
     ],
-    "url": "https://www.gandhi.com.mx/te-quiero--casi-siempre---un-libro-pop-up-9788408212935/p",
-    "isbn": "9788408212935",
+    "url": "https://www.gandhi.com.mx/te-quiero--casi-siempre--9788467043709/p",
+    "isbn": "9788467043709",
     "idioma": null,
-    "tipo": "Tapa dura",
-    "disponible": true,
+    "tipo": "Tapa blanda",
+    "disponible": false,
     "precio": null
    },
-   "motivo": null,
+   "motivo": "agotado",
    "revisado": "2026-12-27",
-   "titulos_tienda": [
-    "Te quiero (casi siempre). Un libro pop-up"
-   ],
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -26276,11 +26385,11 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido.json"
-   ],
    "titulos_tienda": [
     "Los 5 cambios para superar el estrés"
+   ],
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "the 5 types of wealth__sahil bloom": {
@@ -26310,11 +26419,11 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido.json"
-   ],
    "titulos_tienda": [
     "Los 5 tipos de riqueza"
+   ],
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "the algorithm__jon mcneill": {
@@ -26744,11 +26853,11 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido.json"
-   ],
    "titulos_tienda": [
     "Los dones de la imperfección"
+   ],
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "the google boys: sergey brin and larry page in their own words__george beahm": {
@@ -29340,11 +29449,11 @@
    },
    "motivo": null,
    "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido.json"
-   ],
    "titulos_tienda": [
     "Wu Wei"
+   ],
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "wu wei__henri borel": {
@@ -29825,7 +29934,7 @@
     "autores": [
      "Michael Grejniec"
     ],
-    "url": "https://www.gandhi.com.mx/¿a-que-sabe-la-luna--9788484645641/p",
+    "url": "https://www.gandhi.com.mx/%C2%BFa-que-sabe-la-luna--9788484645641/p",
     "isbn": "9788484645641",
     "idioma": null,
     "tipo": "Tapa dura",
@@ -30188,34 +30297,6 @@
    "fuentes": [
     "libros_master.csv"
    ]
-  },
-  "geronimo stilton: el gran libro del espacio__geronimo stilton": {
-   "titulo": "Geronimo Stilton: El gran libro del espacio",
-   "autor": "Geronimo Stilton",
-   "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/geronimo-stilton-el-gran-libro-del-espacio/",
-   "isbn": "9786070792618",
-   "idioma": null,
-   "casadelibro": {
-    "nombre": "Geronimo Stilton. El gran libro del espacio",
-    "url": "https://casadelibro.com.mx/productos/geronimo-stilton-el-gran-libro-del-espacio/",
-    "isbn": "9786070792618",
-    "disponible": true
-   },
-   "gandhi": {
-    "nombre": "Geronimo Stilton. El amor es como el queso",
-    "autores": [
-     "Geronimo Stilton"
-    ],
-    "url": "https://www.gandhi.com.mx/geronimo-stilton--el-amor-es-como-el-queso-9786070706691/p",
-    "isbn": "9786070706691",
-    "idioma": null,
-    "tipo": "Tapa blanda",
-    "disponible": true,
-    "precio": null
-   },
-   "motivo": null,
-   "revisado": "2026-12-27"
   }
  }
 }
