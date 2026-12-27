@@ -52,11 +52,11 @@
             },
             "pie": {
               "type": "string",
-              "description": "Público: lo lee la persona junto a la pieza. Una línea sobria en español, ≤140, sin emojis, que dice solo lo que la pieza da; nunca una reserva."
+              "description": "Público: lo lee la persona junto a la pieza. Una línea corta en español, de 15 a 70 caracteres, sin emojis: una escena, un dato cierto o qué hacer mientras suena. Sin habla de crítico (evoca, invita a, ideal para) y nunca una reserva."
             },
             "pie_en": {
               "type": "string",
-              "description": "Público: el mismo pie en inglés natural, fiel al español, sin emojis y sin reserva; lo lee quien abre la edición en inglés."
+              "description": "Público: la misma idea en inglés natural, corta, sin emojis y sin reserva; la lee quien abre la edición en inglés."
             },
             "reserva": {
               "type": "string",

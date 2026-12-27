@@ -48,14 +48,17 @@ abrir · despierta y da brío / profundizar · sostiene con calidez / aterrizar 
 
 ## Pie de pieza
 
-Una línea sobria y específica en español (≤140 caracteres, sin emojis, sin copy motivacional): qué eco hace la pieza con el libro o una frase, como lo diría quien leyó el libro y conoce esa música.
+Una línea corta en español, de 15 a 70 caracteres, sin emojis. La persona la lee junto al botón de la melodía y le tienen que dar ganas de ponerla. Dice algo que se ve, se oye o se hace: una escena de todos los días, un dato curioso y cierto de la pieza, o qué hacer mientras suena. No opina de la pieza ni la explica.
 
-El pie es público: la persona lo lee junto a la pieza. Dice solo lo que la pieza da, en positivo y con verdad; nunca lo que le falta. Sin «aunque», «pero», «carece», «no logra», «le falta», y sin comparar con otras piezas o versiones («más viva que…», «otra versión de…»). Tu duda va en `reserva`, que nunca se publica, y en la `armonia`: si no hay nada bueno y cierto que decir de la pieza, baja la nota, no el pie.
+Fuera el habla de crítico: «evoca», «invita a», «resuena», «ideal para», «perfecta para», «aporta», «transmite», «atmósfera», «acompaña la lectura», «sostiene», «asienta el ánimo», «suave y envolvente». Fuera también el tema del libro metido a fuerza, las rayas (—) y la letra de la canción. Un dato solo si lo sabes de seguro; si dudas, una escena.
 
-Con su gemelo en inglés, `pie_en`: el mismo pie en inglés natural, fiel al español y sin reserva, para quien abre la edición en inglés.
+El pie es público. Sin «aunque», «pero», «sin una sola», «le falta», y sin comparar con otras piezas o versiones. Tu duda va en `reserva`, que nunca se publica, y en la `armonia`: si no hay nada bueno y cierto que decir de la pieza, baja la nota, no el pie. Ninguna de tus piezas repite el pie de otra.
 
-Pie que sirve: "Bach sereno y ordenado; acompaña la reflexión." · `pie_en`: "Serene, orderly Bach; it keeps reflection company."
-Pie que no sirve: "Bach sereno y ordenado; acompaña la reflexión sin subir mucho el ánimo."
+Con su gemelo en inglés, `pie_en`: la misma idea en inglés natural, para quien abre la edición en inglés.
+
+Pies que sirven: "Camina descalza por la casa." · "Los violines imitan pájaros. Óyelos." · "El tango se sentó a platicar." · "Todo lo que oyes, McFerrin lo hizo con la boca." · "Suena a domingo en pijama."
+`pie_en`: "It walks barefoot around the house." · "The violins imitate birds. Listen for them." · "The tango sat down to talk."
+Pies que no sirven: "Una pieza que evoca conexión." · "Bach sereno y ordenado; acompaña la reflexión." · "Una melodía nostálgica que invita a reflexionar sobre la vida."
 
 ---
 

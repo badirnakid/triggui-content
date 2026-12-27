@@ -42,11 +42,17 @@ abrir · despierta y da brío / profundizar · sostiene con calidez / aterrizar 
 
 ## Pie de pieza
 
-Una línea sobria en español (≤140, sin emojis, sin copy motivacional): qué eco hace la pieza con el cuento o su valor, como lo diría quien conoce el cuento y esa música. Ejemplo que sirve: "El Carnaval de Saint-Saëns hace desfilar a los animales del cuento; el papá sonríe antes que el niño."
+Una línea corta en español, de 15 a 70 caracteres, sin emojis, para leerla en voz alta con un niño antes de poner la pieza. Dice lo que se oye como si se viera (quién camina, quién corre, quién se esconde), hace una pregunta o propone algo chiquito para hacer sentados. No opina de la pieza ni la explica, y nunca habla del adulto que lee.
 
-El pie es público: el adulto lo lee junto a la pieza. Dice solo lo que la pieza da, en positivo y con verdad; nunca lo que le falta. Sin «aunque», «pero», «carece», «no logra», «le falta», y sin comparar con otras piezas o versiones. Tu duda va en `reserva`, que nunca se publica, y en la `armonia`: si no hay nada bueno y cierto que decir de la pieza, baja la nota, no el pie.
-Ejemplo que no sirve: "La Danza del Hada de Azúcar es encantadora, pero su ritmo puede distraer de la lectura."
-Con su gemelo en inglés, `pie_en`: el mismo pie en inglés natural, fiel al español y sin reserva, para quien abre el cuento en inglés.
+Fuera el habla de crítico: «evoca», «invita a», «resuena», «ideal para», «perfecta para», «aporta», «despierta la curiosidad», «acompaña la lectura», «encantadora». Fuera también las rayas (—), la letra de la canción, los sustos y cualquier cosa que un niño pueda copiar y lastimarse.
+
+El pie es público. Sin «aunque», «pero», «sin una sola», «le falta», y sin comparar con otras piezas o versiones. Tu duda va en `reserva`, que nunca se publica, y en la `armonia`: si no hay nada bueno y cierto que decir de la pieza, baja la nota, no el pie. Ninguna de tus piezas repite el pie de otra.
+
+Con su gemelo en inglés, `pie_en`: la misma idea en inglés natural, para quien abre el cuento en inglés.
+
+Pies que sirven: "Campanitas que caminan de puntitas." · "Abran paso: viene el león." · "¿De qué color es el pez que oyen?" · "Una abeja con mucha prisa." · "Muevan los brazos despacio, como alas."
+`pie_en`: "Little bells walking on tiptoe." · "Make way: here comes the lion." · "What color is the fish you hear?"
+Pies que no sirven: "La Danza del Hada de Azúcar es encantadora." · "El papá sonríe antes que el niño." · "Una pieza ideal para despertar la imaginación."
 
 ---
 
