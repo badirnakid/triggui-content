@@ -27,13 +27,13 @@
       "frases": [
         "💡 Una casa con la lámpara encendida espera al que vuelve de andar.",
         "🎧 ¿Quién te espera en la orilla cuando vuelves cansado de andar por el mundo?",
-        "🗺 Al otro lado de la orilla siempre hay algo que asusta, y aun así se cruza.",
+        "🗺️ Al otro lado de la orilla siempre hay algo que asusta, y aun así se cruza.",
         "🧘 Respira despacio, mira el agua un minuto y deja que el miedo se quede al otro lado."
       ],
       "frases_en": [
         "💡 The lamp was still lit in the window, as if the house had never been left.",
         "🎧 Sit by the water for one minute and just listen to it talk.",
-        "🗺 Who has ever gone past the bend and come home quite the same?",
+        "🗺️ Who has ever gone past the bend and come home quite the same?",
         "🌌 Fear keeps to the far bank, where we need not go today."
       ],
       "frases_og": [
@@ -337,7 +337,7 @@
           {
             "gesture_type": "aforismo_autorial",
             "sensory_anchor": "espacio",
-            "phrase": "🗺 Al otro lado de la orilla siempre hay algo que asusta, y aun así se cruza.",
+            "phrase": "🗺️ Al otro lado de la orilla siempre hay algo que asusta, y aun así se cruza.",
             "rol_sinfonico": "aterrizar",
             "eje_animo": 0.6,
             "eje_valor": "valentía",
@@ -383,7 +383,7 @@
           {
             "gesture_type": "direct_question",
             "sensory_anchor": "space",
-            "phrase": "🗺 Who has ever gone past the bend and come home quite the same?",
+            "phrase": "🗺️ Who has ever gone past the bend and come home quite the same?",
             "role_symphonic": "open",
             "mood_axis": 0.5,
             "value_axis": "courage",
@@ -1033,14 +1033,14 @@
       ],
       "frases": [
         "🌅 ¿Qué clase de amigo se queda a tu lado cuando ya no te queda nada que dar?",
-        "☀ Desde lo alto de la columna, el príncipe ve la ciudad entera, casa por casa.",
+        "☀️ Desde lo alto de la columna, el príncipe ve la ciudad entera, casa por casa.",
         "🌊 Quitarse las joyas no es perder la belleza: es ponerla donde hace falta.",
         "🧶 Busca algo que te sobre y ponlo en las manos de alguien que tiemble de frío."
       ],
       "frases_en": [
         "🧶 What kind of friend stays by your side when you have nothing left to give?",
-        "🏛 High on his column, the prince could see the whole city, house by house, and the poor inside them.",
-        "🕯 Taking off the jewels does not lose their beauty. It puts that beauty where it is needed.",
+        "🏛️ High on his column, the prince could see the whole city, house by house, and the poor inside them.",
+        "🕯️ Taking off the jewels does not lose their beauty. It puts that beauty where it is needed.",
         "🧶 Hold something warm in your hands for a moment. Then think of a swallow that could find no warmth."
       ],
       "frases_og": [
@@ -1333,7 +1333,7 @@
           {
             "gesture_type": "imagen_concreta",
             "sensory_anchor": "luz",
-            "phrase": "☀ Desde lo alto de la columna, el príncipe ve la ciudad entera, casa por casa.",
+            "phrase": "☀️ Desde lo alto de la columna, el príncipe ve la ciudad entera, casa por casa.",
             "rol_sinfonico": "profundizar",
             "eje_animo": 0.3,
             "eje_valor": "compasion",
@@ -1379,7 +1379,7 @@
           {
             "gesture_type": "concrete_image",
             "sensory_anchor": "space",
-            "phrase": "🏛 High on his column, the prince could see the whole city, house by house, and the poor inside them.",
+            "phrase": "🏛️ High on his column, the prince could see the whole city, house by house, and the poor inside them.",
             "role_symphonic": "deepen",
             "mood_axis": 0.3,
             "value_axis": "compassion",
@@ -1390,7 +1390,7 @@
           {
             "gesture_type": "authorial_aphorism",
             "sensory_anchor": "light",
-            "phrase": "🕯 Taking off the jewels does not lose their beauty. It puts that beauty where it is needed.",
+            "phrase": "🕯️ Taking off the jewels does not lose their beauty. It puts that beauty where it is needed.",
             "role_symphonic": "land",
             "mood_axis": 0.6,
             "value_axis": "generosity",
@@ -2055,25 +2055,25 @@
       ],
       "frases": [
         "📻 ¿Oyes ese aleteo suave dentro del pecho, justo antes de pensar?",
-        "🌬 Quédate quieto. Respira despacio y deja que el pájaro se asome.",
+        "🌬️ Quédate quieto. Respira despacio y deja que el pájaro se asome.",
         "🌊 A veces el pájaro se pierde, y busca el camino de regreso.",
         "💡 Dentro de cada persona hay una luz que ninguna sombra apaga."
       ],
       "frases_en": [
         "📻 Do you hear that soft flutter in your chest, just before you think?",
-        "🌬 Be still. Breathe slowly and let the bird come out to look around.",
+        "🌬️ Be still. Breathe slowly and let the bird come out to look around.",
         "🌊 At times the bird loses its way. Then it searches, patiently, for the road back.",
         "💡 Inside every person there is a light that no shadow can put out."
       ],
       "frases_og": [
         "🔮 Dentro de ti hay un pájaro que sabe volar.",
-        "🕊 Quédate en silencio. Tu pájaro quiere hablarte.",
+        "🕊️ Quédate en silencio. Tu pájaro quiere hablarte.",
         "📖 ¿Y si tu alma solo esperara que la escuches?",
         "🌓 Luz adentro: así vuela el pájaro del alma."
       ],
       "frases_og_en": [
         "🔮 The soul is a bird that lives inside each of us.",
-        "🕊 Stop, and listen closely for the small bird within.",
+        "🕊️ Stop, and listen closely for the small bird within.",
         "📖 When did the bird last sing inside you?",
         "🌓 Quiet within, light waiting where the noise cannot reach."
       ],
@@ -2274,7 +2274,7 @@
             "marca": "Dentro de ti"
           },
           {
-            "phrase": "🕊 Quédate en silencio. Tu pájaro quiere hablarte.",
+            "phrase": "🕊️ Quédate en silencio. Tu pájaro quiere hablarte.",
             "rol_sinfonico": "profundizar",
             "eje_animo": 0.6,
             "eje_valor": "calma",
@@ -2312,7 +2312,7 @@
             "marca": "a bird"
           },
           {
-            "phrase": "🕊 Stop, and listen closely for the small bird within.",
+            "phrase": "🕊️ Stop, and listen closely for the small bird within.",
             "role_symphonic": "deepen",
             "mood_axis": 0.7,
             "value_axis": "inner voice",
@@ -2354,7 +2354,7 @@
           {
             "gesture_type": "instruccion_sensorial",
             "sensory_anchor": "respiracion",
-            "phrase": "🌬 Quédate quieto. Respira despacio y deja que el pájaro se asome.",
+            "phrase": "🌬️ Quédate quieto. Respira despacio y deja que el pájaro se asome.",
             "rol_sinfonico": "profundizar",
             "eje_animo": 0.6,
             "eje_valor": "calma",
@@ -2400,7 +2400,7 @@
           {
             "gesture_type": "sensory_instruction",
             "sensory_anchor": "breath",
-            "phrase": "🌬 Be still. Breathe slowly and let the bird come out to look around.",
+            "phrase": "🌬️ Be still. Breathe slowly and let the bird come out to look around.",
             "role_symphonic": "deepen",
             "mood_axis": 0.6,
             "value_axis": "stillness",
@@ -3059,9 +3059,9 @@
       ],
       "frases_en": [
         "🎧 What happens when the others laugh at the very thing you can't hide?",
-        "🗺 Big ears can be, as Mom says, butterfly ears, wide open to the world.",
+        "🗺️ Big ears can be, as Mom says, butterfly ears, wide open to the world.",
         "🌅 Look in the mirror and find the shape of a butterfly in your ears, slowly.",
-        "✋ A mother's kind words can change the way we see a trait, turning a childhood teasing about big ears into a gentle image of butterfly ears."
+        "✋ A mother's kind words can change the way we see a trait, like Mara's big ears becoming butterfly ears."
       ],
       "frases_og": [
         "💠 Mara tenía orejas grandes, y los demás se reían de ellas.",
@@ -3395,7 +3395,7 @@
           {
             "gesture_type": "concrete_image",
             "sensory_anchor": "space",
-            "phrase": "🗺 Big ears can be, as Mom says, butterfly ears, wide open to the world.",
+            "phrase": "🗺️ Big ears can be, as Mom says, butterfly ears, wide open to the world.",
             "role_symphonic": "deepen",
             "mood_axis": 0.6,
             "value_axis": "tenderness",
@@ -4067,25 +4067,25 @@
       "frases": [
         "🔭 Dos tías y un patio. Y en el patio, un melocotonero viejo que nadie miraba.",
         "🧶 Toca algo viejo y áspero que tengas cerca, y pregúntate qué podría crecer en él.",
-        "🏛 Cuando no hay puerta por donde irse, la imaginación construye una.",
+        "🏛️ Cuando no hay puerta por donde irse, la imaginación construye una.",
         "🫁 ¿Qué hace falta para que unos extraños se vuelvan la familia que nunca tuviste?"
       ],
       "frases_en": [
         "🔭 Two aunts and a yard. And in the yard, an old peach tree that nobody bothered to look at.",
         "🧶 Touch something old and rough near you. Then ask yourself what could grow out of it.",
-        "🏛 When there is no door to run through, the imagination builds one.",
+        "🏛️ When there is no door to run through, the imagination builds one.",
         "🌊 What does it take for strangers to become the family you never had?"
       ],
       "frases_og": [
         "⚓ Un melocotón puede llevar muy lejos a quien no tiene a dónde ir.",
         "🔁 Cierra los ojos y deja que el viaje empiece por dentro.",
-        "🛡 ¿Qué no se puede hacer con un cucurucho de bolitas mágicas?",
+        "🛡️ ¿Qué no se puede hacer con un cucurucho de bolitas mágicas?",
         "🎯 Con tías crueles, el mundo entero cabe dentro de una fruta."
       ],
       "frases_og_en": [
         "⚓ Cruel aunts can shut a door, but they cannot shut out the sky.",
         "🔁 Open the book at any page and let a giant peach roll in.",
-        "🛡 Who says a lonely boy cannot ride a peach across the ocean?",
+        "🛡️ Who says a lonely boy cannot ride a peach across the ocean?",
         "🎯 Small, sour, and alone, until the wonder finally swells."
       ],
       "colores": [
@@ -4292,7 +4292,7 @@
             "marca": "por dentro"
           },
           {
-            "phrase": "🛡 ¿Qué no se puede hacer con un cucurucho de bolitas mágicas?",
+            "phrase": "🛡️ ¿Qué no se puede hacer con un cucurucho de bolitas mágicas?",
             "rol_sinfonico": "resonar",
             "eje_animo": 0.5,
             "eje_valor": "asombro",
@@ -4330,7 +4330,7 @@
             "marca": "a giant peach"
           },
           {
-            "phrase": "🛡 Who says a lonely boy cannot ride a peach across the ocean?",
+            "phrase": "🛡️ Who says a lonely boy cannot ride a peach across the ocean?",
             "role_symphonic": "land",
             "mood_axis": 0.6,
             "value_axis": "courage",
@@ -4374,7 +4374,7 @@
           {
             "gesture_type": "aforismo_autorial",
             "sensory_anchor": "espacio",
-            "phrase": "🏛 Cuando no hay puerta por donde irse, la imaginación construye una.",
+            "phrase": "🏛️ Cuando no hay puerta por donde irse, la imaginación construye una.",
             "rol_sinfonico": "aterrizar",
             "eje_animo": 0.7,
             "eje_valor": "esperanza",
@@ -4420,7 +4420,7 @@
           {
             "gesture_type": "authorial_aphorism",
             "sensory_anchor": "space",
-            "phrase": "🏛 When there is no door to run through, the imagination builds one.",
+            "phrase": "🏛️ When there is no door to run through, the imagination builds one.",
             "role_symphonic": "land",
             "mood_axis": 0.5,
             "value_axis": "courage",
@@ -5034,7 +5034,7 @@
             "rol": "resonar",
             "pie": "Danza húngara de Brahms en orquesta: travesura de caricatura que da chispa al momento del cucurucho.",
             "pie_en": "Brahms's Hungarian Dance for orchestra: cartoon mischief that sparks the ice cream cone moment.",
-            "frase_eco": "🛡 ¿Qué no se puede hacer con un cucurucho de bolitas mágicas?"
+            "frase_eco": "🛡️ ¿Qué no se puede hacer con un cucurucho de bolitas mágicas?"
           }
         ]
       },
@@ -6052,7 +6052,7 @@
       "frases": [
         "🌅 El yacaré abre un ojo en el agua quieta. Mira, y no se mueve.",
         "🎧 Cierra los ojos un rato. Escucha el monte: algo cruje, algo respira.",
-        "🕰 ¿Quién te enseñó a esperar antes de dar el primer paso?",
+        "🕰️ ¿Quién te enseñó a esperar antes de dar el primer paso?",
         "🌌 Lo que no se puede dominar se aprende a mirar. Es la manera de no perderlo."
       ],
       "frases_en": [
@@ -6064,13 +6064,13 @@
       "frases_og": [
         "🌱 El monte enseña bajito a quien sabe oír.",
         "🔮 Pega la panza al suelo. Escucha antes de correr.",
-        "🕊 ¿Cuántos peligros se evitan con solo esperar?",
+        "🕊️ ¿Cuántos peligros se evitan con solo esperar?",
         "📖 Poca garra, buen oído: así se llega a viejo."
       ],
       "frases_og_en": [
         "🌱 The jungle does not forgive a moment of carelessness.",
         "🔮 Lie flat, stay still, and let the whole jungle pass.",
-        "🕊 Who warns you when the river itself says nothing at all?",
+        "🕊️ Who warns you when the river itself says nothing at all?",
         "📖 Quiet eyes see the hunger that loud feet never notice."
       ],
       "colores": [
@@ -6279,7 +6279,7 @@
             "marca": "la panza al suelo"
           },
           {
-            "phrase": "🕊 ¿Cuántos peligros se evitan con solo esperar?",
+            "phrase": "🕊️ ¿Cuántos peligros se evitan con solo esperar?",
             "rol_sinfonico": "aterrizar",
             "eje_animo": 0.5,
             "eje_valor": "paciencia",
@@ -6317,7 +6317,7 @@
             "marca": "stay still"
           },
           {
-            "phrase": "🕊 Who warns you when the river itself says nothing at all?",
+            "phrase": "🕊️ Who warns you when the river itself says nothing at all?",
             "role_symphonic": "open",
             "mood_axis": 0.4,
             "value_axis": "friendship",
@@ -6361,7 +6361,7 @@
           {
             "gesture_type": "pregunta_directa",
             "sensory_anchor": "tiempo",
-            "phrase": "🕰 ¿Quién te enseñó a esperar antes de dar el primer paso?",
+            "phrase": "🕰️ ¿Quién te enseñó a esperar antes de dar el primer paso?",
             "rol_sinfonico": "aterrizar",
             "eje_animo": 0.6,
             "eje_valor": "paciencia",
@@ -7042,7 +7042,7 @@
       "frases": [
         "🔭 Un ratón camina por el bosque y a lo lejos asoma un zorro.",
         "📻 ¿Y si dices algo tan grande, tan raro, que nadie se atreve a acercarse?",
-        "🏛 El ratón no tiene garras ni colmillos. Tiene una historia.",
+        "🏛️ El ratón no tiene garras ni colmillos. Tiene una historia.",
         "🫁 Respira hondo, cuenta algo inventado y mira cómo cambia el bosque."
       ],
       "frases_en": [
@@ -7053,13 +7053,13 @@
       ],
       "frases_og": [
         "🔮 Un ratón pequeño y un monstruo que no existe.",
-        "🕊 Cuenta tu historia con calma y el zorro se irá.",
+        "🕊️ Cuenta tu historia con calma y el zorro se irá.",
         "📖 ¿Cuánto vale una mentira que nadie quiere probar?",
         "🌓 Bosque hondo, ratón chico: el cuento hace el resto."
       ],
       "frases_og_en": [
         "🔮 A story told with a calm voice can make the hungriest fox stop.",
-        "🕊 Tell a bold tale with a steady voice and watch the hunters hesitate.",
+        "🕊️ Tell a bold tale with a steady voice and watch the hunters hesitate.",
         "📖 What happens when the thing you invented starts to cast a shadow?",
         "🌓 No claws, no fangs, only words: the smallest one still walks the forest."
       ],
@@ -7260,7 +7260,7 @@
             "marca": "no existe"
           },
           {
-            "phrase": "🕊 Cuenta tu historia con calma y el zorro se irá.",
+            "phrase": "🕊️ Cuenta tu historia con calma y el zorro se irá.",
             "rol_sinfonico": "profundizar",
             "eje_animo": 0.7,
             "eje_valor": "astucia",
@@ -7298,7 +7298,7 @@
             "marca": "a calm voice"
           },
           {
-            "phrase": "🕊 Tell a bold tale with a steady voice and watch the hunters hesitate.",
+            "phrase": "🕊️ Tell a bold tale with a steady voice and watch the hunters hesitate.",
             "role_symphonic": "deepen",
             "mood_axis": 0.7,
             "value_axis": "courage",
@@ -7351,7 +7351,7 @@
           {
             "gesture_type": "aforismo_autorial",
             "sensory_anchor": "espacio",
-            "phrase": "🏛 El ratón no tiene garras ni colmillos. Tiene una historia.",
+            "phrase": "🏛️ El ratón no tiene garras ni colmillos. Tiene una historia.",
             "rol_sinfonico": "aterrizar",
             "eje_animo": 0.7,
             "eje_valor": "ingenio",
