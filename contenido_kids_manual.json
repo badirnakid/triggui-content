@@ -1,6 +1,997 @@
 {
   "libros": [
     {
+      "titulo": "El patito feo",
+      "autor": "Hans Christian Andersen",
+      "tagline": "",
+      "portada": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/e8/c3/6c/e8c36ce4-dff2-891e-3174-ccc36dfd8e1e/patito_feo_con_audio.jpg/3000x3000bb.jpg",
+      "portada_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/e8/c3/6c/e8c36ce4-dff2-891e-3174-ccc36dfd8e1e/patito_feo_con_audio.jpg/3000x3000bb.jpg",
+      "isbn": "",
+      "titulo_es": "El patito feo",
+      "titulo_en": "The Ugly Duckling",
+      "idioma_original": "es",
+      "dimension": "Conexion",
+      "punto": "Creativo",
+      "palabras": [
+        "rechazo",
+        "diferente",
+        "huir",
+        "crecer"
+      ],
+      "palabras_en": [
+        "rejection",
+        "different",
+        "running away",
+        "growing up"
+      ],
+      "frases": [
+        "🗺️ ¿Qué pasa cuando el que llega distinto no cabe en ningún lado?",
+        "🧶 Desde que salió del cascarón, su tamaño y su aspecto ya eran motivo de burla.",
+        "🚶 Cuando no cabes en ningún lado, huir también es una forma de buscar tu sitio.",
+        "🫁 Respira despacio y recuerda que el tiempo hace su trabajo sin pedirte permiso."
+      ],
+      "frases_en": [
+        "🔭 Why do the others look at me sideways, when I only came out of my egg?",
+        "🌅 Mirrors show the same long neck and gray feathers, and still I don't fit anywhere.",
+        "🚶 Staying where I was made me smaller, so I finally decided to leave.",
+        "🫁 Breathe slowly and let the days pass. Change comes in its own time."
+      ],
+      "frases_og": [
+        "🎯 Nadie elige cómo nace, pero sí a dónde camina después.",
+        "🌱 Deja de medirte con los demás. Mira hacia dentro.",
+        "🔮 ¿Cuánto tiempo más vas a cargar lo que otros dijeron de ti?",
+        "🕊️ Lo que eres no cabe en su mirada: eso no te achica."
+      ],
+      "frases_og_en": [
+        "🎯 Staying where I was hurting made me smaller every day.",
+        "🌱 Let the days pass. Change comes in its own time.",
+        "🔮 Why do they look at me sideways, just for being big?",
+        "🕊️ Nobody could see the swan inside me, not even me."
+      ],
+      "colores": [
+        "#F1E37E",
+        "#30BAE8",
+        "#A2AE13",
+        "#0B3D65"
+      ],
+      "textColors": [
+        "#000000",
+        "#000000",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "fondo": "#F0F0EF",
+      "tarjeta": {
+        "titulo": "El patito que no cabía en ningún lado",
+        "parrafoTop": "Yo salí del huevo y ya me llamaban feo. Era grande, y en el corral no había lugar para alguien como yo. Me miraban de reojo, me empujaban, me decían que no era de allí. [H]Un día no aguanté más y decidí huir.[/H]",
+        "subtitulo": "¿Y si el lugar que buscas no está donde te rechazan?",
+        "parrafoBot": "Huí sin saber adónde iba. [H]Lo que sí sabía era que quedarme me hacía más pequeño.[/H] Con el tiempo, las cosas fueron cambiando sin que yo las apurara. Abre el libro en cualquier página y lee el primer párrafo en voz alta.",
+        "style": {
+          "accent": "#E2C912",
+          "paper": "#F0F0EF",
+          "ink": "#1C1B17",
+          "border": "#90908F"
+        },
+        "marca": "donde te rechazan"
+      },
+      "tarjeta_base": {
+        "titulo": "El patito que no cabía en ningún lado",
+        "parrafoTop": "Yo salí del huevo y ya me llamaban feo. Era grande, y en el corral no había lugar para alguien como yo. Me miraban de reojo, me empujaban, me decían que no era de allí. [H]Un día no aguanté más y decidí huir.[/H]",
+        "subtitulo": "¿Y si el lugar que buscas no está donde te rechazan?",
+        "parrafoBot": "Huí sin saber adónde iba. [H]Lo que sí sabía era que quedarme me hacía más pequeño.[/H] Con el tiempo, las cosas fueron cambiando sin que yo las apurara. Abre el libro en cualquier página y lee el primer párrafo en voz alta.",
+        "style": {
+          "accent": "#E2C912",
+          "paper": "#F0F0EF",
+          "ink": "#1C1B17",
+          "border": "#90908F"
+        },
+        "marca": "donde te rechazan"
+      },
+      "tarjeta_presentacion": {
+        "titulo": "El patito que no cabía en ningún lado",
+        "parrafoTop": "Yo salí del huevo y ya me llamaban feo. Era grande, y en el corral no había lugar para alguien como yo. Me miraban de reojo, me empujaban, me decían que no era de allí. [H]Un día no aguanté más y decidí huir.[/H]",
+        "subtitulo": "¿Y si el lugar que buscas no está donde te rechazan?",
+        "parrafoBot": "Huí sin saber adónde iba. [H]Lo que sí sabía era que quedarme me hacía más pequeño.[/H] Con el tiempo, las cosas fueron cambiando sin que yo las apurara. Abre el libro en cualquier página y lee el primer párrafo en voz alta.",
+        "style": {
+          "accent": "#E2C912",
+          "paper": "#F0F0EF",
+          "ink": "#1C1B17",
+          "border": "#90908F"
+        },
+        "marca": "donde te rechazan"
+      },
+      "tarjeta_en": {
+        "titulo": "The Duckling Who Did Not Fit Anywhere",
+        "parrafoTop": "I came out of my egg and they already called me ugly. [H]I was big, and there was no place for someone like me in the yard.[/H] They looked at me sideways. They pushed me away and said I did not belong there. One day I could bear it no longer, and I decided to run away to find a place where I could be myself.",
+        "subtitulo": "What if the place you search for is not where you are rejected?",
+        "parrafoBot": "I ran without knowing where I was going. I only knew that staying made me smaller. [H]Little by little, things changed without my hurrying them.[/H] Open the book at any page now and read its first paragraph aloud.",
+        "style": {
+          "accent": "#E2C912",
+          "paper": "#F0F0EF",
+          "ink": "#1C1B17",
+          "border": "#90908F"
+        },
+        "marca": "rejected"
+      },
+      "tarjeta_base_en": {
+        "titulo": "The Duckling Who Did Not Fit Anywhere",
+        "parrafoTop": "I came out of my egg and they already called me ugly. [H]I was big, and there was no place for someone like me in the yard.[/H] They looked at me sideways. They pushed me away and said I did not belong there. One day I could bear it no longer, and I decided to run away to find a place where I could be myself.",
+        "subtitulo": "What if the place you search for is not where you are rejected?",
+        "parrafoBot": "I ran without knowing where I was going. I only knew that staying made me smaller. [H]Little by little, things changed without my hurrying them.[/H] Open the book at any page now and read its first paragraph aloud.",
+        "style": {
+          "accent": "#E2C912",
+          "paper": "#F0F0EF",
+          "ink": "#1C1B17",
+          "border": "#90908F"
+        },
+        "marca": "rejected"
+      },
+      "tarjeta_presentacion_en": {
+        "titulo": "The Duckling Who Did Not Fit Anywhere",
+        "parrafoTop": "I came out of my egg and they already called me ugly. [H]I was big, and there was no place for someone like me in the yard.[/H] They looked at me sideways. They pushed me away and said I did not belong there. One day I could bear it no longer, and I decided to run away to find a place where I could be myself.",
+        "subtitulo": "What if the place you search for is not where you are rejected?",
+        "parrafoBot": "I ran without knowing where I was going. I only knew that staying made me smaller. [H]Little by little, things changed without my hurrying them.[/H] Open the book at any page now and read its first paragraph aloud.",
+        "style": {
+          "accent": "#E2C912",
+          "paper": "#F0F0EF",
+          "ink": "#1C1B17",
+          "border": "#90908F"
+        },
+        "marca": "rejected"
+      },
+      "videoUrl": "https://duckduckgo.com/?q=!ducky+site:youtube.com+El%20patito%20feo%20Hans%20Christian%20Andersen%20entrevista%20espa%C3%B1ol",
+      "videoUrl_en": "https://duckduckgo.com/?q=!ducky+site:youtube.com+The%20Ugly%20Duckling%20Hans%20Christian%20Andersen%20interview",
+      "_curator_meta": {
+        "timestamp": "2026-12-27T22:24:13.408Z",
+        "workflow_run_id": "52180592615",
+        "catalog_mode": "kids",
+        "modo": "single_book",
+        "punto_ciclo": "auto",
+        "pilar": "auto",
+        "hawkins_target": "auto",
+        "lentes_activos": [
+          "chronobiology",
+          "hawkins",
+          "pilares",
+          "game-theory",
+          "self-knowledge"
+        ],
+        "lente_extra": "",
+        "nota_libro": "",
+        "sentimiento": ""
+      },
+      "_animo_promedio": 0.46,
+      "_valor_predominante": "salud_emocional",
+      "_punto_ciclo_optimo": "cero",
+      "_nucleus": {
+        "book_identity": {
+          "titulo_es": "El patito feo",
+          "titulo_en": "The Ugly Duckling",
+          "autor_completo": "Hans Christian Andersen",
+          "idioma_original": "es"
+        },
+        "book_grounding_anchors": {
+          "concepts": [
+            "huir de un entorno que rechaza lo distinto para encontrar el propio lugar",
+            "la diferencia física como motivo de burla y exclusión desde el nacimiento",
+            "descubrir la verdadera naturaleza al crecer y dejar de medirse con los demás"
+          ],
+          "key_terms": [
+            "patito feo",
+            "cisne",
+            "huevo",
+            "huida",
+            "verdadera naturaleza"
+          ],
+          "authorial_voice_notes": "Según la sinopsis, el relato sigue a un patito que es rechazado desde que sale del huevo por ser grande y distinto. La voz es sencilla y de cuento clásico, con una mirada compasiva hacia el protagonista y una ironía suave frente a quienes lo excluyen. Narrador tranquilo que confía en que la transformación llega con el tiempo, sin moraleja forzada, y deja que la travesía del personaje revele su identidad."
+        },
+        "lens_analysis": {
+          "lens_provided": true,
+          "analysis": "El libro aborda directamente el tema de la aceptación de la diferencia y la búsqueda de identidad: el patito es excluido por su tamaño y apariencia, huye, atraviesa un camino duro y descubre que era un cisne. Aplica bien al lente de self-knowledge (patrón interno y verdad sobre uno mismo) y al de pilares en el eje Espíritu y Relaciones, aunque no trata finanzas ni negocio. El lente de game-theory aplica poco porque la historia no es estratégica sino de exclusión y transformación.",
+          "decision": "apply_directly"
+        },
+        "visual_intent": {
+          "hue_primary": 288.79999999999995,
+          "saturation": "vivid",
+          "lightness_paper": "light",
+          "temperature_shift": 12,
+          "palette_strategy": "complementary",
+          "typography_family": "serif_literario",
+          "density": "aireado",
+          "rhythm": "lento",
+          "era": "clasico",
+          "genre_visual": "narrativa"
+        },
+        "surface_hints": {
+          "dimension": "Conexion",
+          "punto_hawkins": "Creativo",
+          "franja_ideal": "noche"
+        },
+        "card_es": {
+          "titulo": "El patito que no cabía en ningún lado",
+          "parrafoTop": "Yo salí del huevo y ya me llamaban feo. Era grande, y en el corral no había lugar para alguien como yo. Me miraban de reojo, me empujaban, me decían que no era de allí. Un día no aguanté más y decidí huir.",
+          "subtitulo": "¿Y si el lugar que buscas no está donde te rechazan?",
+          "parrafoBot": "Huí sin saber adónde iba. Lo que sí sabía era que quedarme me hacía más pequeño. Con el tiempo, las cosas fueron cambiando sin que yo las apurara. Abre el libro en cualquier página y lee el primer párrafo en voz alta."
+        },
+        "card_en": {
+          "titulo": "The Duckling Who Did Not Fit Anywhere",
+          "parrafoTop": "I came out of my egg and they already called me ugly. I was big, and there was no place for someone like me in the yard. They looked at me sideways. They pushed me away and said I did not belong there. One day I could bear it no longer, and I decided to run away to find my own place where I could grow into who I truly am.",
+          "subtitulo": "What if the place you search for is not where you are rejected?",
+          "parrafoBot": "I ran without knowing where I was going. I only knew that staying made me smaller. Little by little, things changed without my hurrying them. Open the book at any page now and read its first paragraph aloud."
+        },
+        "emotional_words_es": [
+          "rechazo",
+          "diferente",
+          "huir",
+          "crecer"
+        ],
+        "emotional_words_en": [
+          "rejection",
+          "different",
+          "running away",
+          "growing up"
+        ],
+        "og_phrases_es": [
+          {
+            "phrase": "🎯 Nadie elige cómo nace, pero sí a dónde camina después.",
+            "rol_sinfonico": "abrir",
+            "eje_animo": 0.4,
+            "eje_valor": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "creativo",
+            "marca": "cómo nace"
+          },
+          {
+            "phrase": "🌱 Deja de medirte con los demás. Mira hacia dentro.",
+            "rol_sinfonico": "profundizar",
+            "eje_animo": 0.6,
+            "eje_valor": null,
+            "pilar": "espiritualidad",
+            "punto_optimo": "cero",
+            "marca": "hacia dentro"
+          },
+          {
+            "phrase": "🔮 ¿Cuánto tiempo más vas a cargar lo que otros dijeron de ti?",
+            "rol_sinfonico": "aterrizar",
+            "eje_animo": 0.3,
+            "eje_valor": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "activo",
+            "marca": "dijeron de ti"
+          },
+          {
+            "phrase": "🕊️ Lo que eres no cabe en su mirada: eso no te achica.",
+            "rol_sinfonico": "resonar",
+            "eje_animo": 0.7,
+            "eje_valor": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "maximo",
+            "marca": "no te achica"
+          }
+        ],
+        "og_phrases_en": [
+          {
+            "phrase": "🎯 Staying where I was hurting made me smaller every day.",
+            "role_symphonic": "land",
+            "mood_axis": 0.4,
+            "value_axis": "strength",
+            "pilar": "salud_emocional",
+            "punto_optimo": "activo",
+            "marca": "hurting made me smaller"
+          },
+          {
+            "phrase": "🌱 Let the days pass. Change comes in its own time.",
+            "role_symphonic": "deepen",
+            "mood_axis": 0.7,
+            "value_axis": "kindness",
+            "pilar": "espiritualidad",
+            "punto_optimo": "creativo",
+            "marca": "the days pass"
+          },
+          {
+            "phrase": "🔮 Why do they look at me sideways, just for being big?",
+            "role_symphonic": "open",
+            "mood_axis": 0.3,
+            "value_axis": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "cero",
+            "marca": "me sideways"
+          },
+          {
+            "phrase": "🕊️ Nobody could see the swan inside me, not even me.",
+            "role_symphonic": "resonate",
+            "mood_axis": 0.6,
+            "value_axis": "hope",
+            "pilar": "espiritualidad",
+            "punto_optimo": "maximo",
+            "marca": "not even me"
+          }
+        ],
+        "edition_blocks_es": [
+          {
+            "gesture_type": "pregunta_directa",
+            "sensory_anchor": "espacio",
+            "phrase": "🗺️ ¿Qué pasa cuando el que llega distinto no cabe en ningún lado?",
+            "rol_sinfonico": "abrir",
+            "eje_animo": 0.3,
+            "eje_valor": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "creativo",
+            "marca": "en ningún lado"
+          },
+          {
+            "gesture_type": "imagen_concreta",
+            "sensory_anchor": "tacto",
+            "phrase": "🧶 Desde que salió del cascarón, su tamaño y su aspecto ya eran motivo de burla.",
+            "rol_sinfonico": "profundizar",
+            "eje_animo": 0.2,
+            "eje_valor": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero",
+            "marca": "su aspecto"
+          },
+          {
+            "gesture_type": "aforismo_autorial",
+            "sensory_anchor": "movimiento",
+            "phrase": "🚶 Cuando no cabes en ningún lado, huir también es una forma de buscar tu sitio.",
+            "rol_sinfonico": "aterrizar",
+            "eje_animo": 0.5,
+            "eje_valor": "valentia",
+            "pilar": "salud_emocional",
+            "punto_optimo": "activo",
+            "marca": "tu sitio"
+          },
+          {
+            "gesture_type": "instruccion_sensorial",
+            "sensory_anchor": "respiracion",
+            "phrase": "🫁 Respira despacio y recuerda que el tiempo hace su trabajo sin pedirte permiso.",
+            "rol_sinfonico": "resonar",
+            "eje_animo": 0.7,
+            "eje_valor": "paciencia",
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero",
+            "marca": "sin pedirte permiso"
+          }
+        ],
+        "edition_blocks_en": [
+          {
+            "gesture_type": "direct_question",
+            "sensory_anchor": "sight",
+            "phrase": "🔭 Why do the others look at me sideways, when I only came out of my egg?",
+            "role_symphonic": "open",
+            "mood_axis": 0.3,
+            "value_axis": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "cero",
+            "marca": "at me sideways"
+          },
+          {
+            "gesture_type": "concrete_image",
+            "sensory_anchor": "sight",
+            "phrase": "🌅 Mirrors show the same long neck and gray feathers, and still I don't fit anywhere.",
+            "role_symphonic": "deepen",
+            "mood_axis": 0.2,
+            "value_axis": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "creativo",
+            "marca": "gray feathers"
+          },
+          {
+            "gesture_type": "authorial_aphorism",
+            "sensory_anchor": "movement",
+            "phrase": "🚶 Staying where I was made me smaller, so I finally decided to leave.",
+            "role_symphonic": "land",
+            "mood_axis": 0.4,
+            "value_axis": "courage",
+            "pilar": "salud_emocional",
+            "punto_optimo": "activo",
+            "marca": "made me smaller"
+          },
+          {
+            "gesture_type": "sensory_instruction",
+            "sensory_anchor": "breath",
+            "phrase": "🫁 Breathe slowly and let the days pass. Change comes in its own time.",
+            "role_symphonic": "resonate",
+            "mood_axis": 0.7,
+            "value_axis": "calm",
+            "pilar": "espiritualidad",
+            "punto_optimo": "maximo",
+            "marca": "the days pass"
+          }
+        ],
+        "confidence": {
+          "book_grounding": 0.95,
+          "voice_authenticity": 0.91,
+          "specificity": 0.95,
+          "grounding_judge": 0.83,
+          "combined": 0.9,
+          "signals": {
+            "bookIdentityConfidence": 0.95,
+            "voiceSignal": 0.9125,
+            "specificitySignal": 0.95,
+            "judgeScore": 0.825
+          }
+        }
+      },
+      "_grounding": {
+        "source": "google_books",
+        "tier_reached": 2,
+        "book_identity_confidence": 0.95,
+        "resolution_path": [
+          "evidence_preloaded"
+        ],
+        "verified_identity": {
+          "titulo_real": "El patito feo",
+          "autor_completo": "Hans Christian Andersen",
+          "titulo_api": "El patito feo",
+          "autor_api": "Hans Christian Andersen",
+          "subtitulo": "",
+          "año": "2023",
+          "editorial": "Fondo de Cultura Economica",
+          "paginas": 48,
+          "isbn": "9786071676740",
+          "isbn13": "9786071676740",
+          "isbn10": "6071676746",
+          "categorias": [
+            "Juvenile Fiction"
+          ],
+          "idioma": "es",
+          "preview_link": "http://books.google.com/books?id=tb27EAAAQBAJ&printsec=frontcover&dq=intitle:El+patito+feo+inauthor:Hans+Christian+Andersen&hl=&cd=1&source=gbs_api"
+        },
+        "match_score": 1,
+        "from_cache": false
+      },
+      "_grounding_judge": {
+        "es": {
+          "grounded_score": 0.85,
+          "uses_book_specific_concepts": true,
+          "could_apply_to_any_book": false,
+          "feels_like_back_cover_meta_description": false,
+          "reason": "Card texts reference the duckling's egg origin, his size not fitting anywhere, being called ugly and mocked, and his flight, all concepts named in the sinopsis. The text is first-person and narrative, grounded in the Andersen plot. Some edition blocks like 'Respira despacio' and the 'Abre el libro en cualquier página' line are generic or meta, which lowers the score slightly."
+        },
+        "en": {
+          "grounded_score": 0.8,
+          "uses_book_specific_concepts": true,
+          "could_apply_to_any_book": false,
+          "feels_like_back_cover_meta_description": false,
+          "reason": "The content draws on specific concepts from the ground truth: the duckling being too big, the egg, the ugly label, being pushed away, and the decision to run away, which mirror the official synopsis closely. However, the closing lines about breathing slowly and change coming in its own time are generic self-help filler, and the 'Open the book at any page' line is a meta-description aimed at the reader rather than content from the story."
+        }
+      },
+      "_voice_verdict": {
+        "consolidated": "pagina",
+        "confidence": 0.85,
+        "es": {
+          "verdict": "pagina",
+          "confidence": 0.85,
+          "reason": "Voz directa en primera persona del patito, con diálogo interior y sin referencias meta al libro ni al autor.",
+          "elapsed_ms": 3401,
+          "usage": {
+            "prompt_tokens": 900,
+            "completion_tokens": 64,
+            "total_tokens": 964
+          },
+          "error": null
+        },
+        "en": {
+          "verdict": "pagina",
+          "confidence": 0.8,
+          "reason": "Voz directa en primera persona del patito, sin referencias meta al libro ni al autor.",
+          "elapsed_ms": 1856,
+          "usage": {
+            "prompt_tokens": 856,
+            "completion_tokens": 56,
+            "total_tokens": 912
+          },
+          "error": null
+        },
+        "circuit_tripped": false,
+        "should_reextract": false,
+        "total_tokens": 1876,
+        "total_ms": 3401
+      },
+      "_visual": {
+        "synthesis_inputs": {
+          "hue_primary": 52.7,
+          "adjusted_hue": 52.7,
+          "saturation": "vivid",
+          "saturation_value": 0.8,
+          "lightness_paper": "light",
+          "paper_lightness_value": 0.94,
+          "temperature_shift": 0,
+          "palette_strategy": "portada",
+          "hue_secondary": 194.9
+        },
+        "contrast_ratio": "15.11",
+        "paper_is_dark": false,
+        "cssVars": {
+          "--palette-0": "#F1E37E",
+          "--palette-1": "#30BAE8",
+          "--palette-2": "#A2AE13",
+          "--palette-3": "#0B3D65",
+          "--accent": "#E2C912",
+          "--accent-soft": "#E2C91238",
+          "--accent-glow": "#E2C9126b",
+          "--paper": "#F0F0EF",
+          "--ink": "#1C1B17",
+          "--border": "#90908F",
+          "--highlight-bg": "#C7B110d9",
+          "--highlight-ink": "#FFFFFF",
+          "--typography-stack": "'Crimson Pro', 'Source Serif Pro', Georgia, serif",
+          "--line-height": 1.85,
+          "--letter-spacing": 0.4,
+          "--paragraph-gap": 1.4,
+          "--font-size-scale": 1.04,
+          "--word-spacing-scale": 1.05,
+          "--card-radius": "12px",
+          "--highlight-radius": "5px"
+        }
+      },
+      "_edition_meta": {
+        "gesture_types_es": [
+          "pregunta_directa",
+          "imagen_concreta",
+          "aforismo_autorial",
+          "instruccion_sensorial"
+        ],
+        "gesture_types_en": [
+          "direct_question",
+          "concrete_image",
+          "authorial_aphorism",
+          "sensory_instruction"
+        ],
+        "distinct_types_es": 4,
+        "distinct_types_en": 4
+      },
+      "_quality_warning": null,
+      "_inputs_snapshot": "2026-12-27T22-24-13",
+      "_crono": {
+        "dia": "lunes",
+        "hora": 7,
+        "franja": "manana",
+        "energia": 0.8,
+        "modo": "activacion_gentil",
+        "descripcion_dia": "Lunes requiere entrada suave. El lector está reentrando al modo productivo.",
+        "descripcion_franja": "Mañana: cortisol alto, acción. Directo, claro, con propósito."
+      },
+      "_metrics": {
+        "tokens_total": 131201,
+        "tokens_by_phase": {
+          "grounding": 0,
+          "anchors": 30631,
+          "palette": 0,
+          "content_es": 41967,
+          "judge_es": 1716,
+          "content_en": 38325,
+          "judge_en": 1685,
+          "voice": 1876,
+          "voice_extended": 15001,
+          "highlight_judge_es_parrafoTop": 1189,
+          "highlight_judge_es_parrafoBot": 1193,
+          "highlight_judge_en_parrafoTop": 1168,
+          "highlight_judge_en_parrafoBot": 1184,
+          "csal": 5963
+        },
+        "elapsed_ms_total": 53081,
+        "elapsed_ms_by_phase": {
+          "grounding": 2,
+          "anchors": 5377,
+          "palette": 0,
+          "cover_fallback": 2074,
+          "content_es": 19142,
+          "judge_es": 1961,
+          "content_en": 18236,
+          "judge_en": 1554,
+          "voice": 3401,
+          "voice_extended": 1330,
+          "highlight_judge": 4670,
+          "lens_compatibility": 789,
+          "csal": 8864,
+          "post_processing": 14329
+        },
+        "llm_calls_count": 23,
+        "models_used": [
+          "claude-haiku-5-5"
+        ],
+        "pipeline_version": "nucleus-canonical-v3",
+        "final_validation": "pass",
+        "judge_degradations": [],
+        "portada_auto_healed": false,
+        "highlights_auto_corrected": 0,
+        "highlight_degradations": [],
+        "lens_compat_degraded": false,
+        "voice_judge_extended_degraded": false,
+        "voice_judge_extended_regenerations": 0,
+        "csal_degraded": false
+      },
+      "_lens_compatibility": {
+        "chronobiology": 0.3,
+        "game-theory": 0.05,
+        "self-knowledge": 0.6,
+        "pilares": {
+          "cuerpo": 0.2,
+          "mente": 0.4,
+          "negocio": 0.02,
+          "familia": 0.2,
+          "espiritu": 0.45,
+          "relaciones": 0.5,
+          "finanzas": 0.01
+        },
+        "hawkins": 0.25
+      },
+      "_hawkins_range": [
+        150,
+        250
+      ],
+      "_chronobiology_optimal": {
+        "preferred_franjas": [
+          "noche"
+        ],
+        "preferred_dias": [],
+        "energy_minimum_required": 0.4
+      },
+      "_csal": {
+        "trigger_situations": [
+          "cuando sientes que no encajas en ningún grupo desde niño",
+          "cuando te burlan por tu apariencia y no sabes cómo responder",
+          "cuando sientes que tu tamaño no cabe en los lugares donde te toca estar",
+          "antes de decidir irte de un lugar que te rechaza",
+          "después de que te excluyen en la escuela por ser distinto",
+          "cuando te preguntas si algún día encontrarás tu lugar",
+          "cuando alguien te dice que eres feo o raro y te lo crees",
+          "cuando quieres huir de un ambiente hostil pero te da miedo",
+          "cuando sientes que los demás se burlan de ti sin conocerte",
+          "cuando te sientes solo porque nadie te acepta como eres",
+          "cuando tu familia no te entiende por ser diferente",
+          "cuando cargas el rechazo desde la infancia",
+          "cuando dudas si vale la pena seguir siendo tú mismo",
+          "cuando te comparas con los demás y sales perdiendo",
+          "cuando piensas que tu diferencia es un defecto",
+          "cuando te sientes fuera de lugar en todas partes",
+          "cuando te preguntas si cambiarás algún día",
+          "cuando alguien te hace sentir menos por tu físico",
+          "cuando la burla te hace querer desaparecer",
+          "antes de salir de casa temiendo las miradas de los demás",
+          "después de una discusión donde te señalaron por tu aspecto",
+          "cuando sientes que el tiempo te dará la razón pero no ahora",
+          "cuando no sabes si quedarte o buscar otro sitio",
+          "cuando el grupo te aísla y tú quieres pertenecer",
+          "cuando te sientes un extraño en tu propia familia",
+          "cuando el miedo al rechazo te paraliza",
+          "cuando estás creciendo y todavía no te reconoces",
+          "cuando sientes que tu verdadera naturaleza aún no se revela",
+          "cuando te cuesta aceptar que eres distinto a los demás",
+          "cuando buscas consuelo después de ser excluido",
+          "cuando te preguntas quién eres realmente más allá de la burla",
+          "cuando sientes que huir es la única salida",
+          "cuando tu diferencia te separa de quienes amas",
+          "cuando te sientes incomprendido desde pequeño"
+        ],
+        "trigger_keywords": {
+          "emociones": [
+            "tristeza",
+            "soledad",
+            "rechazo",
+            "vergüenza",
+            "miedo",
+            "angustia",
+            "humillación",
+            "coraje",
+            "desamparo",
+            "nostalgia",
+            "frustración",
+            "dolor",
+            "aislamiento",
+            "inseguridad",
+            "resignación",
+            "esperanza",
+            "sentirse raro",
+            "sentirse menos",
+            "bajoneado",
+            "jodido",
+            "hueco",
+            "diferente",
+            "rejection",
+            "different",
+            "running away",
+            "growing up"
+          ],
+          "objetos": [
+            "cascarón",
+            "huevo",
+            "espejo",
+            "plumas",
+            "patito",
+            "granja",
+            "corral",
+            "estanque",
+            "nido",
+            "bandada",
+            "lago",
+            "pluma",
+            "pico"
+          ],
+          "contextos": [
+            "granja",
+            "corral",
+            "estanque",
+            "escuela",
+            "salón",
+            "familia",
+            "casa",
+            "recreo",
+            "grupo",
+            "lugar donde no encajas",
+            "fiesta",
+            "bullying",
+            "la banca"
+          ],
+          "verbos": [
+            "huir",
+            "rechazar",
+            "burlarse",
+            "excluir",
+            "crecer",
+            "esconderse",
+            "irse",
+            "aislarse",
+            "comparar",
+            "cambiar",
+            "buscar",
+            "escapar",
+            "molestar",
+            "fregarse",
+            "largarse"
+          ]
+        },
+        "concept_tags": [
+          "huir de un entorno que rechaza lo distinto para encontrar el propio lugar",
+          "la diferencia física como motivo de burla y exclusión desde el nacimiento",
+          "descubrir la verdadera naturaleza al crecer y dejar de medirse con los demás",
+          "el patito grande y distinto que no cabe en el corral",
+          "el cisne oculto dentro del patito rechazado",
+          "la granja como microcosmos de exclusión social",
+          "el cascarón como primer lugar de juicio por apariencia",
+          "la travesía solitaria del rechazado hasta su transformación",
+          "la ironía compasiva hacia quienes excluyen al diferente",
+          "el tiempo como revelador de la identidad verdadera"
+        ],
+        "anti_patterns": [
+          "recetas de productividad o negocios",
+          "técnicas de estudio o memoria",
+          "finanzas personales o inversiones",
+          "consejos de salud física o dieta",
+          "manuales técnicos de programación",
+          "motivación deportiva o rendimiento atlético",
+          "resolver conflictos laborales o de oficina",
+          "estrategia empresarial o liderazgo corporativo",
+          "gestión del tiempo para ser más eficiente",
+          "relaciones de pareja adulta y romance",
+          "educación parental sobre disciplina de hijos pequeños"
+        ],
+        "bloques": [
+          {
+            "index": 0,
+            "emoji_specific": "🦢"
+          },
+          {
+            "index": 1,
+            "emoji_specific": "🪺"
+          },
+          {
+            "index": 2,
+            "emoji_specific": "🌾"
+          },
+          {
+            "index": 3,
+            "emoji_specific": "🌊"
+          }
+        ]
+      },
+      "_voice_judge_extended_verdicts": {
+        "es": {
+          "og_phrases": [
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una afirmación de voz autoral en primera escritura, con tono de reflexión literaria propia del libro y no una descripción externa de la obra."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una exhortación directa en voz autoral, pronunciada como parte del contenido del libro al lector, no una descripción externa sobre el libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "Es una pregunta directa dirigida al lector en voz autoral, como parte del contenido del libro, no una descripción externa sobre él."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una afirmación en voz del narrador sobre un personaje, parece una línea escrita dentro del relato y no una descripción externa del libro."
+            }
+          ],
+          "edition_blocks": [
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una pregunta retórica en voz autoral que plantea el conflicto central del relato, no una descripción externa del libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.9,
+              "reason": "Narra un hecho de la historia en tono narrativo, como si estuviera escrito en la página del libro, no describiendo el libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una reflexión en voz autoral sobre la experiencia de no encajar, sin describir el libro desde afuera; parece formar parte del contenido narrativo o ensayístico."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una frase en segunda persona que consuela directamente al lector como voz autoral del texto, no describe el libro desde afuera; parece parte del contenido mismo."
+            }
+          ]
+        },
+        "en": {
+          "og_phrases": [
+            {
+              "category": "dentro",
+              "confidence": 0.82,
+              "reason": "La frase es una voz autoral en primera persona que narra una experiencia vivida, no una descripción del libro desde afuera, por lo que parece estar escrita dentro del texto."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.82,
+              "reason": "The sentence reads as the author's own voice speaking within the book, offering wisdom directly rather than describing or reviewing the book from outside."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.9,
+              "reason": "Es una pregunta en primera persona de un personaje, expresando su experiencia desde dentro de la historia, no una descripción externa del libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.9,
+              "reason": "La frase es voz autoral en primera persona narrando una experiencia interior, como si estuviera escrita dentro del libro, no describiendo el libro desde afuera."
+            }
+          ],
+          "edition_blocks": [
+            {
+              "category": "dentro",
+              "confidence": 0.9,
+              "reason": "Es una voz en primera persona de un personaje hablando desde dentro de la historia, no una descripción externa del libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.9,
+              "reason": "Es voz narrativa en primera persona que describe una experiencia interior del personaje, escrita dentro del relato y no comentando el libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.82,
+              "reason": "Written in first-person voice narrating the character's own experience and decision, as if from inside the story rather than describing the book from outside."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una voz autoral en primera escritura, una reflexión directa que podría leerse en una página del libro, no una descripción externa sobre el libro."
+            }
+          ]
+        }
+      },
+      "_manual": true,
+      "_manual_generated_at": "2026-12-27T22:25:20.817Z",
+      "_slug": "el-patito-feo",
+      "_edicion_numero": 133,
+      "_musica": {
+        "resuelto_el": "2026-12-27",
+        "juez": "claude-haiku-5-5",
+        "sinfonia": "Elegiría El Patito Feo como abrir, luego Lago de los cisnes para resonar y Morning Mood para asentar; la pieza de Peer Gynt la dejaría fuera por aturdir.",
+        "candidatos": [
+          {
+            "id": "1511969003",
+            "cancion": "El Patito Feo (Latino)",
+            "artista": "Hans Christian Andersen",
+            "album": "Cuentos Clásicos Como Nunca I (Latino)",
+            "genero": "Cuentos",
+            "dur": 538,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/8e/cc/cb8ecc1e-d342-c56c-1708-c0d7c5a2d18d/mzaf_9316153111805155879.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/el-patito-feo-latino/1511968991?i=1511969003&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/75/e9/93/75e99387-e950-a196-e4d0-45d7301fc9be/cover_10170480.jpg/600x600bb.jpg",
+            "canon": true,
+            "armonia": 9,
+            "rol": "abrir",
+            "pie": "Un patito que nadie quiso, en su corral de siempre.",
+            "pie_en": "A duckling nobody wanted, in the same old farmyard.",
+            "frase_eco": "Nadie elige cómo nace, pero sí a dónde camina después."
+          },
+          {
+            "id": "573813841",
+            "cancion": "El Patito Feo: A Continuación",
+            "artista": "Mario Iván Martínez, Alberto Cruzprieto & Miguel Ángel Villanueva",
+            "album": "XIX. El Patito Feo y Otros Cuentos de Aves",
+            "genero": "Cuentos",
+            "dur": 181,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b1/7a/17/b17a1751-c6f5-e1cf-291c-732e96db42c7/mzaf_6629025691503393082.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/el-patito-feo-a-continuaci%C3%B3n/573813576?i=573813841&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/88/5e/a1/885ea1a3-9eb8-6725-1a97-a4a1e3b5a2eb/XIX.jpg/600x600bb.jpg",
+            "canon": true,
+            "armonia": 8,
+            "rol": "profundizar",
+            "pie": "¿Quién se esconde entre las plumas del corral?",
+            "pie_en": "Who is hiding among the feathers of the farmyard?",
+            "frase_eco": "Deja de medirte con los demás. Mira hacia dentro."
+          },
+          {
+            "id": "478309756",
+            "cancion": "El Lago De Los Cisnes - Op. 20, Acto II: 10. Scene (Moderato)",
+            "artista": "Inma Shara & Orquesta Sinfónica Nacional Checa",
+            "album": "La Isla De Los Sonidos: La Ciudad Sin Luz",
+            "genero": "Clásica",
+            "dur": 186,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/46/59/9e/46599e94-42fe-3032-9521-47a718fe4501/mzaf_5684686759241117274.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/el-lago-de-los-cisnes-op-20-acto-ii-10-scene-moderato/478309698?i=478309756&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/dc/3d/15/mzi.rzxbxvhl.jpg/600x600bb.jpg",
+            "armonia": 7,
+            "rol": "aterrizar",
+            "pie": "Cisnes que se deslizan despacio sobre el agua.",
+            "pie_en": "Swans gliding slowly over the water.",
+            "frase_eco": ""
+          },
+          {
+            "id": "339006499",
+            "cancion": "Swan Lake Suite, Op. 20: Scéne",
+            "artista": "London Philharmonic Orchestra & David Parry",
+            "album": "The 50 Greatest Pieces of Classical Music",
+            "genero": "Clásica",
+            "dur": 181,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/71/2f/1b712f14-ff3d-bb9f-b208-d8aedc321cae/mzaf_18053099374823888830.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/swan-lake-suite-op-20-sc%C3%A9ne/339006385?i=339006499&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8d/7f/fd/8d7ffd6d-1dca-7012-1859-0241a2a86033/7340027075005.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "resonar",
+            "pie": "Un lago de cisnes, con la luz bailando en el agua.",
+            "pie_en": "A swan lake, with light dancing on the water.",
+            "frase_eco": ""
+          },
+          {
+            "id": "629708793",
+            "cancion": "Grieg: Peer Gynt - Morning Mood",
+            "artista": "Nature Classic",
+            "album": "Best Nature Piano Classic 5",
+            "genero": "Naturaleza",
+            "dur": 200,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3c/11/77/3c1177bc-1db9-506e-fd70-1993f01b3dd6/mzaf_815071256974113074.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/grieg-peer-gynt-morning-mood/629708482?i=629708793&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/44/ca/f1/44caf164-d64a-e642-59e9-b7856399ca8c/5051813414602_cover.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "profundizar",
+            "pie": "Una mañana tranquila, con el agua quieta.",
+            "pie_en": "A calm morning, with the water still.",
+            "frase_eco": "Mira hacia dentro."
+          }
+        ]
+      },
+      "tienda_compra": {
+        "tienda": "casadelibro",
+        "url": "https://casadelibro.com.mx/productos/el-patito-feo2/",
+        "isbn": "9786074003116",
+        "revisado": "2026-12-27"
+      },
+      "_marcas": "guion",
+      "portada_app": {
+        "src": "https://app.triggui.com/portadas/el-patito-feo.819dfb991c.640.webp",
+        "srcset": "https://app.triggui.com/portadas/el-patito-feo.819dfb991c.640.webp 640w, https://app.triggui.com/portadas/el-patito-feo.819dfb991c.1280.webp 1280w",
+        "w": 1400,
+        "h": 1699,
+        "origen": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/e8/c3/6c/e8c36ce4-dff2-891e-3174-ccc36dfd8e1e/patito_feo_con_audio.jpg/3000x3000bb.jpg",
+        "de": "91f320316446",
+        "fecha": "2026-12-27"
+      }
+    },
+    {
       "titulo": "El viento en los sauces",
       "autor": "Kenneth Grahame",
       "tagline": "",
@@ -8044,10 +9035,10 @@
     }
   ],
   "meta": {
-    "next_edition_number": 132,
-    "total": 71,
+    "next_edition_number": 134,
+    "total": 72,
     "svg_cleanup": "20260516-200328",
-    "last_audit": "2026-12-23T22:25:58.750Z",
+    "last_audit": "2026-12-27T22:25:24.208Z",
     "last_updated": "2026-08-27T17:51:24.076Z",
     "healing_rotation_idx": 12,
     "last_healing_book": "La Bella y la Bestia",

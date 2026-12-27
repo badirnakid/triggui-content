@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-27T19:13:45.848Z",
+ "generado": "2026-12-27T22:26:14.886Z",
  "regla": "En México, «Comprar» lleva a Casa del Libro si tiene el libro físico con existencias; si no, a Gandhi; si ninguna, a la búsqueda de Gandhi por título (Badir, 2 y 14 de noviembre de 2026, B417).",
  "fuentes": {
   "contenido.json": 186,
@@ -9318,7 +9318,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-patito-feo2/",
    "isbn": "9786074003116",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "EL PATITO FEO",
     "url": "https://casadelibro.com.mx/productos/el-patito-feo2/",
@@ -9326,21 +9326,22 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "El Patito Feo: Un Clásico Atemporal de Hans Christian Andersen",
+    "nombre": "El patito feo",
     "autores": [
      "Hans Chirstian Andersen"
     ],
-    "url": "https://www.gandhi.com.mx/el-patito-feo-9786074003116/p",
-    "isbn": "9786074003116",
-    "idioma": "Español",
-    "tipo": "Tapa dura",
+    "url": "https://www.gandhi.com.mx/el-patito-feo-9788412340013/p",
+    "isbn": "9788412340013",
+    "idioma": null,
+    "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 335
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master_kids.csv"
+    "libros_master_kids.csv",
+    "detonacion"
    ]
   },
   "el pensamiento en montaña rusa: creatividad en tiempos sin tiempo__germán castaños": {
