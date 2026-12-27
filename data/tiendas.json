@@ -1,21 +1,18 @@
 {
  "version": 1,
- "generado": "2026-12-23T23:26:14.824Z",
+ "generado": "2026-12-27T07:52:10.341Z",
  "regla": "En México, «Comprar» lleva a Casa del Libro si tiene el libro físico con existencias; si no, a Gandhi; si ninguna, a la búsqueda de Gandhi por título (Badir, 2 y 14 de noviembre de 2026, B417).",
  "fuentes": {
-  "contenido.json": 179,
-  "contenido_kids.json": 133,
-  "ediciones_publicadas": 129,
-  "libros_master.csv": 786,
-  "libros_master_kids.csv": 342
+  "contenido.json": 186,
+  "contenido_kids.json": 71
  },
  "resumen": {
-  "ninguna": 714,
-  "gandhi": 163,
-  "casadelibro": 342,
+  "ninguna": 727,
+  "gandhi": 167,
+  "casadelibro": 343,
   "motivos": {
-   "agotado": 311,
-   "sin_coincidencia": 394,
+   "agotado": 327,
+   "sin_coincidencia": 391,
    "autor_desconocido": 9
   }
  },
@@ -129,13 +126,39 @@
     "libros_master.csv"
    ]
   },
+  "101 experiencias de filosofía cotidiana__roger-pol droit": {
+   "titulo": "101 experiencias de filosofía cotidiana",
+   "autor": "Roger-Pol Droit",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "101 EXPERIENCIAS DE FILOSOFIA COTIDIANA",
+    "autores": [
+     "Roger-Pol Droit"
+    ],
+    "url": "https://www.gandhi.com.mx/101-experiencias-de-filosofia-cotidiana-9788494167676/p",
+    "isbn": "9788494167676",
+    "idioma": null,
+    "tipo": "Tapa dura",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "101 reflexiones que cambiarán tu forma de pensar__brianna wiest": {
    "titulo": "101 reflexiones que cambiarán tu forma de pensar",
    "autor": "Brianna Wiest",
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/101-reflexiones-que-cambiaran-tu-forma-de-pensar-9788411080279/p",
    "isbn": "9788411080279",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "101 reflexiones que cambiaran tu forma de pensar",
@@ -144,17 +167,15 @@
     ],
     "url": "https://www.gandhi.com.mx/101-reflexiones-que-cambiaran-tu-forma-de-pensar-9788411080279/p",
     "isbn": "9788411080279",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 480
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "12 reglas para vivir: un antídoto al caos__jordan b. peterson": {
@@ -163,7 +184,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/12-reglas-para-vivir/",
    "isbn": "9786070755620",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "12 reglas para vivir",
     "url": "https://casadelibro.com.mx/productos/12-reglas-para-vivir/",
@@ -177,17 +198,15 @@
     ],
     "url": "https://www.gandhi.com.mx/12-reglas-para-vivir-9786070755620/p",
     "isbn": "9786070755620",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 448.2
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "20000 leguas de viaje submarino__julio verne": {
@@ -253,10 +272,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "365 días para enriquecer su lenguaje__héctor velis-meza": {
@@ -291,7 +309,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/4-minutos-para-crecer/",
    "isbn": "9786074533613",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "4 minutos para crecer",
     "url": "https://casadelibro.com.mx/productos/4-minutos-para-crecer/",
@@ -299,22 +317,21 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "4 minutos para crecer",
+    "nombre": "4 minutos para crecer: Una invitación a la reflexión y el cambio personal",
     "autores": [
      "Helios Herrera"
     ],
     "url": "https://www.gandhi.com.mx/4-minutos-para-crecer-9786074533613/p",
     "isbn": "9786074533613",
-    "idioma": "Español",
-    "tipo": "Tapa blanda",
+    "idioma": null,
+    "tipo": "Físico",
     "disponible": true,
-    "precio": 228
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "50 caminos para ser más creativo__raúl e. maciel": {
@@ -393,16 +410,15 @@
     ],
     "url": "https://www.gandhi.com.mx/a-random-walk-down-wall-street--the-time-tested-strategy-for-successful-investing-9780393352245/p",
     "isbn": "9780393352245",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 296
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "a short guide to a long life__david b. agus": {
@@ -430,10 +446,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "a través del espejo__lewis carroll": {
@@ -495,18 +510,17 @@
     "autores": [
      "Eduardo Punset"
     ],
-    "url": "https://www.gandhi.com.mx/adaptarse-a-la-marea-9788423324224/p",
-    "isbn": "9788423324224",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/adaptarse-a-la-marea/p",
+    "isbn": "9788423346332",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 43
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "adivina cuánto te quiero__sam mcbratney": {
@@ -515,7 +529,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/adivina-cuanto-te-quiero-veo-veo/",
    "isbn": "9788419475725",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Adivina cuánto te quiero. Veo veo",
     "url": "https://casadelibro.com.mx/productos/adivina-cuanto-te-quiero-veo-veo/",
@@ -523,22 +537,21 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "Adivina cuanto te quiero. Veo veo",
+    "nombre": "ADIVINA CUANTO TE QUIERO: AQUI ESTOY: CON TITERE",
     "autores": [
      "Sam McBratney"
     ],
-    "url": "https://www.gandhi.com.mx/adivina-cuanto-te-quiero--veo-veo-9788419475725/p",
-    "isbn": "9788419475725",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/adivina-cuanto-te-quiero-aqui-estoy-con-titere/p",
+    "isbn": "9788417074210",
+    "idioma": null,
     "tipo": "Tapa blanda",
-    "disponible": true,
-    "precio": 295
+    "disponible": false,
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "aladdin__disney books": {
@@ -622,10 +635,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "autor_desconocido",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "alibaba y jack ma: el hombre que creó la tienda online más grande del mundo__duncan clark": {
@@ -689,33 +701,31 @@
    "titulo": "Alicia en el país de las maravillas",
    "autor": "Lewis Carroll",
    "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/alicia-en-el-pais-de-las-maravillas-a-traves-del-espejo/",
-   "isbn": "9788494512384",
-   "idioma": "Español",
+   "url": "https://casadelibro.com.mx/productos/alicia-en-el-pais-de-las-maravillas5/",
+   "isbn": "9788494434808",
+   "idioma": null,
    "casadelibro": {
-    "nombre": "Alicia en el país de las maravillas A través del espejo",
-    "url": "https://casadelibro.com.mx/productos/alicia-en-el-pais-de-las-maravillas-a-traves-del-espejo/",
-    "isbn": "9788494512384",
+    "nombre": "ALICIA EN EL PAIS DE LAS MARAVILLAS",
+    "url": "https://casadelibro.com.mx/productos/alicia-en-el-pais-de-las-maravillas5/",
+    "isbn": "9788494434808",
     "disponible": true
    },
    "gandhi": {
-    "nombre": "Alicia en el pais de las maravillas A traves del espejo",
+    "nombre": "ALICIA EN EL PAIS DE LAS MARAVILLAS",
     "autores": [
      "Lewis Carroll"
     ],
-    "url": "https://www.gandhi.com.mx/alicia-en-el-pais-de-las-maravillas-a-traves-del-espejo-9788494512384/p",
-    "isbn": "9788494512384",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/alicia-en-el-pais-de-las-maravillas-9788494434808/p",
+    "isbn": "9788494434808",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 968
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "alquimia emocional__tara bennett-goleman": {
@@ -786,7 +796,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/amar-lo-que-es-9786077482635/p",
    "isbn": "9786077482635",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "Amar lo que es",
@@ -795,16 +805,15 @@
     ],
     "url": "https://www.gandhi.com.mx/amar-lo-que-es-9786077482635/p",
     "isbn": "9786077482635",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 330
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "amor libertad y soledad__osho": {
@@ -859,6 +868,32 @@
    "revisado": "2026-11-14",
    "fuentes": [
     "libros_master.csv"
+   ]
+  },
+  "amor, libertad y soledad__osho": {
+   "titulo": "Amor, libertad y soledad",
+   "autor": "Osho",
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/amor--libertad-y-soledad-9788484452515/p",
+   "isbn": "9788484452515",
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "AMOR, LIBERTAD Y SOLEDAD",
+    "autores": [
+     "Osho"
+    ],
+    "url": "https://www.gandhi.com.mx/amor--libertad-y-soledad-9788484452515/p",
+    "isbn": "9788484452515",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": true,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "ana de las tejas verdes__lucy maud montgomery": {
@@ -945,7 +980,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/ansiedad-9786075274959/p",
    "isbn": "9786075274959",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "Ansiedad",
@@ -954,16 +989,15 @@
     ],
     "url": "https://www.gandhi.com.mx/ansiedad-9786075274959/p",
     "isbn": "9786075274959",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 273
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-16",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master.csv",
-    "detonacion"
+    "contenido.json"
    ]
   },
   "antes de que oprima enviar: previniendo dolores de cabeza y de corazón__emerson eggerichs": {
@@ -1074,10 +1108,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "aprende a silenciar la mente__osho": {
@@ -1348,10 +1381,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "bambi__felix salten": {
@@ -1482,10 +1514,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "bibi descubre los océanos__geraldine rodríguez": {
@@ -1576,7 +1607,7 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -1669,16 +1700,15 @@
     ],
     "url": "https://www.gandhi.com.mx/bluefishing--the-art-of-making-things-happen-9781501152511/p",
     "isbn": "9781501152511",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 393
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "boss baby 2__dreamworks press": {
@@ -1864,23 +1894,21 @@
    "idioma": null,
    "casadelibro": null,
    "gandhi": {
-    "nombre": "BRUCE LEE. JEET KUNE DO",
+    "nombre": "BRUCE LEE: EL ARTE DE EXPRESARSE CON EL CUERPO",
     "autores": [
      "John Little"
     ],
-    "url": "https://www.gandhi.com.mx/bruce-lee--jeet-kune-do-9788480198608/p",
-    "isbn": "9788480198608",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/bruce-lee-el-arte-de-expresarse-con-el-cuerpo/p",
+    "isbn": "9788480199070",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 960
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "buda: una guía ilustrada__jane hope": {
@@ -1898,16 +1926,15 @@
     ],
     "url": "https://www.gandhi.com.mx/buda-17/p",
     "isbn": "9788430987634",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 198
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "buenas noches luna__margaret wise brown": {
@@ -1940,6 +1967,37 @@
    "fuentes": [
     "contenido_kids.json",
     "libros_master_kids.csv"
+   ]
+  },
+  "buenas noches, luna__margaret wise brown": {
+   "titulo": "Buenas noches, luna",
+   "autor": "Margaret Wise Brown",
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/buenas-noches--luna-9788484705611/p",
+   "isbn": "9788484705611",
+   "idioma": null,
+   "casadelibro": {
+    "nombre": "Buenas noches, luna",
+    "url": "https://casadelibro.com.mx/productos/buenas-noches-luna/",
+    "isbn": "9788484705611",
+    "disponible": false
+   },
+   "gandhi": {
+    "nombre": "Buenas noches, luna",
+    "autores": [
+     "Brown Wise"
+    ],
+    "url": "https://www.gandhi.com.mx/buenas-noches--luna-9788484705611/p",
+    "isbn": "9788484705611",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": true,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido_kids.json"
    ]
   },
   "bueno bonito y carito__david gomez": {
@@ -2107,10 +2165,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "caperucita roja__charles perrault": {
@@ -2119,7 +2176,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/caperucita-roja2/",
    "isbn": "9788418930782",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Caperucita roja",
     "url": "https://casadelibro.com.mx/productos/caperucita-roja2/",
@@ -2127,22 +2184,21 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "Caperucita Roja: Un Viaje a Través de las Épocas y sus Versiones Clásicas",
+    "nombre": "Caperucita roja",
     "autores": [
      "Charles PerRaúlt"
     ],
     "url": "https://www.gandhi.com.mx/caperucita-roja-9788418930782/p",
     "isbn": "9788418930782",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 410
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "capital in the twenty-first century__thomas piketty": {
@@ -2218,7 +2274,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/carta-desde-japon/",
    "isbn": "9786073873628",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Carta desde Japón",
     "url": "https://casadelibro.com.mx/productos/carta-desde-japon/",
@@ -2232,16 +2288,15 @@
     ],
     "url": "https://www.gandhi.com.mx/carta-desde-japon-9786073873628/p",
     "isbn": "9786073873628",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 399
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "cartas para un ciego que creía ver__santiago molano": {
@@ -2280,10 +2335,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "cenicienta original__charles perrault": {
@@ -2296,11 +2350,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "cenicienta__charles perrault": {
@@ -2371,10 +2423,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "cerebro activo vida feliz__wendy suzuki": {
@@ -2518,19 +2569,17 @@
     "autores": [
      "Roald Dahl"
     ],
-    "url": "https://www.gandhi.com.mx/charlie-y-la-fabrica-de-chocolate-9788498256697/p",
-    "isbn": "9788498256697",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/charlie-y-la-fabrica-de-chocolate-1/p",
+    "isbn": "9786070114939",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 378
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "charlotte la araña__maria gripe": {
@@ -2679,7 +2728,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/clifford-el-gran-perro-rojo-9788412480603/p",
    "isbn": "9788412480603",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "Clifford el gran perro rojo",
@@ -2688,13 +2737,13 @@
     ],
     "url": "https://www.gandhi.com.mx/clifford-el-gran-perro-rojo-9788412480603/p",
     "isbn": "9788412480603",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": true,
-    "precio": 348
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -2714,16 +2763,15 @@
     ],
     "url": "https://www.gandhi.com.mx/clockwork--revised-and-expanded---design-your-business-to-run-itself-9780593538173/p",
     "isbn": "9780593538173",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": false,
-    "precio": 579
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "cocomelon jj__cocomelon": {
@@ -2968,13 +3016,13 @@
    "titulo": "Conciencia",
    "autor": "Osho",
    "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/conciencia1/",
-   "isbn": "9786073132268",
-   "idioma": "Español",
+   "url": "https://casadelibro.com.mx/productos/conciencia/",
+   "isbn": "9786073816052",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Conciencia",
-    "url": "https://casadelibro.com.mx/productos/conciencia1/",
-    "isbn": "9786073132268",
+    "url": "https://casadelibro.com.mx/productos/conciencia/",
+    "isbn": "9786073816052",
     "disponible": true
    },
    "gandhi": {
@@ -2982,19 +3030,17 @@
     "autores": [
      "Osho"
     ],
-    "url": "https://www.gandhi.com.mx/conciencia-9786073132268/p",
-    "isbn": "9786073132268",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/conciencia-9786073816052/p",
+    "isbn": "9786073816052",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 299
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "conecta con la motivación__brian tracy": {
@@ -3167,16 +3213,15 @@
     ],
     "url": "https://www.gandhi.com.mx/contagious--why-things-catch-on-9781451686579/p",
     "isbn": "9781451686579",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 581
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "conversaciones con steve jobs un revolucionario silencioso__angela caramanzana gonzalez": {
@@ -3197,9 +3242,9 @@
   "conversaciones de física con mi perro__chad orzel": {
    "titulo": "Conversaciones de física con mi perro",
    "autor": "Chad Orzel",
-   "tienda": "ninguna",
-   "url": null,
-   "isbn": null,
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/conversaciones-de-fisica-con-mi-perro-9786077470618/p",
+   "isbn": "9786077470618",
    "idioma": null,
    "casadelibro": null,
    "gandhi": {
@@ -3209,16 +3254,15 @@
     ],
     "url": "https://www.gandhi.com.mx/conversaciones-de-fisica-con-mi-perro-9786077470618/p",
     "isbn": "9786077470618",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
-    "disponible": false,
-    "precio": 359
+    "disponible": true,
+    "precio": null
    },
-   "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "motivo": null,
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "coraline__neil gaiman": {
@@ -3281,7 +3325,7 @@
    ]
   },
   "corduroy el osito__don freeman": {
-   "titulo": "Corduroy el Osito",
+   "titulo": "Corduroy el osito",
    "autor": "Don Freeman",
    "tienda": "ninguna",
    "url": null,
@@ -3290,10 +3334,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "crea tu segundo cerebro__tiago forte": {
@@ -3333,7 +3376,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/crea/",
    "isbn": "9786073826372",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Crea",
     "url": "https://casadelibro.com.mx/productos/crea/",
@@ -3347,16 +3390,15 @@
     ],
     "url": "https://www.gandhi.com.mx/crea-9786073826372/p",
     "isbn": "9786073826372",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 199
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "creative visualization__shakti gawain": {
@@ -3589,31 +3631,31 @@
    "titulo": "Cuentos de la selva",
    "autor": "Horacio Quiroga",
    "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/cuentos-de-la-selva2/",
-   "isbn": "9788418451539",
-   "idioma": "Español",
+   "url": "https://casadelibro.com.mx/productos/cuentos-de-la-selva1/",
+   "isbn": "9788412004311",
+   "idioma": null,
    "casadelibro": {
-    "nombre": "Cuentos de la selva",
-    "url": "https://casadelibro.com.mx/productos/cuentos-de-la-selva2/",
-    "isbn": "9788418451539",
+    "nombre": "CUENTOS DE LA SELVA",
+    "url": "https://casadelibro.com.mx/productos/cuentos-de-la-selva1/",
+    "isbn": "9788412004311",
     "disponible": true
    },
    "gandhi": {
-    "nombre": "Cuentos de la selva",
+    "nombre": "CUENTOS DE LA SELVA",
     "autores": [
      "Horacio Quiroga"
     ],
-    "url": "https://www.gandhi.com.mx/cuentos-de-la-selva-9788418451539/p",
-    "isbn": "9788418451539",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/cuentos-de-la-selva-20/p",
+    "isbn": "9788412004311",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 495
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "cuentos de los hermanos grimm__jacob y wilhelm grimm": {
@@ -3828,7 +3870,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/como-aprender-la-excelencia/",
    "isbn": "9786075579443",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Cómo aprender la excelencia",
     "url": "https://casadelibro.com.mx/productos/como-aprender-la-excelencia/",
@@ -3836,22 +3878,21 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "Cómo Aprender la Excelencia: Secretos del Alto Rendimiento Mental y Disciplina",
+    "nombre": "Como aprender la excelencia",
     "autores": [
      "Eric Potterat"
     ],
     "url": "https://www.gandhi.com.mx/como-aprender-la-excelencia-9786075579443/p",
     "isbn": "9786075579443",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 340
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "cómo conocer a una persona__david brooks": {
@@ -4041,7 +4082,7 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-12-23",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido.json"
    ]
@@ -4140,16 +4181,15 @@
     ],
     "url": "https://www.gandhi.com.mx/como-la-vida-imita-al-ajedrez-9786073145923/p",
     "isbn": "9786073145923",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 389
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "cómo leer libros__mortimer j. adler y charles van doren": {
@@ -4762,10 +4802,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "despertando al gigante interior__anthony robbins": {
@@ -4774,7 +4813,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/despertando-al-gigante-interior/",
    "isbn": "9786073121958",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Despertando al gigante interior",
     "url": "https://casadelibro.com.mx/productos/despertando-al-gigante-interior/",
@@ -4788,21 +4827,19 @@
     ],
     "url": "https://www.gandhi.com.mx/despertando-al-gigante-interior-9786073121958/p",
     "isbn": "9786073121958",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 469
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "despertar a la sabiduría del corazón__carolyn hobbs": {
-   "titulo": "DESPERTAR A LA SABIDURÍA DEL CORAZÓN",
+   "titulo": "Despertar a la sabiduría del corazón",
    "autor": "Carolyn Hobbs",
    "tienda": "ninguna",
    "url": null,
@@ -4816,16 +4853,15 @@
     ],
     "url": "https://www.gandhi.com.mx/despertar-la-sabiduria-del-corazon-9788416579792/p",
     "isbn": "9788416579792",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 247
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "despierta el genio financiero de tus hijos__robert t. kiyosaki": {
@@ -4862,17 +4898,27 @@
   "despierta tu héroe interior: 7 pasos para una vida de éxito y significado__victor hugo manzanilla": {
    "titulo": "Despierta tu héroe interior: 7 Pasos para una vida de Éxito y Significado",
    "autor": "Victor Hugo Manzanilla",
-   "tienda": "ninguna",
-   "url": null,
-   "isbn": null,
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/despierta-tu-heroe-interior-9780718089627/p",
+   "isbn": "9780718021498",
    "idioma": null,
    "casadelibro": null,
-   "gandhi": null,
-   "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "gandhi": {
+    "nombre": "Despierta tu Héroe Interior: Transforma tu Vida con esta Aventura Sonora",
+    "autores": [
+     "Victor Hugo Manzanilla"
+    ],
+    "url": "https://www.gandhi.com.mx/despierta-tu-heroe-interior-9780718089627/p",
+    "isbn": "9780718021498",
+    "idioma": null,
+    "tipo": "Físico",
+    "disponible": true,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "despierta!: charlas sobre la espiritualidad__anthony de mello": {
@@ -4948,16 +4994,15 @@
     ],
     "url": "https://www.gandhi.com.mx/detalles-importantes-163-formas-de-alcanzar-la-excelencia-9780718089559/p",
     "isbn": "9780718089559",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 299
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "detén el tiempo__lupita jones garay": {
@@ -5136,7 +5181,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/diario-emprendedor-9786073821094/p",
    "isbn": "9786073821094",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "Diario emprendedor",
@@ -5145,16 +5190,15 @@
     ],
     "url": "https://www.gandhi.com.mx/diario-emprendedor-9786073821094/p",
     "isbn": "9786073821094",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 359
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "diccionario de finanzas__andres cue vega": {
@@ -5318,7 +5362,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/dialogos-de-platon/",
    "isbn": "9786071441447",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Diálogos de Platón",
     "url": "https://casadelibro.com.mx/productos/dialogos-de-platon/",
@@ -5332,16 +5376,15 @@
     ],
     "url": "https://www.gandhi.com.mx/dialogos-de-platon-9786071441447/p",
     "isbn": "9786071441447",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 299
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "diálogos entre leonardo da vinci y steve jobs__luigi valdés": {
@@ -5426,10 +5469,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "donde acaba el arcoíris__cornelia funke": {
@@ -5457,10 +5499,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "donde la magia es de verdad__jaqueline wilson": {
@@ -5499,7 +5540,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/donde-viven-los-monstruos/",
    "isbn": "9788484648581",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "DONDE VIVEN LOS MONSTRUOS",
     "url": "https://casadelibro.com.mx/productos/donde-viven-los-monstruos/",
@@ -5513,17 +5554,15 @@
     ],
     "url": "https://www.gandhi.com.mx/donde-viven-los-monstruos-9788484648581/p",
     "isbn": "9788484648581",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": true,
-    "precio": 306
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "dopamine nation: finding balance in the age of indulgence__anna lembke": {
@@ -5733,32 +5772,31 @@
    "titulo": "Einstein: His Life and Universe",
    "autor": "Walter Isaacson",
    "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/einstein-su-vida-y-su-universo/",
-   "isbn": "9786073157490",
-   "idioma": "Español",
+   "url": "https://casadelibro.com.mx/productos/einstein-his-life-and-universe/",
+   "isbn": "9780743264747",
+   "idioma": null,
    "casadelibro": {
-    "nombre": "Einstein. Su vida y su universo",
-    "url": "https://casadelibro.com.mx/productos/einstein-su-vida-y-su-universo/",
-    "isbn": "9786073157490",
+    "nombre": "EINSTEIN: HIS LIFE AND UNIVERSE",
+    "url": "https://casadelibro.com.mx/productos/einstein-his-life-and-universe/",
+    "isbn": "9780743264747",
     "disponible": true
    },
    "gandhi": {
-    "nombre": "Einstein. Su vida y su universo",
+    "nombre": "EINSTEIN: HIS LIFE AND UNIVERSE",
     "autores": [
      "Walter Isaacson"
     ],
-    "url": "https://www.gandhi.com.mx/einstein--su-vida-y-su-universo-9786073157490/p",
-    "isbn": "9786073157490",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/einstein--his-life-and-universe-9780743264747/p",
+    "isbn": "9780743264747",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 529
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el abc de la iluminacion__osho": {
@@ -5890,10 +5928,9 @@
     "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-23",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master.csv",
-    "detonacion"
+    "contenido.json"
    ]
   },
   "el amor a si mismo__matthew mckay": {
@@ -6010,7 +6047,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/el-arte-de-hacer-preguntas-9786073809641/p",
    "isbn": "9786073809641",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "El arte de hacer preguntas",
@@ -6019,16 +6056,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-arte-de-hacer-preguntas-9786073809641/p",
     "isbn": "9786073809641",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 239
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el arte de la estrategia: lecciones de negociacion basadas en la antigua sabiduria china__thomas cleary": {
@@ -6408,16 +6444,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-camino-al-exito--7502275675134/p",
     "isbn": null,
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 93.6
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el camino de la fuerza mental__jodie lowinger": {
@@ -6487,10 +6522,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el camino hacia la libertad financiera__bodo schäfer": {
@@ -6659,7 +6693,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-cisne-negro/",
    "isbn": "9786079202552",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El cisne negro",
     "url": "https://casadelibro.com.mx/productos/el-cisne-negro/",
@@ -6673,15 +6707,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-cisne-negro-9786079202552/p",
     "isbn": "9786079202552",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 449.1
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el club de las 5 de la mañana__robin sharma": {
@@ -6690,7 +6724,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-club-de-las-5-de-la-manana/",
    "isbn": "9786073830300",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El club de las 5 de la mañana",
     "url": "https://casadelibro.com.mx/productos/el-club-de-las-5-de-la-manana/",
@@ -6698,22 +6732,21 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "El Club de las 5 de la Mañana: Despierta tu Potencial con Robin Sharma",
+    "nombre": "El club de las 5 de la manana",
     "autores": [
      "Robin Sharma"
     ],
-    "url": "https://www.gandhi.com.mx/el-club-de-las-5-de-la-mañana-9786073175333/p",
-    "isbn": "9786073175333",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/el-club-de-las-5-de-la-mañana-9786073830300/p",
+    "isbn": "9786073830300",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 249
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el conejito andarín__margaret wise brown": {
@@ -6779,7 +6812,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/el-cuerpo-habla-9788478087181/p",
    "isbn": "9788478087181",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "El Cuerpo Habla",
@@ -6788,16 +6821,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-cuerpo-habla-9788478087181/p",
     "isbn": "9788478087181",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 292.5
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el cuerpo lleva la cuenta__bessel van der kolk": {
@@ -6827,7 +6859,7 @@
    ]
   },
   "el cuervo y el zorro__esopo": {
-   "titulo": "El Cuervo y el Zorro",
+   "titulo": "El cuervo y el zorro",
    "autor": "Esopo",
    "tienda": "ninguna",
    "url": null,
@@ -6836,10 +6868,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el curioso incidente del perro a medianoche__mark haddon": {
@@ -7168,32 +7199,31 @@
    "titulo": "El flautista de Hamelín",
    "autor": "Hermanos Grimm",
    "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/el-flautista-de-hamelin-mandalas-de-cuentos-clasicos/",
-   "isbn": "9786072116924",
-   "idioma": "Español",
+   "url": "https://casadelibro.com.mx/productos/el-flautista-de-hamelin/",
+   "isbn": "9786076218938",
+   "idioma": null,
    "casadelibro": {
-    "nombre": "El flautista de Hamelín. Mandalas de cuentos clásicos",
-    "url": "https://casadelibro.com.mx/productos/el-flautista-de-hamelin-mandalas-de-cuentos-clasicos/",
-    "isbn": "9786072116924",
+    "nombre": "EL FLAUTISTA DE HAMELIN",
+    "url": "https://casadelibro.com.mx/productos/el-flautista-de-hamelin/",
+    "isbn": "9786076218938",
     "disponible": true
    },
    "gandhi": {
-    "nombre": "El flautista de Hamelin. Mandalas de cuentos clasicos",
+    "nombre": "EL FLAUTISTA DE HAMELIN (LIBRO Y CD)",
     "autores": [
      "Hermanos Grimm"
     ],
-    "url": "https://www.gandhi.com.mx/el-flautista-de-hamelin--mandalas-de-cuentos-clasicos-9786072116924/p",
-    "isbn": "9786072116924",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/el-flautista-de-hamelin--libro-y-cd--9788482140445/p",
+    "isbn": "9788482140445",
+    "idioma": null,
     "tipo": "Tapa blanda",
-    "disponible": true,
-    "precio": 58
+    "disponible": false,
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el gato con botas original__charles perrault": {
@@ -7215,33 +7245,27 @@
   "el gato con botas__charles perrault": {
    "titulo": "El gato con botas",
    "autor": "Charles Perrault",
-   "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/el-gato-con-botas-mandalas-de-cuentos-clasicos/",
-   "isbn": "9786072116917",
-   "idioma": "Español",
-   "casadelibro": {
-    "nombre": "El Gato con botas. Mandalas de cuentos clásicos",
-    "url": "https://casadelibro.com.mx/productos/el-gato-con-botas-mandalas-de-cuentos-clasicos/",
-    "isbn": "9786072116917",
-    "disponible": true
-   },
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/gato-con-botas-734191433360/p",
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
    "gandhi": {
-    "nombre": "El Gato con botas. Mandalas de cuentos clasicos",
+    "nombre": "GATO CON BOTAS",
     "autores": [
      "Charles PerRaúlt"
     ],
-    "url": "https://www.gandhi.com.mx/el-gato-con-botas--mandalas-de-cuentos-clasicos-9786072116917/p",
-    "isbn": "9786072116917",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/gato-con-botas-734191433360/p",
+    "isbn": null,
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 58
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el gato ensombrerado__dr seuss": {
@@ -7282,7 +7306,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-gato-ensombrerado-ha-regresado/",
    "isbn": "9781984831033",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El Gato ensombrerado ha regresado",
     "url": "https://casadelibro.com.mx/productos/el-gato-ensombrerado-ha-regresado/",
@@ -7296,13 +7320,13 @@
     ],
     "url": "https://www.gandhi.com.mx/el-gato-ensombrerado--the-cat-in-the-hat-spanish-edition--9780553509793/p",
     "isbn": "9780553509793",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 229
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -7313,7 +7337,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-gato-que-amaba-los-libros/",
    "isbn": "9786073820615",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El gato que amaba los libros",
     "url": "https://casadelibro.com.mx/productos/el-gato-que-amaba-los-libros/",
@@ -7327,15 +7351,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-gato-que-amaba-los-libros-9786073820615/p",
     "isbn": "9786073820615",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 349
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el gigante egoísta__oscar wilde": {
@@ -7344,7 +7368,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/el-gigante-egoista-9788413370101/p",
    "isbn": "9788413370101",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "El gigante egoista",
@@ -7353,16 +7377,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-gigante-egoista-9788413370101/p",
     "isbn": "9788413370101",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 265
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el gran gigante bonachón__roald dahl": {
@@ -7424,15 +7447,15 @@
   "el gran nervio__kevin tracey": {
    "titulo": "El gran nervio",
    "autor": "Kevin Tracey",
-   "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/el-gran-nervio/",
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/el-gran-nervio-9786073861007/p",
    "isbn": "9786073861007",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El gran nervio",
     "url": "https://casadelibro.com.mx/productos/el-gran-nervio/",
     "isbn": "9786073861007",
-    "disponible": true
+    "disponible": false
    },
    "gandhi": {
     "nombre": "El gran nervio",
@@ -7441,16 +7464,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-gran-nervio-9786073861007/p",
     "isbn": "9786073861007",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 199
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "el gran plan: una estrategia simple para cultivar un negocio extraordinario__mike michalowicz": {
@@ -7490,7 +7512,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-grufalo/",
    "isbn": "9786076218389",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "EL GRUFALO",
     "url": "https://casadelibro.com.mx/productos/el-grufalo/",
@@ -7504,15 +7526,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-grufalo-9786076218389/p",
     "isbn": "9786076218389",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
-    "disponible": true,
-    "precio": 210
+    "disponible": false,
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el hobbit__j.r.r. tolkien": {
@@ -7553,7 +7575,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-hombre-en-busca-de-sentido/",
    "isbn": "9788425432026",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El hombre en busca de sentido",
     "url": "https://casadelibro.com.mx/productos/el-hombre-en-busca-de-sentido/",
@@ -7567,16 +7589,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-hombre-en-busca-del-sentido-9788425451096/p",
     "isbn": "9788425451096",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": true,
-    "precio": 379
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-20",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master.csv",
-    "detonacion"
+    "contenido.json"
    ]
   },
   "el hombre en busca de sentido__viktor frankl": {
@@ -7673,12 +7694,12 @@
    ]
   },
   "el hombre más inteligente de la historia__augusto cury": {
-   "titulo": "El Hombre más inteligente de la historia",
+   "titulo": "El hombre más inteligente de la historia",
    "autor": "Augusto Cury",
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-hombre-mas-inteligente-de-la-historia/",
    "isbn": "9786075274881",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El hombre más inteligente de la historia",
     "url": "https://casadelibro.com.mx/productos/el-hombre-mas-inteligente-de-la-historia/",
@@ -7686,22 +7707,21 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "El Hombre Más Inteligente de la Historia: Una Novela Profunda de Augusto Cury",
+    "nombre": "El hombre mas inteligente de la historia",
     "autores": [
      "Augusto Cury"
     ],
     "url": "https://www.gandhi.com.mx/el-hombre-mas-inteligente-de-la-historia-9786075274881/p",
     "isbn": "9786075274881",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 455
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el hombre más rico de babilonia__george s. clason": {
@@ -7974,7 +7994,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-lecho-de-procusto/",
    "isbn": "9786077475736",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El lecho de Procusto",
     "url": "https://casadelibro.com.mx/productos/el-lecho-de-procusto/",
@@ -7988,16 +8008,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-lecho-de-procusto-9786077475736/p",
     "isbn": "9786077475736",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 249
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el leon y el raton__esopo": {
@@ -8078,7 +8097,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/el-libro-de-elon-9791387936587/p",
    "isbn": "9791387936587",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "El libro de Elon",
@@ -8087,48 +8106,46 @@
     ],
     "url": "https://www.gandhi.com.mx/el-libro-de-elon-9791387936587/p",
     "isbn": "9791387936587",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 455
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "el libro de la selva__rudyard kipling": {
-   "titulo": "El Libro de la Selva",
+   "titulo": "El libro de la selva",
    "autor": "Rudyard Kipling",
    "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/el-libro-de-la-selva-edicion-completa/",
-   "isbn": "9788414011300",
-   "idioma": "Español",
+   "url": "https://casadelibro.com.mx/productos/el-libro-de-la-selva3/",
+   "isbn": "9786070748110",
+   "idioma": null,
    "casadelibro": {
-    "nombre": "EL LIBRO DE LA SELVA: EDICION COMPLETA",
-    "url": "https://casadelibro.com.mx/productos/el-libro-de-la-selva-edicion-completa/",
-    "isbn": "9788414011300",
+    "nombre": "El Libro de la Selva",
+    "url": "https://casadelibro.com.mx/productos/el-libro-de-la-selva3/",
+    "isbn": "9786070748110",
     "disponible": true
    },
    "gandhi": {
-    "nombre": "EL LIBRO DE LA SELVA: EDICION COMPLETA",
+    "nombre": "El Libro de la Selva",
     "autores": [
      "Rudyard Kipling"
     ],
-    "url": "https://www.gandhi.com.mx/el-libro-de-la-selva--edicion-completa-9788414011300/p",
-    "isbn": "9788414011300",
-    "idioma": "Español",
-    "tipo": "Tapa dura",
+    "url": "https://www.gandhi.com.mx/el-libro-de-la-selva-9786070748110/p",
+    "isbn": "9786070748110",
+    "idioma": null,
+    "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 900
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el libro de los 5 anillos__miyamoto musashi": {
@@ -8137,7 +8154,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-libro-de-los-5-anillos/",
    "isbn": "9788491119616",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El libro de los 5 anillos",
     "url": "https://casadelibro.com.mx/productos/el-libro-de-los-5-anillos/",
@@ -8151,16 +8168,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-libro-de-los-5-anillos-9788491119616/p",
     "isbn": "9788491119616",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 155.7
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el libro de los negocios__sam atkinson": {
@@ -8418,12 +8434,12 @@
    ]
   },
   "el maestro de los maestros__augusto cury": {
-   "titulo": "El Maestro de Los Maestros",
+   "titulo": "El Maestro de los Maestros",
    "autor": "Augusto Cury",
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/el-maestro-de-maestros-9781602551237/p",
    "isbn": "9781602551237",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "EL MAESTRO DE MAESTROS",
@@ -8432,16 +8448,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-maestro-de-maestros-9781602551237/p",
     "isbn": "9781602551237",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Físico",
     "disponible": true,
-    "precio": 194
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el mago de oz__l frank baum": {
@@ -8658,7 +8673,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-monje-que-vendio-su-ferrari-edicion-ilustrada/",
    "isbn": "9788425360572",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El monje que vendió su Ferrari (edición ilustrada)",
     "url": "https://casadelibro.com.mx/productos/el-monje-que-vendio-su-ferrari-edicion-ilustrada/",
@@ -8666,22 +8681,21 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "El monje que vendio su Ferrari (edicion ilustrada)",
+    "nombre": "El monje que vendio su Ferrari",
     "autores": [
      "Robin Sharma"
     ],
-    "url": "https://www.gandhi.com.mx/el-monje-que-vendio-su-ferrari--edicion-ilustrada--9788425360572/p",
-    "isbn": "9788425360572",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/el-monje-que-vendio-su-ferrari-9786073805186/p",
+    "isbn": "9786073805186",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 549
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el monje y el filósofo__jean-françois revel": {
@@ -8739,15 +8753,15 @@
   "el monstruo de colores__anna llenas": {
    "titulo": "El monstruo de colores",
    "autor": "Anna Llenas",
-   "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/el-monstruo-de-colores/",
-   "isbn": "9788494157820",
-   "idioma": "Español",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
    "casadelibro": {
     "nombre": "EL MONSTRUO DE COLORES",
     "url": "https://casadelibro.com.mx/productos/el-monstruo-de-colores/",
     "isbn": "9788494157820",
-    "disponible": true
+    "disponible": false
    },
    "gandhi": {
     "nombre": "EL MONSTRUO DE COLORES",
@@ -8756,17 +8770,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-monstruo-de-colores-9788494157820/p",
     "isbn": "9788494157820",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
-    "disponible": true,
-    "precio": 556
+    "disponible": false,
+    "precio": null
    },
-   "motivo": null,
-   "revisado": "2026-11-14",
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el mordisco en la manzana: la cara oculta de steve jobs__chrisann brennan": {
@@ -8841,16 +8853,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-mundo-exterior-no-existe-9788491113997/p",
     "isbn": "9788491113997",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 205
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el método smart brevity__jim vandehei": {
@@ -9014,7 +9025,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-obstaculo-es-el-camino/",
    "isbn": "9786073864817",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El obstáculo es el camino",
     "url": "https://casadelibro.com.mx/productos/el-obstaculo-es-el-camino/",
@@ -9028,17 +9039,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-obstaculo-es-el-camino-9786073864817/p",
     "isbn": "9786073864817",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 299
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el optimista impaciente: bill gates en sus palabras__rose cooper": {
@@ -9071,16 +9080,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-osito-polar-y-el-reno-9780735821606/p",
     "isbn": "9780735821606",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": false,
-    "precio": 79
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el paradigma de la prosperidad__steve d'annunzio": {
@@ -9124,16 +9132,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-paraiso-es-tu-casa-9788466652919/p",
     "isbn": "9788466652919",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 158
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el pastorcito mentiroso__esopo": {
@@ -9223,16 +9230,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-pensamiento-estrategico-9788449316524/p",
     "isbn": "9788449316524",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 518
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el pensamiento lateral__edward de bono": {
@@ -9269,15 +9275,15 @@
   "el pensamiento práctico__edward de bono": {
    "titulo": "El Pensamiento Práctico",
    "autor": "Edward de Bono",
-   "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/el-pensamiento-practico/",
-   "isbn": "9788449332173",
-   "idioma": "Español",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
    "casadelibro": {
     "nombre": "El pensamiento práctico",
     "url": "https://casadelibro.com.mx/productos/el-pensamiento-practico/",
     "isbn": "9788449332173",
-    "disponible": true
+    "disponible": false
    },
    "gandhi": {
     "nombre": "El pensamiento practico",
@@ -9286,16 +9292,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-pensamiento-practico-9788449332173/p",
     "isbn": "9788449332173",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
-    "disponible": true,
-    "precio": 569
+    "disponible": false,
+    "precio": null
    },
-   "motivo": null,
-   "revisado": "2026-11-14",
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el pequeño libro del sí__steve martin": {
@@ -9345,7 +9350,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-pequeno-nicolas1/",
    "isbn": "9791387996185",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El pequeño Nicolás",
     "url": "https://casadelibro.com.mx/productos/el-pequeno-nicolas1/",
@@ -9359,17 +9364,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-pequeño-nicolas-9791387996185/p",
     "isbn": "9791387996185",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 569
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el pequeño vampiro__angela sommer-bodenburg": {
@@ -9492,7 +9495,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-poder-de-la-concentracion-absoluta/",
    "isbn": "9786073907668",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El poder de la concentración absoluta",
     "url": "https://casadelibro.com.mx/productos/el-poder-de-la-concentracion-absoluta/",
@@ -9506,16 +9509,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-poder-de-la-concentracion-absoluta-9786073907668/p",
     "isbn": "9786073907668",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 388
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el poder de la estupidez__giancarlo livraghi": {
@@ -9550,7 +9552,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-poder-de-la-integridad/",
    "isbn": "9788417399122",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El poder de la integridad",
     "url": "https://casadelibro.com.mx/productos/el-poder-de-la-integridad/",
@@ -9564,16 +9566,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-poder-de-la-integridad-9788417399122/p",
     "isbn": "9788417399122",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 203.4
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el poder de la mente subconsciente__joseph murphy": {
@@ -9710,7 +9711,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-poder-de-los-habitos/",
    "isbn": "9786073853422",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El poder de los hábitos",
     "url": "https://casadelibro.com.mx/productos/el-poder-de-los-habitos/",
@@ -9724,16 +9725,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-poder-de-los-habitos-9786073853422/p",
     "isbn": "9786073853422",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 429
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el poder de ser valiosos__arnold schwarzenegger": {
@@ -9773,7 +9773,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-poder-del-ahora/",
    "isbn": "9786073864381",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El poder del ahora",
     "url": "https://casadelibro.com.mx/productos/el-poder-del-ahora/",
@@ -9787,17 +9787,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-poder-del-ahora-9786073864381/p",
     "isbn": "9786073864381",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 349
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el poder del aquí y ahora__noriyuki ueda": {
@@ -9924,7 +9922,7 @@
    ]
   },
   "el poder del pensamiento alfa__jess stearn": {
-   "titulo": "El Poder Del Pensamiento Alfa",
+   "titulo": "El poder del pensamiento alfa",
    "autor": "Jess Stearn",
    "tienda": "ninguna",
    "url": null,
@@ -9933,10 +9931,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el poder del tao__lou marinoff": {
@@ -10050,36 +10047,34 @@
    ]
   },
   "el principito__antoine de saint-exupéry": {
-   "titulo": "El Principito",
+   "titulo": "El principito",
    "autor": "Antoine de Saint-Exupéry",
    "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/el-principito4/",
-   "isbn": "9788414065952",
-   "idioma": "Español",
+   "url": "https://casadelibro.com.mx/productos/el-principito-pop-up/",
+   "isbn": "9788498386707",
+   "idioma": null,
    "casadelibro": {
-    "nombre": "EL PRINCIPITO",
-    "url": "https://casadelibro.com.mx/productos/el-principito4/",
-    "isbn": "9788414065952",
+    "nombre": "El principito (POP-UP)",
+    "url": "https://casadelibro.com.mx/productos/el-principito-pop-up/",
+    "isbn": "9788498386707",
     "disponible": true
    },
    "gandhi": {
-    "nombre": "El Principito: La Obra Maestra de Antoine de Saint-Exupéry",
+    "nombre": "El principito (POP-UP)",
     "autores": [
      "Antoine de Saint-Exupéry"
     ],
-    "url": "https://www.gandhi.com.mx/el-principito-9789807875752/p",
-    "isbn": "9789807875752",
-    "idioma": "Español",
-    "tipo": "Tapa dura",
+    "url": "https://www.gandhi.com.mx/el-principito--pop-up--9788498386707/p",
+    "isbn": "9788498386707",
+    "idioma": null,
+    "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 199
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el prozac de séneca__clay newman": {
@@ -10088,7 +10083,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/el-prozac-de-seneca/",
    "isbn": "9786073128889",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El Prozac de Séneca",
     "url": "https://casadelibro.com.mx/productos/el-prozac-de-seneca/",
@@ -10102,16 +10097,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-prozac-de-seneca-9786073128889/p",
     "isbn": "9786073128889",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 239
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el príncipe caspian__c.s. lewis": {
@@ -10144,32 +10138,31 @@
    "titulo": "El príncipe feliz",
    "autor": "Oscar Wilde",
    "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/el-principe-feliz-y-otros-cuentos2/",
-   "isbn": "9788412733907",
-   "idioma": "Español",
+   "url": "https://casadelibro.com.mx/productos/el-principe-feliz/",
+   "isbn": "9789706436290",
+   "idioma": null,
    "casadelibro": {
-    "nombre": "El príncipe feliz y otros cuentos",
-    "url": "https://casadelibro.com.mx/productos/el-principe-feliz-y-otros-cuentos2/",
-    "isbn": "9788412733907",
+    "nombre": "El Principe Feliz",
+    "url": "https://casadelibro.com.mx/productos/el-principe-feliz/",
+    "isbn": "9789706436290",
     "disponible": true
    },
    "gandhi": {
-    "nombre": "El principe feliz y otros cuentos",
+    "nombre": "El principe feliz",
     "autores": [
      "Oscar Wilde"
     ],
-    "url": "https://www.gandhi.com.mx/el-principe-feliz-y-otros-cuentos-9788412733907/p",
-    "isbn": "9788412733907",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/el-principe-feliz-9788413370842/p",
+    "isbn": "9788413370842",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 304
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-20",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master_kids.csv",
-    "detonacion"
+    "contenido_kids.json"
    ]
   },
   "el puente: de la posibilidad a la realidad__xavier cornejo": {
@@ -10291,7 +10284,7 @@
     "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-23",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -10333,10 +10326,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el rey leon__disney books": {
@@ -10420,7 +10412,7 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -10454,60 +10446,58 @@
   "el sastrecillo valiente__hermanos grimm": {
    "titulo": "El sastrecillo valiente",
    "autor": "Hermanos Grimm",
-   "tienda": "ninguna",
-   "url": null,
-   "isbn": null,
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/sastrecillo-valiente-el-1/p",
+   "isbn": "9786074535983",
    "idioma": null,
    "casadelibro": null,
    "gandhi": {
-    "nombre": "EL SASTRECILLO VALIENTE Y OTROS CUENTOS 2ED",
+    "nombre": "Sastrecillo valiente, El",
     "autores": [
      "Hermanos Grimm"
     ],
-    "url": "https://www.gandhi.com.mx/el-sastrecillo-valiente-y-otros-cuentos-2ed-9786070138515/p",
-    "isbn": "9786070138515",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/sastrecillo-valiente-el-1/p",
+    "isbn": "9786074535983",
+    "idioma": null,
     "tipo": "Tapa blanda",
-    "disponible": false,
-    "precio": 171
+    "disponible": true,
+    "precio": null
    },
-   "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "motivo": null,
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el secreto de la negociación: cómo improvisar acuerdos en un mundo caótico__michael wheeler": {
    "titulo": "El secreto de la negociación: Cómo improvisar acuerdos en un mundo caótico",
    "autor": "Michael Wheeler",
-   "tienda": "gandhi",
-   "url": "https://www.gandhi.com.mx/el-secreto-de-la-negociacion-9786078614639/p",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/el-secreto-de-la-negociacion/",
    "isbn": "9786078614639",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "El secreto de la negociación",
     "url": "https://casadelibro.com.mx/productos/el-secreto-de-la-negociacion/",
     "isbn": "9786078614639",
-    "disponible": false
+    "disponible": true
    },
    "gandhi": {
-    "nombre": "El Secreto de la Negociación: Cómo Improvisar Acuerdos en un Mundo Caótico",
+    "nombre": "El secreto de la negociacion",
     "autores": [
      "Michael Wheeler"
     ],
     "url": "https://www.gandhi.com.mx/el-secreto-de-la-negociacion-9786078614639/p",
     "isbn": "9786078614639",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 389
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el secreto del unicornio__hergé": {
@@ -10714,7 +10704,7 @@
    ]
   },
   "el soldadito de plomo__hans christian andersen": {
-   "titulo": "El Soldadito de Plomo",
+   "titulo": "El soldadito de plomo",
    "autor": "Hans Christian Andersen",
    "tienda": "ninguna",
    "url": null,
@@ -10728,16 +10718,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-soldadito-de-plomo-9788424116309/p",
     "isbn": "9788424116309",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 79
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el sueño de alicia__eduardo punset": {
@@ -10803,7 +10792,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/tallador-del-diamante-el/",
    "isbn": "9788495094520",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Tallador del Diamante, El",
     "url": "https://casadelibro.com.mx/productos/tallador-del-diamante-el/",
@@ -10811,22 +10800,21 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "Tallador del Diamante, El",
+    "nombre": "EL Tallador del diamante",
     "autores": [
      "Gueshe Michael Roach"
     ],
-    "url": "https://www.gandhi.com.mx/tallador-del-diamante--el-9788495094520/p",
+    "url": "https://www.gandhi.com.mx/el-tallador-del-diamante/p",
     "isbn": "9788495094520",
-    "idioma": "Español",
-    "tipo": "Tapa blanda",
-    "disponible": false,
-    "precio": 512
+    "idioma": null,
+    "tipo": "Físico",
+    "disponible": true,
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el tao de la psicología__jean shinoda bolen": {
@@ -10922,16 +10910,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-valor-del-silencio-9786077486008/p",
     "isbn": "9786077486008",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 99
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el vendedor más grande del mundo 2a.parte__og mandino": {
@@ -11019,28 +11006,27 @@
   "el viaje al poder de la mente__eduardo punset": {
    "titulo": "El viaje al poder de la mente",
    "autor": "Eduardo Punset",
-   "tienda": "gandhi",
-   "url": "https://www.gandhi.com.mx/el-viaje-al-poder-de-la-mente-9786070735547/p",
-   "isbn": "9786070735547",
-   "idioma": "Español",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "El viaje al poder de la mente",
     "autores": [
      "Eduardo Punset"
     ],
-    "url": "https://www.gandhi.com.mx/el-viaje-al-poder-de-la-mente-9786070735547/p",
-    "isbn": "9786070735547",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/el-viaje-al-poder-de-la-mente/p",
+    "isbn": "9788423344253",
+    "idioma": null,
     "tipo": "Tapa blanda",
-    "disponible": true,
-    "precio": 50
+    "disponible": false,
+    "precio": null
    },
-   "motivo": null,
-   "revisado": "2026-11-14",
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "el viaje de andrés__svend brinkmann": {
@@ -11111,10 +11097,9 @@
     "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-23",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master_kids.csv",
-    "detonacion"
+    "contenido_kids.json"
    ]
   },
   "el vuelo del ave kenix__federico perez castillo": {
@@ -11242,7 +11227,7 @@
    ]
   },
   "el zorro y las uvas__esopo": {
-   "titulo": "El Zorro y las Uvas",
+   "titulo": "El zorro y las uvas",
    "autor": "Esopo",
    "tienda": "ninguna",
    "url": null,
@@ -11256,16 +11241,15 @@
     ],
     "url": "https://www.gandhi.com.mx/el-zorro-y-las-uvas-9786072607484/p",
     "isbn": "9786072607484",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 31
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "el árbol generoso__shel silverstein": {
@@ -11283,30 +11267,29 @@
     ],
     "url": "https://www.gandhi.com.mx/el-arbol-generoso-9789806053441/p",
     "isbn": "9789806053441",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": false,
-    "precio": 249
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "elon musk__walter isaacson": {
    "titulo": "Elon Musk",
    "autor": "Walter Isaacson",
-   "tienda": "gandhi",
-   "url": "https://www.gandhi.com.mx/elon-musk-9786073836609/p",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/elon-musk/",
    "isbn": "9786073836609",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Elon Musk",
     "url": "https://casadelibro.com.mx/productos/elon-musk/",
     "isbn": "9786073836609",
-    "disponible": false
+    "disponible": true
    },
    "gandhi": {
     "nombre": "Elon Musk",
@@ -11315,17 +11298,15 @@
     ],
     "url": "https://www.gandhi.com.mx/elon-musk-9786073836609/p",
     "isbn": "9786073836609",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 579
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "emil de lönneberga__astrid lindgren": {
@@ -11338,11 +11319,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "emily de luna nueva__lucy maud montgomery": {
@@ -11510,16 +11489,15 @@
     ],
     "url": "https://www.gandhi.com.mx/en-la-cabeza-de-steve-jobs-9788498750195/p",
     "isbn": "9788498750195",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 49
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "en pocas palabras__ben guttmann": {
@@ -11528,7 +11506,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/en-pocas-palabras-9786073848213/p",
    "isbn": "9786073848213",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "En pocas palabras",
@@ -11537,15 +11515,15 @@
     ],
     "url": "https://www.gandhi.com.mx/en-pocas-palabras-9786073848213/p",
     "isbn": "9786073848213",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 99
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "en tu única vida ¿de qué no te quieres perder?__odin dupeyron": {
@@ -11573,6 +11551,32 @@
    "fuentes": [
     "contenido.json",
     "libros_master.csv"
+   ]
+  },
+  "en tu única vida, ¿de qué no te quieres perder?__odin dupeyron": {
+   "titulo": "En tu única vida, ¿de qué no te quieres perder?",
+   "autor": "Odin Dupeyron",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "En tu unica vida (verde) ¿de que no te quieres perder?",
+    "autores": [
+     "Odin Dupeyron"
+    ],
+    "url": "https://www.gandhi.com.mx/en-tu-unica-vida--verde--¿de-que-no-te-quieres-perder--9786070739446/p",
+    "isbn": "9786070739446",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "enamórate del problema no de la solución__uri levine": {
@@ -11636,15 +11640,15 @@
   "encuentro__fernando broca": {
    "titulo": "Encuentro",
    "autor": "Fernando Broca",
-   "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/encuentro-chamanismo-aplicado-a-la-vida-cotidiana/",
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/encuentro--chamanismo-aplicado-a-la-vida-cotidiana-9786075576800/p",
    "isbn": "9786075576800",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Encuentro. Chamanismo aplicado a la vida cotidiana",
     "url": "https://casadelibro.com.mx/productos/encuentro-chamanismo-aplicado-a-la-vida-cotidiana/",
     "isbn": "9786075576800",
-    "disponible": true
+    "disponible": false
    },
    "gandhi": {
     "nombre": "Encuentro. Chamanismo aplicado a la vida cotidiana",
@@ -11653,16 +11657,15 @@
     ],
     "url": "https://www.gandhi.com.mx/encuentro--chamanismo-aplicado-a-la-vida-cotidiana-9786075576800/p",
     "isbn": "9786075576800",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 340
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "enredados__disney books": {
@@ -11778,10 +11781,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "esencia de líder: un encuentro con tu grandeza__alejandra llamas": {
@@ -11821,7 +11823,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/esencialismo/",
    "isbn": "9786073815666",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Esencialismo",
     "url": "https://casadelibro.com.mx/productos/esencialismo/",
@@ -11835,17 +11837,15 @@
     ],
     "url": "https://www.gandhi.com.mx/esencialismo-9786073815666/p",
     "isbn": "9786073815666",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 269
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "espejos del tiempo__brian weiss": {
@@ -11854,7 +11854,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/espejos-del-tiempo-9786073812610/p",
    "isbn": "9786073812610",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "Espejos del tiempo",
@@ -11863,16 +11863,15 @@
     ],
     "url": "https://www.gandhi.com.mx/espejos-del-tiempo-9786073812610/p",
     "isbn": "9786073812610",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 219
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "essentialism: the disciplined pursuit of less__greg mckeown": {
@@ -12005,7 +12004,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/esto-es-personal--como-aprovechar-el-poder-de-la-conexion-para-negociar-sin-miedo-9786075573038/p",
    "isbn": "9786075573038",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "ESTO ES PERSONAL: COMO APROVECHAR EL PODER DE LA CONEXION PARA NEGOCIAR SIN MIEDO",
@@ -12014,16 +12013,15 @@
     ],
     "url": "https://www.gandhi.com.mx/esto-es-personal--como-aprovechar-el-poder-de-la-conexion-para-negociar-sin-miedo-9786075573038/p",
     "isbn": "9786075573038",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 360
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "estoicismo cotidiano__ryan holiday y stephen hanselman": {
@@ -12155,16 +12153,15 @@
     ],
     "url": "https://www.gandhi.com.mx/eutanasia-para-vivir-9786077482932/p",
     "isbn": "9786077482932",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 280
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "everyone communicates few connect: what the most effective people do differently__john c. maxwell": {
@@ -12192,10 +12189,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "excelencia interior__jim murphy": {
@@ -12204,7 +12200,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/excelencia-interior/",
    "isbn": "9786073863148",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Excelencia interior",
     "url": "https://casadelibro.com.mx/productos/excelencia-interior/",
@@ -12218,16 +12214,15 @@
     ],
     "url": "https://www.gandhi.com.mx/excelencia-interior-9786073863148/p",
     "isbn": "9786073863148",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 389
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "extreme ownership__jocko willink": {
@@ -12297,10 +12292,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "fantastic mr. fox__autor desconocido": {
@@ -12344,7 +12338,7 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -12374,10 +12368,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "finding the next steve jobs: how to find hire keep and nurture creative talent__nolan bushnell": {
@@ -12494,7 +12487,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/frederick/",
    "isbn": "9788493375911",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "FREDERICK",
     "url": "https://casadelibro.com.mx/productos/frederick/",
@@ -12508,16 +12501,15 @@
     ],
     "url": "https://www.gandhi.com.mx/frederick-9788493375911/p",
     "isbn": "9788493375911",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": true,
-    "precio": 374
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "free time: lose the busywork love your business__jenny blake": {
@@ -12550,17 +12542,15 @@
     ],
     "url": "https://www.gandhi.com.mx/frida-para-apasionados-9786073174121/p",
     "isbn": "9786073174121",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 159
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "friends lovers and the big terrible thing__matthew perry": {
@@ -12672,10 +12662,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "garfield el gato__jim davis": {
@@ -12752,23 +12741,11 @@
     "isbn": "9786070792618",
     "disponible": true
    },
-   "gandhi": {
-    "nombre": "Geronimo Stilton: ¿Querías vacaciones, Stilton? ¡Una aventura de alto voltaje!",
-    "autores": [
-     "Geronimo Stilton"
-    ],
-    "url": "https://www.gandhi.com.mx/geronimo-stilton--¿querias-vacaciones--stilton--9786070718670/p",
-    "isbn": "9786070718670",
-    "idioma": "Español",
-    "tipo": "Tapa blanda",
-    "disponible": false,
-    "precio": 148
-   },
+   "gandhi": null,
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "gestalt para principiantes__sergio sinay": {
@@ -12878,6 +12855,32 @@
    "fuentes": [
     "contenido.json",
     "ediciones_publicadas"
+   ]
+  },
+  "goodbye, things__fumio sasaki": {
+   "titulo": "Goodbye, Things",
+   "autor": "Fumio Sasaki",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "GOODBYE, THINGS: THE NEW JAPANESE MINIMALISM",
+    "autores": [
+     "Fumio Sasaki"
+    ],
+    "url": "https://www.gandhi.com.mx/goodbye--things--the-new-japanese-minimalism-9780393609035/p",
+    "isbn": "9780393609035",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "goosebumps__r l stine": {
@@ -13025,7 +13028,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/grit-9786077483526/p",
    "isbn": "9786077483526",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "Grit",
@@ -13034,17 +13037,15 @@
     ],
     "url": "https://www.gandhi.com.mx/grit-9786077483526/p",
     "isbn": "9786077483526",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 387
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "guerra de titanes: apple y google. la rivalidad que inició una revolución__fred vogelstein": {
@@ -13055,12 +13056,22 @@
    "isbn": null,
    "idioma": null,
    "casadelibro": null,
-   "gandhi": null,
-   "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "gandhi": {
+    "nombre": "GUERRA DE TITANES APPLE Y GOOGLE: LA RIVALIDAD QUE INICIO UNA REVOLUCION",
+    "autores": [
+     "Fred Vogelstein"
+    ],
+    "url": "https://www.gandhi.com.mx/guerra-de-titanes-apple-y-google--la-rivalidad-que-inicio-una-revolucion-9788415732051/p",
+    "isbn": "9788415732051",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "guía de los movimientos de musculación__frédéric delavier": {
@@ -13196,6 +13207,37 @@
    "fuentes": [
     "contenido.json",
     "libros_master.csv"
+   ]
+  },
+  "habla menos, actúa más__brian tracy": {
+   "titulo": "Habla menos, actúa más",
+   "autor": "Brian Tracy",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/habla-menos-actua-mas/",
+   "isbn": "9786073183642",
+   "idioma": null,
+   "casadelibro": {
+    "nombre": "Habla menos, actúa más",
+    "url": "https://casadelibro.com.mx/productos/habla-menos-actua-mas/",
+    "isbn": "9786073183642",
+    "disponible": true
+   },
+   "gandhi": {
+    "nombre": "Habla menos, actua mas",
+    "autores": [
+     "Brian Tracy"
+    ],
+    "url": "https://www.gandhi.com.mx/habla-menos--actua-mas-9786073183642/p",
+    "isbn": "9786073183642",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": true,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "hackeando tu cerebro__fernando gonzález": {
@@ -13640,7 +13682,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/hay-que-tener-mas-huevos-que-esperanza/",
    "isbn": "9786078712434",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Hay que tener más huevos que esperanza",
     "url": "https://casadelibro.com.mx/productos/hay-que-tener-mas-huevos-que-esperanza/",
@@ -13654,16 +13696,15 @@
     ],
     "url": "https://www.gandhi.com.mx/hay-que-tener-mas-huevos-que-esperanza-9786078712434/p",
     "isbn": "9786078712434",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 289
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "hay tiempo__jenny blake": {
@@ -13672,7 +13713,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/hay-tiempo/",
    "isbn": "9786076370094",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Hay tiempo",
     "url": "https://casadelibro.com.mx/productos/hay-tiempo/",
@@ -13686,16 +13727,15 @@
     ],
     "url": "https://www.gandhi.com.mx/hay-tiempo-9786076370094/p",
     "isbn": "9786076370094",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 389
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "haz de tu vida una obra de arte__enrique quezadas": {
@@ -13761,7 +13801,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/heidi1/",
    "isbn": "9788418930102",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Heidi",
     "url": "https://casadelibro.com.mx/productos/heidi1/",
@@ -13769,23 +13809,21 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "Heidi: La Edición Completa del Clásico Inmortal de Johanna Spyri",
+    "nombre": "Heidi: Un Clásico Inolvidable de Johanna Spyri",
     "autores": [
      "Johanna Spyri"
     ],
-    "url": "https://www.gandhi.com.mx/heidi-9788418930102/p",
-    "isbn": "9788418930102",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/heidi-9791370191320/p",
+    "isbn": "9791370191320",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 590
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "hercules__disney books": {
@@ -13859,16 +13897,15 @@
     ],
     "url": "https://www.gandhi.com.mx/hit-refresh--the-quest-to-rediscover-microsoft-s-soul-and-imagine-a-better-future-for-everyone-9780062740359/p",
     "isbn": "9780062740359",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 349
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "homo creativus__juan carlos chavez": {
@@ -14031,10 +14068,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "how to win friends & influence people__dale carnegie": {
@@ -14536,10 +14572,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "it's not what you say it's the way you say it!__michael parker": {
@@ -14560,10 +14595,10 @@
   "james y el melocotón gigante__roald dahl": {
    "titulo": "James y el melocotón gigante",
    "autor": "Roald Dahl",
-   "tienda": "gandhi",
-   "url": "https://www.gandhi.com.mx/james-y-el-melocoton-gigante-9786079970741/p",
-   "isbn": "9786079970741",
-   "idioma": "Español",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
    "casadelibro": {
     "nombre": "James y el melocotón gigante",
     "url": "https://casadelibro.com.mx/productos/james-y-el-melocoton-gigante/",
@@ -14571,21 +14606,21 @@
     "disponible": false
    },
    "gandhi": {
-    "nombre": "James y el melocoton gigante",
+    "nombre": "JAMES Y EL MELOCOTON GIGANTE",
     "autores": [
      "Roald Dahl"
     ],
-    "url": "https://www.gandhi.com.mx/james-y-el-melocoton-gigante-9786079970741/p",
-    "isbn": "9786079970741",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/james-y-el-melocoton-gigante-9788420464947/p",
+    "isbn": "9788420464947",
+    "idioma": null,
     "tipo": "Tapa blanda",
-    "disponible": true,
-    "precio": 207
+    "disponible": false,
+    "precio": null
    },
-   "motivo": null,
-   "revisado": "2026-11-14",
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "jim botón y lucas el maquinista__michael ende": {
@@ -14681,7 +14716,7 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -14758,7 +14793,7 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -14870,16 +14905,15 @@
     ],
     "url": "https://www.gandhi.com.mx/karlsson-en-el-tejado-9788419475060/p",
     "isbn": "9788419475060",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 0
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "keep going: 10 ways to stay creative in good times and bad__austin kleon": {
@@ -14978,10 +15012,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "la bella durmiente__charles perrault": {
@@ -15184,7 +15217,7 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -15272,7 +15305,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/la-ciencia-del-exito-9786073814409/p",
    "isbn": "9786073814409",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "La ciencia del exito",
@@ -15281,16 +15314,15 @@
     ],
     "url": "https://www.gandhi.com.mx/la-ciencia-del-exito-9786073814409/p",
     "isbn": "9786073814409",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 351
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-10",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master.csv",
-    "detonacion"
+    "contenido.json"
    ]
   },
   "la ciudad de las bestias__isabel allende": {
@@ -15449,16 +15481,15 @@
     ],
     "url": "https://www.gandhi.com.mx/la-dieta-del-alma--21-lecciones-espirituales-que-pondran-fin-para-siempre-a-tus-problemas-de-peso-9788479537951/p",
     "isbn": "9788479537951",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 277
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "la disciplina marcará tu destino__ryan holiday": {
@@ -15638,16 +15669,15 @@
     ],
     "url": "https://www.gandhi.com.mx/la-familia-mumin-en-invierno/p",
     "isbn": "9788498412758",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": false,
-    "precio": 333
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "la felicidad cabe en una taza de café__toshikazu kawaguchi": {
@@ -15808,11 +15838,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "la historia interminable__michael ende": {
@@ -15847,7 +15875,7 @@
    ]
   },
   "la hormiga y la cigarra__esopo": {
-   "titulo": "La Hormiga y la Cigarra",
+   "titulo": "La hormiga y la cigarra",
    "autor": "Esopo",
    "tienda": "ninguna",
    "url": null,
@@ -15856,10 +15884,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "la inflamación de la mente__edward bullmore": {
@@ -15868,7 +15895,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/la-inflamacion-de-la-mente-9786075695662/p",
    "isbn": "9786075695662",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "La inflamacion de la mente",
@@ -15877,17 +15904,15 @@
     ],
     "url": "https://www.gandhi.com.mx/la-inflamacion-de-la-mente-9786075695662/p",
     "isbn": "9786075695662",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 289
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "la inteligencia emocional__daniel goleman": {
@@ -16081,16 +16106,15 @@
     ],
     "url": "https://www.gandhi.com.mx/la-lentitud-como-metodo--como-ser-eficaz-y-vivir-mejor-en-un-mundo-veloz-9788490065327/p",
     "isbn": "9788490065327",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 281
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "la liebre y la tortuga__esopo": {
@@ -16497,6 +16521,37 @@
     "contenido.json"
    ]
   },
+  "la ola que viene__mustafa suleyman": {
+   "titulo": "La ola que viene",
+   "autor": "Mustafa Suleyman",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/la-ola-que-viene/",
+   "isbn": "9786073840309",
+   "idioma": null,
+   "casadelibro": {
+    "nombre": "La ola que viene",
+    "url": "https://casadelibro.com.mx/productos/la-ola-que-viene/",
+    "isbn": "9786073840309",
+    "disponible": true
+   },
+   "gandhi": {
+    "nombre": "La ola que viene",
+    "autores": [
+     "Mustafa Suleyman"
+    ],
+    "url": "https://www.gandhi.com.mx/la-ola-que-viene-9786073840309/p",
+    "isbn": "9786073840309",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "la parte de julian__r.j. palacio": {
    "titulo": "La parte de Julian",
    "autor": "R.J. Palacio",
@@ -16631,13 +16686,13 @@
     ],
     "url": "https://www.gandhi.com.mx/la-pequena-locomotora-que-si-pudo---the-little-engine-that-could-9780448451091/p",
     "isbn": "9780448451091",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
     "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -16648,7 +16703,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/pequena-oruga-glotona-la-el-libro-popu/",
    "isbn": "9788448869618",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Pequeña Oruga Glotona, La. El Libro Popu",
     "url": "https://casadelibro.com.mx/productos/pequena-oruga-glotona-la-el-libro-popu/",
@@ -16656,22 +16711,21 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "Pequena Oruga Glotona, La. El Libro Popu",
+    "nombre": "La pequena oruga glotona: mi primera enciclopedia de animales",
     "autores": [
      "Eric Carle"
     ],
-    "url": "https://www.gandhi.com.mx/pequeña-oruga-glotona--la--el-libro-popu-9788448869618/p",
-    "isbn": "9788448869618",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/la-pequeña-oruga-glotona--mi-primera-enciclopedia-de-animales-9780241752890/p",
+    "isbn": "9780241752890",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 469
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "la princesa mononoke__hayao miyazaki": {
@@ -16813,12 +16867,12 @@
    ]
   },
   "la reina de las nieves__hans christian andersen": {
-   "titulo": "La Reina de las Nieves",
+   "titulo": "La reina de las nieves",
    "autor": "Hans Christian Andersen",
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/la-reina-de-las-nieves1/",
    "isbn": "9788412633641",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "La reina de las nieves",
     "url": "https://casadelibro.com.mx/productos/la-reina-de-las-nieves1/",
@@ -16832,16 +16886,15 @@
     ],
     "url": "https://www.gandhi.com.mx/la-reina-de-las-nieves-9788414041727/p",
     "isbn": "9788414041727",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 648
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "la riqueza que el dinero no puede comprar__robin sharma": {
@@ -16906,11 +16959,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "la seducción de las palabras__alex grijelmo": {
@@ -17195,16 +17246,15 @@
     ],
     "url": "https://www.gandhi.com.mx/la-vaca---nueva-edicion-ampliada--9781607384021/p",
     "isbn": "9781607384021",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 295
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "la vida bien vivida__gladys mcgarey": {
@@ -17375,6 +17425,37 @@
     "ediciones_publicadas"
    ]
   },
+  "la vida secreta del cerebro__lisa feldman barrett": {
+   "titulo": "La vida secreta del cerebro",
+   "autor": "Lisa Feldman Barrett",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/la-vida-secreta-del-cerebro/",
+   "isbn": "9786077476368",
+   "idioma": null,
+   "casadelibro": {
+    "nombre": "La vida secreta del cerebro",
+    "url": "https://casadelibro.com.mx/productos/la-vida-secreta-del-cerebro/",
+    "isbn": "9786077476368",
+    "disponible": true
+   },
+   "gandhi": {
+    "nombre": "La vida secreta del cerebro",
+    "autores": [
+     "Lisa Feldman Barrett"
+    ],
+    "url": "https://www.gandhi.com.mx/la-vida-secreta-del-cerebro-9786077476368/p",
+    "isbn": "9786077476368",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": true,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "la vuelta al mundo en 80 días__julio verne": {
    "titulo": "La vuelta al mundo en 80 días",
    "autor": "Julio Verne",
@@ -17526,7 +17607,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/las-25-leyes-biblicas-para-el-exito-9786070748943/p",
    "isbn": "9786070748943",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "Las 25 leyes biblicas para el exito",
@@ -17535,17 +17616,15 @@
     ],
     "url": "https://www.gandhi.com.mx/las-25-leyes-biblicas-para-el-exito-9786070748943/p",
     "isbn": "9786070748943",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 245
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "las 48 leyes del poder__greene": {
@@ -17610,10 +17689,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "las aventuras de huckleberry finn__mark twain": {
@@ -17747,7 +17825,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/las-casualidades-no-existen1/",
    "isbn": "9786073808965",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Las casualidades no existen",
     "url": "https://casadelibro.com.mx/productos/las-casualidades-no-existen1/",
@@ -17761,16 +17839,15 @@
     ],
     "url": "https://www.gandhi.com.mx/las-casualidades-no-existen-9786073808965/p",
     "isbn": "9786073808965",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 319
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "las cinco preguntas más importantes__james e. ryan": {
@@ -17840,10 +17917,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "las cronicas de narnia el leon la bruja y el ropero__c s lewis": {
@@ -17899,7 +17975,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/las-cuatro-puertas/",
    "isbn": "9786075693750",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Las cuatro puertas",
     "url": "https://casadelibro.com.mx/productos/las-cuatro-puertas/",
@@ -17913,15 +17989,15 @@
     ],
     "url": "https://www.gandhi.com.mx/las-cuatro-puertas-9786075693750/p",
     "isbn": "9786075693750",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 289
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "las desventuras de sophie__condesa de ségur": {
@@ -17960,7 +18036,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/las-intermitencias-de-la-muerte1/",
    "isbn": "9786073812689",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Las intermitencias de la muerte",
     "url": "https://casadelibro.com.mx/productos/las-intermitencias-de-la-muerte1/",
@@ -17974,17 +18050,15 @@
     ],
     "url": "https://www.gandhi.com.mx/las-intermitencias-de-la-muerte-4/p",
     "isbn": "9786073812689",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 369
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "las leyes de la naturaleza humana__robert greene": {
@@ -18029,16 +18103,15 @@
     ],
     "url": "https://www.gandhi.com.mx/leyes-de-la-simplicidad--las-9788425454219/p",
     "isbn": "9788425454219",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 318
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "las leyes para todos los días__robert greene": {
@@ -18082,10 +18155,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "autor_desconocido",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "las preguntas más frecuentes sobre marketing__philip kotler": {
@@ -18120,7 +18192,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/las-siete-leyes-espirituales-del-exito/",
    "isbn": "9786070790065",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Las siete leyes espirituales del éxito",
     "url": "https://casadelibro.com.mx/productos/las-siete-leyes-espirituales-del-exito/",
@@ -18134,16 +18206,15 @@
     ],
     "url": "https://www.gandhi.com.mx/las-siete-leyes-espirituales-del-exito--9786070790065/p",
     "isbn": "9786070790065",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": true,
-    "precio": 248
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "law of success__napoleon hill": {
@@ -18156,10 +18227,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "lead like jesus: lessons from the greatest leadership role model of all time__kenneth h. blanchard": {
@@ -18506,11 +18576,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "lo mejor que puedes comer__david grotto": {
@@ -18699,10 +18767,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "looney tunes__warner bros books": {
@@ -18800,7 +18867,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/los-dos-hemisferios-de-lucca/",
    "isbn": "9786073848619",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Los dos hemisferios de Lucca",
     "url": "https://casadelibro.com.mx/productos/los-dos-hemisferios-de-lucca/",
@@ -18812,18 +18879,17 @@
     "autores": [
      "Bárbara Anderson"
     ],
-    "url": "https://www.gandhi.com.mx/los-dos-hemisferios-de-lucca-9786073175500/p",
-    "isbn": "9786073175500",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/los-dos-hemisferios-de-lucca-9786073848619/p",
+    "isbn": "9786073848619",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 342
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "los fundadores__jimmy soni": {
@@ -18998,26 +19064,26 @@
    "titulo": "Los hábitos secretos de los genios",
    "autor": "Craig Wright",
    "tienda": "gandhi",
-   "url": "https://www.gandhi.com.mx/los-habitos-secretos-de-los-genios-9786070780912/p",
-   "isbn": "9786070780912",
-   "idioma": "Español",
+   "url": "https://www.gandhi.com.mx/los-habitos-secretos-de-los-genios-9786075699288/p",
+   "isbn": "9786075699288",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "Los habitos secretos de los genios",
     "autores": [
      "Craig Wright"
     ],
-    "url": "https://www.gandhi.com.mx/los-habitos-secretos-de-los-genios-9786070780912/p",
-    "isbn": "9786070780912",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/los-habitos-secretos-de-los-genios-9786075699288/p",
+    "isbn": "9786075699288",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 398
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "los innovadores: los genios que inventaron el futuro__walter isaacson": {
@@ -19200,12 +19266,22 @@
    "isbn": null,
    "idioma": null,
    "casadelibro": null,
-   "gandhi": null,
-   "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "gandhi": {
+    "nombre": "LOS SECRETOS DE STEVE JOBS: IDEAS INNOVADORAS QUE CAMBIARON EL MUNDO",
+    "autores": [
+     "Carmine Gallo"
+    ],
+    "url": "https://www.gandhi.com.mx/los-secretos-de-steve-jobs-ideas-innovadoras-que-cambiaron-el-mundo/p",
+    "isbn": "9789585710306",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "los secretos para cerrar la venta__zig ziglar": {
@@ -19281,7 +19357,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/tres-cerditos-734191433414/p",
    "isbn": null,
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "TRES CERDITOS",
@@ -19290,16 +19366,15 @@
     ],
     "url": "https://www.gandhi.com.mx/tres-cerditos-734191433414/p",
     "isbn": null,
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 35
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "los viajes de gulliver__jonathan swift": {
@@ -19348,16 +19423,15 @@
     ],
     "url": "https://www.gandhi.com.mx/lovemarks--the-future-beyond-brands--expanded---9781576872703/p",
     "isbn": "9781576872703",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 567
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "lovingkindness: the revolutionary art of happiness__sharon salzberg": {
@@ -19710,10 +19784,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "matemáticas: el alfabeto del universo__guadalupe castellano pérez": {
@@ -19750,15 +19823,15 @@
   "matilda__roald dahl": {
    "titulo": "Matilda",
    "autor": "Roald Dahl",
-   "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/matilda1/",
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/matilda-9786075852256/p",
    "isbn": "9786075852256",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Matilda",
     "url": "https://casadelibro.com.mx/productos/matilda1/",
     "isbn": "9786075852256",
-    "disponible": true
+    "disponible": false
    },
    "gandhi": {
     "nombre": "Matilda",
@@ -19767,17 +19840,15 @@
     ],
     "url": "https://www.gandhi.com.mx/matilda-9786075852256/p",
     "isbn": "9786075852256",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 220
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "max your brain: the complete visual programme__tony buzan": {
@@ -19790,10 +19861,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "mazal. el secreto ancestral de la fortuna__francesc miralles": {
@@ -19868,16 +19938,15 @@
     ],
     "url": "https://www.gandhi.com.mx/meditacion-con-colores-9788479539566/p",
     "isbn": "9788479539566",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 238
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "mensajes de un príncipe__alexi lubomirski": {
@@ -19921,16 +19990,15 @@
     ],
     "url": "https://www.gandhi.com.mx/metahuman--unleashing-your-infinite-potential-9780307338334/p",
     "isbn": "9780307338334",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 531
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "mi primer libro de astrología__david pond": {
@@ -20232,6 +20300,32 @@
    "revisado": "2026-11-14",
    "fuentes": [
     "ediciones_publicadas"
+   ]
+  },
+  "mindfulness para runners__moi gonzález y montse rodríguez": {
+   "titulo": "Mindfulness para runners",
+   "autor": "Moi González Y Montse Rodríguez",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "Mindfulness para runners",
+    "autores": [
+     "Moi González"
+    ],
+    "url": "https://www.gandhi.com.mx/mindfulness-para-runners-9786070742231/p",
+    "isbn": "9786070742231",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "mini hábitos: cómo lograr grandes resultados con el mínimo esfuerzo__stephen guise": {
@@ -20719,16 +20813,15 @@
     ],
     "url": "https://www.gandhi.com.mx/nadarin-9788496388604/p",
     "isbn": "9788496388604",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": false,
-    "precio": 234
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "nadie te entiende y qué puedes hacer al respecto__heidi grant halvorson": {
@@ -20799,7 +20892,7 @@
    ]
   },
   "natural questions__seneca the younger": {
-   "titulo": "Natural questions",
+   "titulo": "Natural Questions",
    "autor": "Seneca the Younger",
    "tienda": "ninguna",
    "url": null,
@@ -20808,10 +20901,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "negb: hablar para convencer__francisco javier reyero gonzalez": {
@@ -20839,10 +20931,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "neurodharma: new science ancient wisdom and seven practices of the highest happiness__rick hanson": {
@@ -21107,10 +21198,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "not knowing: the art of turning uncertainty into opportunity__diana renner": {
@@ -21268,7 +21358,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/olivia/",
    "isbn": "9789681663469",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "OLIVIA",
     "url": "https://casadelibro.com.mx/productos/olivia/",
@@ -21276,22 +21366,21 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "OLIVIA Y LAS PRINCESAS",
+    "nombre": "OLIVIA",
     "autores": [
      "Ian Falconer"
     ],
-    "url": "https://www.gandhi.com.mx/olivia-y-las-princesas-9789562891004/p",
-    "isbn": "9789562891004",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/olivia-9789681663469/p",
+    "isbn": "9789681663469",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": true,
-    "precio": 179
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "one piece__eiichiro oda": {
@@ -21394,7 +21483,7 @@
     "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-12-23",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido.json"
    ]
@@ -21467,7 +21556,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/orejas-de-mariposa/",
    "isbn": "9788496388727",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "OREJAS DE MARIPOSA",
     "url": "https://casadelibro.com.mx/productos/orejas-de-mariposa/",
@@ -21481,15 +21570,15 @@
     ],
     "url": "https://www.gandhi.com.mx/orejas-de-mariposa-9788496388727/p",
     "isbn": "9788496388727",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": true,
-    "precio": 261
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "detonacion"
+    "contenido_kids.json"
    ]
   },
   "originals: how non-conformists move the world__adam m. grant": {
@@ -21605,16 +21694,15 @@
     ],
     "url": "https://www.gandhi.com.mx/parafernalia/p",
     "isbn": "9788434400283",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 399
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "pedro el conejito__beatrix potter": {
@@ -21834,7 +21922,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/pequeno-cerdo-capitalista/",
    "isbn": "9786073864138",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Pequeño cerdo capitalista",
     "url": "https://casadelibro.com.mx/productos/pequeno-cerdo-capitalista/",
@@ -21842,22 +21930,21 @@
     "disponible": true
    },
    "gandhi": {
-    "nombre": "Pequeno cerdo capitalista",
+    "nombre": "Pequeno cerdo capitalista. Inversiones",
     "autores": [
      "Sofía Macías"
     ],
-    "url": "https://www.gandhi.com.mx/pequeño-cerdo-capitalista-9786073864138/p",
-    "isbn": "9786073864138",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/pequeño-cerdo-capitalista--inversiones-9786073815246/p",
+    "isbn": "9786073815246",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 419
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "pequeño cerdo capitalista__sofía macías": {
@@ -22140,32 +22227,31 @@
    "titulo": "Peter Pan",
    "autor": "J.M. Barrie",
    "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/peter-pan-anotado/",
-   "isbn": "9788446038320",
-   "idioma": "Español",
+   "url": "https://casadelibro.com.mx/productos/peter-pan-ilustrado-con-elementos-interactivos-en-3-d/",
+   "isbn": "9788412712216",
+   "idioma": null,
    "casadelibro": {
-    "nombre": "PETER PAN ANOTADO",
-    "url": "https://casadelibro.com.mx/productos/peter-pan-anotado/",
-    "isbn": "9788446038320",
+    "nombre": "Peter Pan (ilustrado con elementos interactivos en 3-D)",
+    "url": "https://casadelibro.com.mx/productos/peter-pan-ilustrado-con-elementos-interactivos-en-3-d/",
+    "isbn": "9788412712216",
     "disponible": true
    },
    "gandhi": {
-    "nombre": "PETER PAN ANOTADO",
+    "nombre": "Peter Pan (ilustrado con elementos interactivos en 3-D)",
     "autores": [
      "J. M. Barrie"
     ],
-    "url": "https://www.gandhi.com.mx/peter-pan-anotado-9788446038320/p",
-    "isbn": "9788446038320",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/peter-pan--ilustrado-con-elementos-interactivos-en-3-d--9788412712216/p",
+    "isbn": "9788412712216",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": true,
-    "precio": 1395
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "piensa como un científico espacial__ozan varol": {
@@ -22200,7 +22286,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/piensa-como-un-filosofo-griego/",
    "isbn": "9786073936606",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Piensa como un filósofo griego",
     "url": "https://casadelibro.com.mx/productos/piensa-como-un-filosofo-griego/",
@@ -22214,16 +22300,15 @@
     ],
     "url": "https://www.gandhi.com.mx/piensa-como-un-filosofo-griego-9786073936606/p",
     "isbn": "9786073936606",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 313.2
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "piensa como un monje__jay shetty": {
@@ -22232,7 +22317,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/piensa-como-un-monje/",
    "isbn": "9786073199599",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Piensa como un monje",
     "url": "https://casadelibro.com.mx/productos/piensa-como-un-monje/",
@@ -22246,16 +22331,15 @@
     ],
     "url": "https://www.gandhi.com.mx/piensa-como-un-monje-9786073199599/p",
     "isbn": "9786073199599",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 395
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "pinceladas de 100 lideres empresariales__gustav juul": {
@@ -22272,6 +22356,32 @@
    "fuentes": [
     "contenido.json",
     "libros_master.csv"
+   ]
+  },
+  "pinceladas de 100 líderes empresariales__gustav juul": {
+   "titulo": "Pinceladas de 100 líderes empresariales",
+   "autor": "Gustav Juul",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "PINCELADAS DE 100 LIDERES EMPRESARIALES",
+    "autores": [
+     "Gustav Barcelo Juul"
+    ],
+    "url": "https://www.gandhi.com.mx/pinceladas-de-100-lideres-empresariales-9786079739515/p",
+    "isbn": "9786079739515",
+    "idioma": null,
+    "tipo": "Tapa dura",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "pinocho__disney books": {
@@ -22342,16 +22452,15 @@
     ],
     "url": "https://www.gandhi.com.mx/pippi-calzaslargas-9788416290543/p",
     "isbn": "9788416290543",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": false,
-    "precio": 512
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "pitch perfect: how to say it right the first time every time__bill mcgowan": {
@@ -22380,6 +22489,32 @@
     "libros_master.csv"
    ]
   },
+  "pitch perfect: how to say it right the first time, every time__bill mcgowan": {
+   "titulo": "Pitch Perfect: How to Say It Right the First Time, Every Time",
+   "autor": "Bill McGowan",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "PITCH PERFECT : HOW TO SAY IT RIGHT THE FIRST TIME, EVERY TIME",
+    "autores": [
+     "Bill McGowan"
+    ],
+    "url": "https://www.gandhi.com.mx/pitch-perfect---how-to-say-it-right-the-first-time--every-time-9780062390653/p",
+    "isbn": "9780062390653",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "pitch perfect: how to say it right the first time__every time": {
    "titulo": "Pitch Perfect: How to Say It Right the First Time",
    "autor": "Every Time",
@@ -22401,7 +22536,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/piensalo-otra-vez/",
    "isbn": "9786075691725",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Piénsalo otra vez",
     "url": "https://casadelibro.com.mx/productos/piensalo-otra-vez/",
@@ -22415,16 +22550,15 @@
     ],
     "url": "https://www.gandhi.com.mx/piensalo-otra-vez-9786075691725/p",
     "isbn": "9786075691725",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 389
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "platero y yo__juan ramón jiménez": {
@@ -22739,15 +22873,15 @@
   "principios__ray dalio": {
    "titulo": "Principios",
    "autor": "Ray Dalio",
-   "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/principios/",
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/principios-9786077477020/p",
    "isbn": "9786077477020",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Principios",
     "url": "https://casadelibro.com.mx/productos/principios/",
     "isbn": "9786077477020",
-    "disponible": true
+    "disponible": false
    },
    "gandhi": {
     "nombre": "Principios",
@@ -22756,16 +22890,15 @@
     ],
     "url": "https://www.gandhi.com.mx/principios-9786077477020/p",
     "isbn": "9786077477020",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 569
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master.csv",
-    "detonacion"
+    "contenido.json"
    ]
   },
   "psicología del miedo: temores angustias y fobias__christophe andré": {
@@ -22833,12 +22966,22 @@
    "isbn": null,
    "idioma": null,
    "casadelibro": null,
-   "gandhi": null,
-   "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "gandhi": {
+    "nombre": "PSYCHONOMICS: LA ECONOMIA ESTA EN TU MENTE",
+    "autores": [
+     "Martín Tetaz"
+    ],
+    "url": "https://www.gandhi.com.mx/psychonomics-la-economia-esta-en-tu-mente/p",
+    "isbn": "9786074806083",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "pulgarcita__hans christian andersen": {
@@ -22880,46 +23023,32 @@
     "autores": [
      "Charles PerRaúlt"
     ],
-    "url": "https://www.gandhi.com.mx/pulgarcito-9788484834618/p",
-    "isbn": "9788484834618",
-    "idioma": "Español",
-    "tipo": "Tapa blanda",
+    "url": "https://www.gandhi.com.mx/pulgarcito-7/p",
+    "isbn": "9786078423491",
+    "idioma": null,
+    "tipo": "Tapa dura",
     "disponible": false,
-    "precio": 41
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "ediciones_publicadas",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "que te sobre el dinero__rich bertheau": {
    "titulo": "Que Te Sobre El Dinero",
    "autor": "Rich Bertheau",
-   "tienda": "gandhi",
-   "url": "https://www.gandhi.com.mx/que-te-sobre-dinero-9781637658703/p",
-   "isbn": "9781637658703",
-   "idioma": "Español",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
    "casadelibro": null,
-   "gandhi": {
-    "nombre": "Que te sobre dinero",
-    "autores": [
-     "Rich Bertheau"
-    ],
-    "url": "https://www.gandhi.com.mx/que-te-sobre-dinero-9781637658703/p",
-    "isbn": "9781637658703",
-    "idioma": "Español",
-    "tipo": null,
-    "disponible": true,
-    "precio": 285
-   },
-   "motivo": null,
-   "revisado": "2026-11-14",
+   "gandhi": null,
+   "motivo": "sin_coincidencia",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "quema: los descubrimientos revolucionarios sobre el metabolismo el peso y la salud__herman pontzer": {
@@ -22954,12 +23083,12 @@
    ]
   },
   "qué es la física cuántica__fidel a. schaposnik": {
-   "titulo": "Qué es La Física Cuántica",
+   "titulo": "Qué es la física cuántica",
    "autor": "Fidel A. Schaposnik",
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/que-es-la-fisica-cuantica-9786077470953/p",
    "isbn": "9786077470953",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "Que es la fisica cuantica",
@@ -22968,16 +23097,15 @@
     ],
     "url": "https://www.gandhi.com.mx/que-es-la-fisica-cuantica-9786077470953/p",
     "isbn": "9786077470953",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 239
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "qué hace la gente exitosa antes del desayuno__laura vanderkam": {
@@ -23073,10 +23201,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "rafa__rafael nadal": {
@@ -23239,6 +23366,32 @@
     "libros_master_kids.csv"
    ]
   },
+  "reducir el efecto de las ondas electromagnéticas fácilmente__carl de miranda": {
+   "titulo": "Reducir el efecto de las ondas electromagnéticas fácilmente",
+   "autor": "Carl de Miranda",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "Reducir el efecto de las ondas electromagneticas facilmente",
+    "autores": [
+     "Carl de Miranda"
+    ],
+    "url": "https://www.gandhi.com.mx/reducir-el-efecto-de-las-ondas-electromagneticas-facilmente-9788416972180/p",
+    "isbn": "9788416972180",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "reducir el efecto de las ondas electromagnéticas fácilmente__carl miranda": {
    "titulo": "Reducir el efecto de las ondas electromagnéticas fácilmente",
    "autor": "Carl Miranda",
@@ -23375,7 +23528,7 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "autor_desconocido",
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -23442,16 +23595,15 @@
     ],
     "url": "https://www.gandhi.com.mx/rompe-con-tu-zona-de-confort-9788497546577/p",
     "isbn": "9788497546577",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
     "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "rompe la barrera del no__chris voss": {
@@ -23517,7 +23669,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/ruge-o-espera-a-ser-devorado/",
    "isbn": "9786070799013",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Ruge o espera a ser devorado",
     "url": "https://casadelibro.com.mx/productos/ruge-o-espera-a-ser-devorado/",
@@ -23531,16 +23683,15 @@
     ],
     "url": "https://www.gandhi.com.mx/ruge-o-espera-a-ser-devorado-9786070799013/p",
     "isbn": "9786070799013",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 328
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "ruido__daniel kahneman-olivier sibony-cass r. sunstein": {
@@ -23696,32 +23847,31 @@
    "titulo": "Sapiens: De animales a dioses",
    "autor": "Yuval Noah Harari",
    "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/sapiens-de-animales-a-dioses-edicion-especial-10-aniversario/",
-   "isbn": "9788419399717",
-   "idioma": "Español",
+   "url": "https://casadelibro.com.mx/productos/sapiens-de-animales-a-dioses/",
+   "isbn": "9786073127981",
+   "idioma": null,
    "casadelibro": {
-    "nombre": "Sapiens. De animales a dioses (Edición especial 10 aniversario)",
-    "url": "https://casadelibro.com.mx/productos/sapiens-de-animales-a-dioses-edicion-especial-10-aniversario/",
-    "isbn": "9788419399717",
+    "nombre": "Sapiens. De animales a dioses",
+    "url": "https://casadelibro.com.mx/productos/sapiens-de-animales-a-dioses/",
+    "isbn": "9786073127981",
     "disponible": true
    },
    "gandhi": {
-    "nombre": "Sapiens. De animales a dioses (Edicion especial 10 aniversario)",
+    "nombre": "Sapiens. De animales a dioses",
     "autores": [
      "Yuval Noah Harari"
     ],
-    "url": "https://www.gandhi.com.mx/sapiens--de-animales-a-dioses--edicion-especial-10-aniversario--9788419399717/p",
-    "isbn": "9788419399717",
-    "idioma": "Español",
+    "url": "https://www.gandhi.com.mx/sapiens--de-animales-a-dioses-9786073127981/p",
+    "isbn": "9786073127981",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 699
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "sapiens__yuval noah harari": {
@@ -23857,27 +24007,26 @@
    "titulo": "Seis sombreros para pensar",
    "autor": "Edward de Bono",
    "tienda": "gandhi",
-   "url": "https://www.gandhi.com.mx/seis-sombreros-para-pensar-9786079377571/p",
-   "isbn": "9786079377571",
-   "idioma": "Español",
+   "url": "https://www.gandhi.com.mx/seis-sombreros-para-pensar--9786075691558/p",
+   "isbn": "9786075691558",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "Seis sombreros para pensar",
     "autores": [
      "Edward de Bono"
     ],
-    "url": "https://www.gandhi.com.mx/seis-sombreros-para-pensar-9786079377571/p",
-    "isbn": "9786079377571",
-    "idioma": "Español",
-    "tipo": "Tapa blanda",
+    "url": "https://www.gandhi.com.mx/seis-sombreros-para-pensar--9786075691558/p",
+    "isbn": "9786075691558",
+    "idioma": null,
+    "tipo": "Tapa dura",
     "disponible": true,
-    "precio": 229
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "ser feliz es fácil__borja vilaseca": {
@@ -24096,13 +24245,13 @@
     ],
     "url": "https://www.gandhi.com.mx/si-le-das-una-galletita-a-un-raton-9780060254384/p",
     "isbn": "9780060254384",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 380
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -24245,11 +24394,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "sin esfuerzo: facilita lo que importa__greg mckeown": {
@@ -24422,10 +24569,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "small data: the tiny clues that uncover huge trends__martin lindstrom": {
@@ -24434,7 +24580,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/small-data/",
    "isbn": "9786077478409",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Small Data",
     "url": "https://casadelibro.com.mx/productos/small-data/",
@@ -24448,16 +24594,15 @@
     ],
     "url": "https://www.gandhi.com.mx/small-data-9786077478409/p",
     "isbn": "9786077478409",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 339
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "smarter faster better: the secrets of being productive in life and business__charles duhigg": {
@@ -24894,7 +25039,7 @@
     "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-12-23",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido.json"
    ]
@@ -25084,16 +25229,15 @@
     ],
     "url": "https://www.gandhi.com.mx/suficiente-9786077485285/p",
     "isbn": "9786077485285",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 285
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "superaprendizaje transpersonal__jazmin sambrano": {
@@ -25106,10 +25250,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "supercerebro__deepak chopra": {
@@ -25144,7 +25287,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/supercomunicadores/",
    "isbn": "9786073841115",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Supercomunicadores",
     "url": "https://casadelibro.com.mx/productos/supercomunicadores/",
@@ -25158,17 +25301,15 @@
     ],
     "url": "https://www.gandhi.com.mx/supercomunicadores-9786073841115/p",
     "isbn": "9786073841115",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 399
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "superconnector__scott gerber": {
@@ -25238,16 +25379,15 @@
     ],
     "url": "https://www.gandhi.com.mx/superintelligence-9780198739838/p",
     "isbn": "9780198739838",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 313
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "superpoderes del éxito para gente normal__mago more": {
@@ -25260,10 +25400,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "supremacía cuántica: la revolución tecnológica que lo cambiará todo__michio kaku": {
@@ -25312,16 +25451,15 @@
     ],
     "url": "https://www.gandhi.com.mx/suscritos-9788416997022/p",
     "isbn": "9788416997022",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 100
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "sánate a ti mismo__deepak chopra": {
@@ -25356,7 +25494,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/se-tu-propio-ceo/",
    "isbn": "9789500215077",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Sé tu propio CEO",
     "url": "https://casadelibro.com.mx/productos/se-tu-propio-ceo/",
@@ -25370,16 +25508,15 @@
     ],
     "url": "https://www.gandhi.com.mx/se-tu-propio-ceo-9789500215077/p",
     "isbn": "9789500215077",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 399
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "sólo una cosa__gary keller": {
@@ -25458,6 +25595,32 @@
    "revisado": "2026-11-14",
    "fuentes": [
     "libros_master_kids.csv"
+   ]
+  },
+  "te quiero (casi siempre)__anna llenas": {
+   "titulo": "Te quiero (casi siempre)",
+   "autor": "Anna Llenas",
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/te-quiero--casi-siempre---un-libro-pop-up-9788408212935/p",
+   "isbn": "9788408212935",
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "Te Quiero (Casi Siempre): Un Libro Pop-Up",
+    "autores": [
+     "Anna Llenas"
+    ],
+    "url": "https://www.gandhi.com.mx/te-quiero--casi-siempre---un-libro-pop-up-9788408212935/p",
+    "isbn": "9788408212935",
+    "idioma": null,
+    "tipo": "Tapa dura",
+    "disponible": true,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido_kids.json"
    ]
   },
   "te quiero casi siempre__anna llenas": {
@@ -25551,7 +25714,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/tengo-algo-que-contarte-9786073814966/p",
    "isbn": "9786073814966",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Tengo algo que contarte",
     "url": "https://casadelibro.com.mx/productos/tengo-algo-que-contarte/",
@@ -25565,16 +25728,15 @@
     ],
     "url": "https://www.gandhi.com.mx/tengo-algo-que-contarte-9786073814966/p",
     "isbn": "9786073814966",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 199
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "that will never work: the birth of netflix and the amazing life of an idea__marc randolph": {
@@ -25613,10 +25775,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "the 12 week year__brian p. moran": {
@@ -25711,10 +25872,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "the 5 types of wealth__sahil bloom": {
@@ -25727,10 +25887,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "the algorithm__jon mcneill": {
@@ -25743,10 +25902,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "the alliance: managing talent in the networked age__reid hoffman": {
@@ -25921,16 +26079,15 @@
     ],
     "url": "https://www.gandhi.com.mx/the-checklist-manifesto--how-to-get-things-right-9780312430009/p",
     "isbn": "9780312430009",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 358
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "the craving mind: from cigarettes to smartphones to love__judson brewer": {
@@ -26037,7 +26194,7 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-12-23",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido.json"
    ]
@@ -26147,16 +26304,15 @@
     ],
     "url": "https://www.gandhi.com.mx/the-gifts-of-imperfection--let-go-of-who-you-think-you-re-supposed-to-be-and-embrace-who-you-are-9781592858491/p",
     "isbn": "9781592858491",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 334
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "the google boys: sergey brin and larry page in their own words__george beahm": {
@@ -26256,10 +26412,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "the joy of less a minimalist living guide__francine jay": {
@@ -26278,12 +26433,12 @@
    ]
   },
   "the last lecture__randy pausch": {
-   "titulo": "The last lecture",
+   "titulo": "The Last Lecture",
    "autor": "Randy Pausch",
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/the-last-lecture--lessons-in-living-9780340978504/p",
    "isbn": "9780340978504",
-   "idioma": "Inglés",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "The Last Lecture: Lessons in Living",
@@ -26292,16 +26447,15 @@
     ],
     "url": "https://www.gandhi.com.mx/the-last-lecture--lessons-in-living-9780340978504/p",
     "isbn": "9780340978504",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 149
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "the laws of simplicity__john maeda": {
@@ -26345,16 +26499,15 @@
     ],
     "url": "https://www.gandhi.com.mx/the-leader-who-had-no-title--a-modern-fable-on-real-success-in-business-and-in-life-9781439109137/p",
     "isbn": "9781439109137",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 334
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "the little book of hygge: the danish way to live well__meik wiking": {
@@ -26419,7 +26572,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/the-meaning-revolution--the-power-of-transcendent-leadership-9781524760731/p",
    "isbn": "9781524760731",
-   "idioma": "Inglés",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "THE MEANING REVOLUTION: THE POWER OF TRANSCENDENT LEADERSHIP",
@@ -26428,16 +26581,15 @@
     ],
     "url": "https://www.gandhi.com.mx/the-meaning-revolution--the-power-of-transcendent-leadership-9781524760731/p",
     "isbn": "9781524760731",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": true,
-    "precio": 399
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "the messy middle__scott belsky": {
@@ -26521,7 +26673,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/the-next-conversation-argue-less-talk-more/",
    "isbn": "9780241719886",
-   "idioma": "Inglés",
+   "idioma": null,
    "casadelibro": {
     "nombre": "The Next Conversation: Argue Less, Talk More",
     "url": "https://casadelibro.com.mx/productos/the-next-conversation-argue-less-talk-more/",
@@ -26535,16 +26687,15 @@
     ],
     "url": "https://www.gandhi.com.mx/the-next-conversation--argue-less--talk-more-9780241719886/p",
     "isbn": "9780241719886",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 379
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "the one page business plan : start with a vision build a company!__james t. horan jr.": {
@@ -26635,10 +26786,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "the personal mba: master the art of business__josh kaufman": {
@@ -26690,12 +26840,22 @@
    "isbn": null,
    "idioma": null,
    "casadelibro": null,
-   "gandhi": null,
-   "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "gandhi": {
+    "nombre": "THE PURSUIT OF HAPPYNESS",
+    "autores": [
+     "Chris Gardner"
+    ],
+    "url": "https://www.gandhi.com.mx/the-pursuit-of-happyness-9780060744878/p",
+    "isbn": "9780060744878",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "the ride of a lifetime: lessons learned from 15 years as ceo of the walt disney company__robert iger": {
@@ -26713,16 +26873,15 @@
     ],
     "url": "https://www.gandhi.com.mx/ride-of-a-lifetime--lessons-learned-from-15-years-as-ceo-of-the-walt-disney-company-9780593170984/p",
     "isbn": "9780593170984",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 590
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "the secret of the highly creative thinker: how to make connections others don't__dorte nielsen": {
@@ -26903,10 +27062,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "things a little bird told me: confessions of the creative mind__biz stone": {
@@ -26949,10 +27107,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "think like amazon: 50 1/2 ideas to become a digital leader__john rossman": {
@@ -27021,7 +27178,7 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/tiende-tu-cama-y-otros-pequeños-habitos-que-cambiaran-tu-vida-y-el-mundo--t-d--9786070770708/p",
    "isbn": "9786070770708",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
     "nombre": "Tiende tu cama y otros pequenos habitos que cambiaran tu vida y el mundo (T/D)",
@@ -27030,15 +27187,15 @@
     ],
     "url": "https://www.gandhi.com.mx/tiende-tu-cama-y-otros-pequeños-habitos-que-cambiaran-tu-vida-y-el-mundo--t-d--9786070770708/p",
     "isbn": "9786070770708",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 298
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "time__samuel abraham goudsmit": {
@@ -27238,6 +27395,32 @@
     "ediciones_publicadas"
    ]
   },
+  "too soon old, too late smart__gordon livingston": {
+   "titulo": "Too Soon Old, Too Late Smart",
+   "autor": "Gordon Livingston",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "TOO SOON OLD TOO LATE SMART",
+    "autores": [
+     "Gordon Livingston"
+    ],
+    "url": "https://www.gandhi.com.mx/too-soon-old-too-late-smart-9781569243732/p",
+    "isbn": "9781569243732",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "torres de malory__enid blyton": {
    "titulo": "Torres de Malory",
    "autor": "Enid Blyton",
@@ -27348,6 +27531,37 @@
     "libros_master.csv"
    ]
   },
+  "trabaja duro, trabaja con astucia__curtis jackson": {
+   "titulo": "Trabaja duro, trabaja con astucia",
+   "autor": "Curtis Jackson",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/trabaja-duro-trabaja-con-astucia/",
+   "isbn": "9786075573311",
+   "idioma": null,
+   "casadelibro": {
+    "nombre": "TRABAJA DURO, TRABAJA CON ASTUCIA",
+    "url": "https://casadelibro.com.mx/productos/trabaja-duro-trabaja-con-astucia/",
+    "isbn": "9786075573311",
+    "disponible": true
+   },
+   "gandhi": {
+    "nombre": "TRABAJA DURO, TRABAJA CON ASTUCIA",
+    "autores": [
+     "Curtis Jackson"
+    ],
+    "url": "https://www.gandhi.com.mx/trabaja-duro--trabaja-con-astucia-9786075573311/p",
+    "isbn": "9786075573311",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": true,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "transmettre__céline alvarez": {
    "titulo": "Transmettre",
    "autor": "Céline Alvarez",
@@ -27450,16 +27664,15 @@
     ],
     "url": "https://www.gandhi.com.mx/tu-supercerebro-9786077475965/p",
     "isbn": "9786077475965",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 339
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "tus zonas mágicas__wayne w. dyer": {
@@ -27503,10 +27716,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "tú no eres tu dolor__vidyamala burch y danny penman": {
@@ -27565,16 +27777,15 @@
     ],
     "url": "https://www.gandhi.com.mx/un-año-para-cambiar-el-chip--52-claves-para-retomar-tus-sueños-y-consolidarlos--edicion-actualizada--9781607386605/p",
     "isbn": "9781607386605",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 315
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "un nuevo sendero budista__david r. loy": {
@@ -27682,7 +27893,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/una-actitud-de-huevos/",
    "isbn": "9786078828425",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Una actitud de huevos",
     "url": "https://casadelibro.com.mx/productos/una-actitud-de-huevos/",
@@ -27696,16 +27907,15 @@
     ],
     "url": "https://www.gandhi.com.mx/una-actitud-de-huevos-9786078828425/p",
     "isbn": "9786078828425",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 299
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "una arruga en el tiempo__madeleine l'engle": {
@@ -27771,10 +27981,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido_kids.json",
-    "libros_master_kids.csv"
+    "contenido_kids.json"
    ]
   },
   "una nueva tierra__eckhart tolle": {
@@ -27783,7 +27992,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/una-nueva-tierra/",
    "isbn": "9786073111485",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Una nueva Tierra",
     "url": "https://casadelibro.com.mx/productos/una-nueva-tierra/",
@@ -27797,16 +28006,15 @@
     ],
     "url": "https://www.gandhi.com.mx/una-nueva-tierra-9786073111485/p",
     "isbn": "9786073111485",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 369
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "una serie de catastroficas desdichas__lemony snicket": {
@@ -27906,16 +28114,15 @@
     ],
     "url": "https://www.gandhi.com.mx/unshakeable--how-to-thrive-in-a-new-era-of-volatility-9781501164583/p",
     "isbn": "9781501164583",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 510
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "untrain your parrot: and other no-nonsense instructions on the path of zen__elizabeth hamilton": {
@@ -28261,6 +28468,21 @@
     "libros_master.csv"
    ]
   },
+  "visual intelligence: sharpen your perception, change your life__amy e. herman": {
+   "titulo": "Visual Intelligence: Sharpen Your Perception, Change Your Life",
+   "autor": "Amy E. Herman",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": null,
+   "motivo": "sin_coincidencia",
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "visual intelligence: sharpen your perception__change your life": {
    "titulo": "Visual Intelligence: Sharpen Your Perception",
    "autor": "Change Your Life",
@@ -28331,6 +28553,37 @@
    "revisado": "2026-11-14",
    "fuentes": [
     "libros_master.csv"
+   ]
+  },
+  "véndele a la mente, no a la gente__jürgen klaric": {
+   "titulo": "Véndele a la mente, no a la gente",
+   "autor": "Jürgen Klaric",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/vendele-a-la-mente-no-a-la-gente/",
+   "isbn": "9786075690261",
+   "idioma": null,
+   "casadelibro": {
+    "nombre": "Véndele a la mente, no a la gente",
+    "url": "https://casadelibro.com.mx/productos/vendele-a-la-mente-no-a-la-gente/",
+    "isbn": "9786075690261",
+    "disponible": true
+   },
+   "gandhi": {
+    "nombre": "Vendele a la mente, no a la gente",
+    "autores": [
+     "Jürgen Klari"
+    ],
+    "url": "https://www.gandhi.com.mx/vendele-a-la-mente--no-a-la-gente--9786075690261/p",
+    "isbn": "9786075690261",
+    "idioma": null,
+    "tipo": "Tapa dura",
+    "disponible": true,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
    ]
   },
   "véndele a la mente__no a la gente": {
@@ -28404,10 +28657,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "when: the scientific secrets of perfect timing__daniel h. pink": {
@@ -28443,28 +28695,27 @@
   "why we sleep__matthew walker": {
    "titulo": "Why We Sleep",
    "autor": "Matthew Walker",
-   "tienda": "gandhi",
-   "url": "https://www.gandhi.com.mx/why-we-sleep-9780141983769/p",
-   "isbn": "9780141983769",
-   "idioma": "Inglés",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
-    "nombre": "Why We Sleep: Unlocking the Power of Rest by Matthew Walker",
+    "nombre": "Why we sleep: Unlocking the power of sleep and dreams",
     "autores": [
      "Matthew Walker"
     ],
-    "url": "https://www.gandhi.com.mx/why-we-sleep-9780141983769/p",
-    "isbn": "9780141983769",
-    "idioma": "Inglés",
+    "url": "https://www.gandhi.com.mx/why-we-sleep--unlocking-the-power-of-sleep-and-dreams-9781501144325/p",
+    "isbn": "9781501144325",
+    "idioma": null,
     "tipo": "Tapa blanda",
-    "disponible": true,
-    "precio": 249
+    "disponible": false,
+    "precio": null
    },
-   "motivo": null,
-   "revisado": "2026-11-14",
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "will__will smith": {
@@ -28509,7 +28760,7 @@
    ]
   },
   "words that work__frank luntz": {
-   "titulo": "Words that work",
+   "titulo": "Words That Work",
    "autor": "Frank Luntz",
    "tienda": "ninguna",
    "url": null,
@@ -28523,16 +28774,15 @@
     ],
     "url": "https://www.gandhi.com.mx/words-that-work--it-s-not-what-you-say--it-s-what-people-hear-9781401309299/p",
     "isbn": "9781401309299",
-    "idioma": "Inglés",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 354
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "ediciones_publicadas"
+    "contenido.json"
    ]
   },
   "work rules!: insights from inside google that will transform how you live and lead__laszlo bock": {
@@ -28586,10 +28836,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "wu wei__henri borel": {
@@ -28868,11 +29117,16 @@
   "¡horton escucha a quién!__dr. seuss": {
    "titulo": "¡Horton escucha a Quién!",
    "autor": "Dr. Seuss",
-   "tienda": "gandhi",
-   "url": "https://www.gandhi.com.mx/horton-escucha-a-quien--9781984831347/p",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/horton-escucha-a-quien/",
    "isbn": "9781984831347",
-   "idioma": "Español",
-   "casadelibro": null,
+   "idioma": null,
+   "casadelibro": {
+    "nombre": "Horton escucha a Quién!",
+    "url": "https://casadelibro.com.mx/productos/horton-escucha-a-quien/",
+    "isbn": "9781984831347",
+    "disponible": true
+   },
    "gandhi": {
     "nombre": "Horton escucha a Quien!",
     "autores": [
@@ -28880,13 +29134,13 @@
     ],
     "url": "https://www.gandhi.com.mx/horton-escucha-a-quien--9781984831347/p",
     "isbn": "9781984831347",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 369
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -28979,6 +29233,32 @@
     "libros_master.csv"
    ]
   },
+  "¡qué buen consejo!__george lois": {
+   "titulo": "¡Qué buen consejo!",
+   "autor": "George Lois",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": {
+    "nombre": "¡QUE BUEN CONSEJO! (PARA GENTE CON TALENTO)",
+    "autores": [
+     "George Lois"
+    ],
+    "url": "https://www.gandhi.com.mx/¡que-buen-consejo---para-gente-con-talento--9786074007336/p",
+    "isbn": "9786074007336",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": false,
+    "precio": null
+   },
+   "motivo": "agotado",
+   "revisado": "2026-12-27",
+   "fuentes": [
+    "contenido.json"
+   ]
+  },
   "¡qué buen consejo!__lois georg": {
    "titulo": "¡Qué buen consejo!",
    "autor": "Lois GEORG",
@@ -29027,7 +29307,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/a-que-sabe-la-luna/",
    "isbn": "9788484645641",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "¿A QUE SABE LA LUNA?",
     "url": "https://casadelibro.com.mx/productos/a-que-sabe-la-luna/",
@@ -29041,13 +29321,13 @@
     ],
     "url": "https://www.gandhi.com.mx/¿a-que-sabe-la-luna--9788484645641/p",
     "isbn": "9788484645641",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa dura",
     "disponible": true,
-    "precio": 348
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-27",
    "fuentes": [
     "contenido_kids.json"
    ]
@@ -29212,10 +29492,9 @@
    "casadelibro": null,
    "gandhi": null,
    "motivo": "sin_coincidencia",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "¿quién es michael jordan?__kirsten anderson, who hq": {
@@ -29239,25 +29518,24 @@
    "tienda": "gandhi",
    "url": "https://www.gandhi.com.mx/¿que-hace-alguien-como-tu-en-un-lugar-como-este--9786073835411/p",
    "isbn": "9786073835411",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": null,
    "gandhi": {
-    "nombre": "¿Qué Hace Alguien Como Tú en un Lugar Como Este? Un Viaje de Auto-descubrimiento",
+    "nombre": "¿Que hace alguien como tu en un lugar como este?",
     "autores": [
      "Daniel Gómez Iñiguez"
     ],
     "url": "https://www.gandhi.com.mx/¿que-hace-alguien-como-tu-en-un-lugar-como-este--9786073835411/p",
     "isbn": "9786073835411",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 199
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "¿qué tan alto quiere llegar?__john c. maxwell": {
@@ -29269,22 +29547,21 @@
    "idioma": null,
    "casadelibro": null,
    "gandhi": {
-    "nombre": "¿QUE TAN ALTO QUIERE LLEGAR?",
+    "nombre": "¿Qué Tan Alto Quiere Llegar?: La Actitud como Brújula del Éxito",
     "autores": [
      "John C. Maxwell"
     ],
     "url": "https://www.gandhi.com.mx/¿que-tan-alto-quiere-llegar--9780529109354/p",
     "isbn": "9780529109354",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": false,
-    "precio": 224
+    "precio": null
    },
    "motivo": "agotado",
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "árboles energías sanadoras__camila rowlands": {
@@ -29324,7 +29601,7 @@
    "tienda": "casadelibro",
    "url": "https://casadelibro.com.mx/productos/etica-para-amador/",
    "isbn": "9786077474432",
-   "idioma": "Español",
+   "idioma": null,
    "casadelibro": {
     "nombre": "Ética para Amador",
     "url": "https://casadelibro.com.mx/productos/etica-para-amador/",
@@ -29338,16 +29615,15 @@
     ],
     "url": "https://www.gandhi.com.mx/etica-para-amador-edicion-20-aniversario/p",
     "isbn": "9788434413528",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 299
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-27",
    "fuentes": [
-    "contenido.json",
-    "libros_master.csv"
+    "contenido.json"
    ]
   },
   "ética para desconfiados__david pastor vico": {
