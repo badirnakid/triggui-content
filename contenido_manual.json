@@ -972,20 +972,6 @@
         "sinfonia": "Elegiría Maktub Diario (audiolibro) para aterrizar, J0cenoV341A para profundizar y Exito X Minuto para resonar, por su eco con el sueño y las señales.",
         "candidatos": [
           {
-            "id": "qqN7rn24MqU",
-            "titulo": "El Alquimista · audiolibro en español",
-            "canal": "Maktub Diario",
-            "dur": 14684,
-            "armonia": 8,
-            "rol": "aterrizar",
-            "tipo": "audiolibro",
-            "relacion": "invita",
-            "idioma": "es",
-            "frase_eco": "Mira hacia el horizonte y recuerda qué soñabas antes de volverte prudente.",
-            "pie": "Audiolibro de El Alquimista con reflexiones sobre la leyenda personal, el miedo y las señales del camino.",
-            "pie_en": "An audiobook of The Alchemist with reflections on the personal legend, fear and the signs along the way."
-          },
-          {
             "id": "J0cenoV341A",
             "titulo": "🟢 El alquimista, de Paulo Coelho - Análisis - Club de los lectores muermos",
             "canal": "Fabián C. Barrio",
@@ -996,8 +982,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "Mira hacia el horizonte y recuerda qué soñabas antes de volverte prudente.",
-            "pie": "Análisis de El Alquimista que recorre a Santiago, el rey de Salem y la idea de la Leyenda Personal.",
-            "pie_en": "An analysis of The Alchemist that walks through Santiago, the king of Salem and the idea of the Personal Legend."
+            "pie": "Santiago, el rey de Salem y la Leyenda Personal, en diecisiete minutos.",
+            "pie_en": "Santiago, the king of Salem and the Personal Legend, in seventeen minutes."
           },
           {
             "id": "u56p0bZJsik",
@@ -1010,9 +996,12 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Un lector que confiesa haberse burlado de Coelho y luego leer El Alquimista, y cuenta qué encontró.",
-            "pie_en": "A reader who admits he once mocked Coelho, then read The Alchemist and says what he found."
+            "pie": "Se burlaba de Coelho. Luego leyó el libro, y aquí cuenta qué encontró.",
+            "pie_en": "He used to make fun of Coelho. Then he read the book, and here's what he found."
           }
+        ],
+        "fuera": [
+          "qqN7rn24MqU"
         ]
       },
       "portada_app": {
@@ -2043,8 +2032,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "✨ Mira el dolor de frente y pregúntate qué puedes hacer con él.",
-            "pie": "Frankl explica por qué el sentido y la autotrascendencia pesan más que la autorrealización, contra el determinismo.",
-            "pie_en": "Frankl explains why meaning and self-transcendence outweigh self-actualization, against determinism."
+            "pie": "Frankl, en persona: la vida no se trata de realizarte, sino de algo fuera de ti.",
+            "pie_en": "Frankl himself: life isn't about fulfilling yourself, but about something outside you."
           },
           {
             "id": "lD09bO0Ht00",
@@ -2057,8 +2046,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "⚓ ¿Cuánto sentido se pierde por querer tenerlo todo claro?",
-            "pie": "Frankl explica en 1972 la pregunta por el sentido y el papel central que juega en su logoterapia.",
-            "pie_en": "In 1972, Frankl explains the question of meaning and the central role it plays in logotherapy."
+            "pie": "Es 1972 y Frankl habla de la pregunta que todos cargamos: para qué.",
+            "pie_en": "It's 1972, and Frankl talks about the question we all carry: what for."
           },
           {
             "id": "uENegf-YcRM",
@@ -2071,8 +2060,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🔁 La vida pregunta cada día, y tu manera de vivirlo contesta.",
-            "pie": "Frankl sostiene que la motivación primaria es la voluntad de sentido, no el placer ni el poder.",
-            "pie_en": "Frankl argues that the primary drive is the will to meaning, not pleasure or power."
+            "pie": "Una grabación de 1963: ni el placer ni el poder, lo que buscamos es sentido.",
+            "pie_en": "A 1963 recording: not pleasure, not power. What we look for is meaning."
           }
         ]
       },
@@ -3077,8 +3066,8 @@
             "relacion": "sustituye",
             "idioma": "es",
             "frase_eco": "🌬️ Respira hondo y nombra un solo pensamiento que hoy te persigue.",
-            "pie": "Repaso del Síndrome del Pensamiento Acelerado y del poder de la respiración para gestionar la ansiedad.",
-            "pie_en": "A review of the Accelerated Thinking Syndrome and the power of breathing to manage anxiety."
+            "pie": "Ocho minutos sobre la cabeza que no para, y cómo le baja el ritmo respirar.",
+            "pie_en": "Eight minutes on the mind that won't stop, and how breathing slows it down."
           }
         ]
       },
@@ -4095,8 +4084,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🧭 Duele ver tus errores. Más duele repetirlos.",
-            "pie": "Dalio destila su libro Principles en media hora, con los principios que más le han servido en la vida.",
-            "pie_en": "Dalio distills his book Principles into half an hour, covering the principles that have served him best in life."
+            "pie": "El libro en dibujos animados: media hora, con la voz de Dalio.",
+            "pie_en": "The book as a cartoon: half an hour, in Dalio's own voice."
           },
           {
             "id": "Y1OpbDWp8KY",
@@ -4109,8 +4098,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🔍 Escribe tu error. Conviértelo en una regla.",
-            "pie": "Dalio comparte en una charla los principios poco convencionales que usó en su vida y en sus negocios.",
-            "pie_en": "In a talk, Dalio shares the unconventional principles he used in his life and business."
+            "pie": "Dalio en el escenario, contando las reglas raras con las que vive y trabaja.",
+            "pie_en": "Dalio on stage, telling the odd rules he lives and works by."
           },
           {
             "id": "W7wLJwA_ltY",
@@ -4123,8 +4112,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "💠 ¿Quién te contradice con razones y no con modales?",
-            "pie": "60 Minutes pregunta a Dalio si sus empleados quieren la verdad radical que propone su empresa.",
-            "pie_en": "60 Minutes asks Dalio whether his employees want the radical truthfulness his company proposes."
+            "pie": "¿De verdad sus empleados quieren que les digan todo de frente? Se lo preguntan.",
+            "pie_en": "Do his employees really want to be told everything to their face? They ask him."
           }
         ]
       },
@@ -5143,8 +5132,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🗺️ Un propósito definido vale más que mil deseos sin dirección.",
-            "pie": "Entrevista a Don Green sobre finanzas, emprendimiento y la obra de Hill, con ejemplos de cómo aplicar el método.",
-            "pie_en": "Interview with Don Green about finance, entrepreneurship and Hill's work, with examples of how to apply the method."
+            "pie": "Habla Don Green, quien cuida el legado de Hill. Una plática larga, con ejemplos.",
+            "pie_en": "Don Green, who looks after Hill's legacy, in a long talk full of examples."
           },
           {
             "id": "mG5GDFrE-uc",
@@ -5157,8 +5146,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🌿 ¿Cuántas oportunidades pierde quien espera con la mente cerrada?",
-            "pie": "Don Green, director de la fundación de Hill, comparte cómo aplicó sus principios de actitud y propósito en su carrera.",
-            "pie_en": "Don Green, director of Hill's foundation, shares how he applied his principles of attitude and purpose in his career."
+            "pie": "El director de la Fundación Napoleon Hill cuenta qué le sirvió a él.",
+            "pie_en": "The head of the Napoleon Hill Foundation tells what worked for him."
           },
           {
             "id": "jId3ZZvgrNs",
@@ -5171,8 +5160,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🗺️ Un propósito definido vale más que mil deseos sin dirección.",
-            "pie": "Preguntas breves a Hill sobre deseo, persistencia y fe, en su voz.",
-            "pie_en": "Brief questions to Hill about desire, persistence and faith, in his own voice."
+            "pie": "Dos minutos de preguntas cortas: deseo, constancia y fe.",
+            "pie_en": "Two minutes of short questions: desire, persistence and faith."
           }
         ]
       },
@@ -6161,8 +6150,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🛡️ ¿Qué habilidad estás afilando hoy para tu propio camino?",
-            "pie": "Benito narra un cuento propio sobre enfrentar al miedo en su propia guarida.",
-            "pie_en": "Benito narrates his own story about facing fear in his own lair."
+            "pie": "El autor cuenta un cuento: ir a buscar al dragón hasta su cueva.",
+            "pie_en": "The author tells a story: going after the dragon in its own cave."
           },
           {
             "id": "mR6hC8OfAi0",
@@ -6175,8 +6164,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🕯️ Lo que queda en sombra también forma parte de ti, y espera ser mirado.",
-            "pie": "Benito explica el proceso de individuación de Jung, el camino hacia la plenitud integrando la sombra.",
-            "pie_en": "Benito explains Jung's individuation process, the path toward wholeness by integrating the shadow."
+            "pie": "Jung decía que hay que conocer a la propia sombra. El autor explica cómo.",
+            "pie_en": "Jung said you have to meet your own shadow. The author explains how."
           },
           {
             "id": "yhwUevA_4kw",
@@ -6189,8 +6178,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "🫁 Antes de cambiar nada, aquieta la mente y mira qué energía te queda hoy.",
-            "pie": "Meditación guiada de Benito para dormir.",
-            "pie_en": "Benito's guided meditation for sleep."
+            "pie": "Para la noche: veinte minutos, acostado, con la luz apagada.",
+            "pie_en": "For tonight: twenty minutes, lying down, with the lights off."
           }
         ]
       },
@@ -7241,8 +7230,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🔍 Quita una palabra del mensaje y mira qué se pierde.",
-            "pie": "Guttmann habla de por qué la comunicación clara incomoda y de su libro sobre diseñar mensajes que se entienden a la primera.",
-            "pie_en": "Guttmann talks about why clear communication makes people uncomfortable and about his book on designing messages that are understood on the first try."
+            "pie": "Hablar claro da un poco de miedo. El autor explica por qué.",
+            "pie_en": "Speaking plainly is a little scary. The author explains why."
           },
           {
             "id": "RYUocdp4gzg",
@@ -7255,8 +7244,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🧭 Nuestro cerebro se complica solo; por eso lo simple cuesta.",
-            "pie": "Guttmann explica cómo diseñar mensajes claros y conectar con la audiencia, sin depender de eslóganes llamativos.",
-            "pie_en": "Guttmann explains how to design clear messages and connect with the audience, without relying on flashy slogans."
+            "pie": "Cómo decirlo para que el otro lo entienda, sin frases de anuncio.",
+            "pie_en": "How to say it so the other person gets it, without ad slogans."
           },
           {
             "id": "F7OyUyZQdtk",
@@ -7269,8 +7258,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "💠 ¿Cuántas palabras de más le estás dando a tu mensaje?",
-            "pie": "Entrevista al autor sobre mensajes que eliminan fricción y empujan a la acción, con cinco criterios para diseñarlos.",
-            "pie_en": "Interview with the author about messages that remove friction and push people to act, with five criteria for designing them."
+            "pie": "Cinco cosas que revisar en un mensaje antes de mandarlo.",
+            "pie_en": "Five things to check in a message before you send it."
           }
         ]
       },
@@ -8267,8 +8256,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "Un cisne negro aparece sin aviso y el paisaje ya no es el mismo.",
-            "pie": "Taleb define qué es un cisne negro en FORA.tv: un suceso improbable de enorme impacto, en sus propias palabras.",
-            "pie_en": "Taleb defines what a black swan is on FORA.tv: an improbable event of enormous impact, in his own words."
+            "pie": "Taleb explica en cuatro minutos qué es un cisne negro.",
+            "pie_en": "Taleb explains, in four minutes, what a black swan is."
           },
           {
             "id": "33kET2YPWls",
@@ -8281,8 +8270,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "Mucho ruido sobre lo previsible; silencio ante lo que sacude.",
-            "pie": "Taleb presenta en Princeton las ideas de El cisne negro sobre sucesos raros y la ilusión de saber, en voz del propio autor.",
-            "pie_en": "Taleb presents the ideas of The Black Swan about rare events and the illusion of knowledge in Princeton, in the author's own voice."
+            "pie": "Una hora de Taleb en Princeton sobre lo que creemos saber y no sabemos.",
+            "pie_en": "An hour of Taleb at Princeton on what we think we know and don't."
           },
           {
             "id": "SnxKX-io064",
@@ -8295,8 +8284,8 @@
             "relacion": "sustituye",
             "idioma": "en",
             "frase_eco": "La explicación perfecta llega siempre después del hecho.",
-            "pie": "Resumen en video de 21 ideas del libro, con capítulos que recorren los outliers, la antibiblioteca y lo escalable.",
-            "pie_en": "Video summary of 21 ideas from the book, with chapters covering outliers, the antilibrary, and the scalable."
+            "pie": "Veintiuna ideas del libro, una por una, para oírlas mientras lavas los trastes.",
+            "pie_en": "Twenty-one ideas from the book, one by one, to hear while you do the dishes."
           }
         ]
       },
@@ -9313,8 +9302,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🌓 Las ideas brillantes nacen de la dedicación constante.",
-            "pie": "Wright expone en Pekín los rasgos del genio que distingue de talento, CI y perseverancia, la tesis misma del libro.",
-            "pie_en": "In Beijing, Wright sets out the traits of genius that distinguish it from talent, IQ, and perseverance, which is the very thesis of the book."
+            "pie": "El profesor que daba el curso de los genios en Yale lo cuenta aquí.",
+            "pie_en": "The professor who taught Yale's course on genius tells it here."
           },
           {
             "id": "6EFdCZyUtSY",
@@ -9327,8 +9316,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "⚡ ¿Cuánto del éxito que mides es solo costumbre?",
-            "pie": "Entrevista en la que Wright define qué entiende por genio y por qué el logro académico no es requisito.",
-            "pie_en": "Interview in which Wright defines what he means by genius and why academic achievement is not a requirement."
+            "pie": "Por qué sacar puro diez no te hace un genio, y qué sí.",
+            "pie_en": "Why straight A's don't make you a genius, and what does."
           },
           {
             "id": "qZ49NErYcuo",
@@ -9341,8 +9330,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🌅 Los genios rompieron las reglas que los demás seguían sin preguntar.",
-            "pie": "Wright presenta la pregunta central del libro en una charla extensa, con el tono directo de quien dicta el curso.",
-            "pie_en": "Wright presents the central question of the book in an extended talk, with the direct tone of someone who teaches the course."
+            "pie": "El autor en una librería, contestando la pregunta: ¿qué es un genio?",
+            "pie_en": "The author at a bookstore, answering the question: what is a genius?"
           }
         ]
       },
@@ -10358,8 +10347,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "✋ Toma un libro. Pasa una página despacio y siente el papel entre los dedos.",
-            "pie": "Una lectora hace balance de su mes de lectura y menciona El gato que salvaba libros entre otros títulos, con tono cercano y personal.",
-            "pie_en": "A reader takes stock of her reading month and mentions The Cat Who Saved Books among other titles, in a friendly, personal tone."
+            "pie": "Una lectora cuenta lo que leyó en enero, y ahí aparece el gato.",
+            "pie_en": "A reader goes over what she read in January, and the cat shows up."
           },
           {
             "id": "Bc5A1Berzn4",
@@ -10372,8 +10361,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🌓 Un libro olvidado no está muerto. Solo espera la mano que lo abra.",
-            "pie": "Lily_Tiger reseña el libro con cuatro estrellas: un gato, una librería de viejo y un joven que aprende a leer despacio.",
-            "pie_en": "Lily_Tiger reviews the book with four stars: a cat, a secondhand bookshop and a young man who learns to read slowly."
+            "pie": "Un gato, una librería de viejo y un muchacho: una lectora dice por qué le gustó.",
+            "pie_en": "A cat, a secondhand bookshop and a boy: a reader says why she liked it."
           }
         ]
       },
@@ -11417,8 +11406,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🪨 Antes de salir del cuarto, alisa la sábana con las dos manos y siente la tela.",
-            "pie": "McRaven, en voz propia, explica por qué tender la cama es el primer paso; el mismo gesto que abre el libro.",
-            "pie_en": "McRaven, in his own voice, explains why making your bed is the first step; the same gesture that opens the book."
+            "pie": "Un almirante te explica en seis minutos por qué empezar por la cama.",
+            "pie_en": "An admiral explains, in six minutes, why you start with the bed."
           },
           {
             "id": "yaQZFhrW0fU",
@@ -11431,8 +11420,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "👁️ Una cama hecha a las seis de la mañana, y el día ya tiene su primer logro.",
-            "pie": "El discurso completo del autor en Texas: la cama tendida como primera lección, junto con el valor de pedir ayuda y perseverar.",
-            "pie_en": "The author's complete speech in Texas: the made bed as the first lesson, along with the value of asking for help and persevering."
+            "pie": "El discurso completo, de 2014: diez cosas que aprendió en el entrenamiento.",
+            "pie_en": "The full speech, from 2014: ten things he learned in training."
           },
           {
             "id": "NudLfyl2cXc",
@@ -11445,8 +11434,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🌓 ¿Qué cambia cuando empiezas el día con algo ya terminado?",
-            "pie": "Extracto del discurso de McRaven sobre hacer pequeñas cosas bien para cambiar el mundo.",
-            "pie_en": "Excerpt from McRaven's speech about doing small things well to change the world."
+            "pie": "Seis minutos, para verlos mañana antes de levantarte.",
+            "pie_en": "Six minutes, to watch tomorrow before you get up."
           }
         ]
       },
@@ -12455,8 +12444,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "El sufrimiento es seguro. El sentido hay que elegirlo.",
-            "pie": "Peterson en una de sus conferencias de la gira del libro en Sídney; aborda el esfuerzo, el sentido y la búsqueda de valor.",
-            "pie_en": "Peterson at one of his lectures on the book tour in Sydney; he addresses effort, meaning, and the pursuit of value."
+            "pie": "Una noche de la gira del libro, completa.",
+            "pie_en": "One night of the book tour, start to finish."
           },
           {
             "id": "dPv1RYsi7sA",
@@ -12469,8 +12458,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "El caos es lo que aún no conoces. Siempre está ahí, al borde del orden.",
-            "pie": "Conferencia de Peterson en Melbourne sobre las reglas del libro, con la tensión entre orden y caos como eje de la charla.",
-            "pie_en": "Peterson lecture in Melbourne on the rules from the book, with the tension between order and chaos as the central axis of the talk."
+            "pie": "Casi dos horas sobre el orden, el caos y lo que hay en medio.",
+            "pie_en": "Nearly two hours on order, chaos and what lies between."
           },
           {
             "id": "XTg_NJy-Eis",
@@ -12483,8 +12472,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "Echa los hombros atrás y respira hondo una vez. Así se empieza a ordenar una vida.",
-            "pie": "Peterson conversa en Fox News sobre el origen de su libro y el sentido práctico de sus reglas para el día a día.",
-            "pie_en": "Peterson speaks on Fox News about the origin of his book and the practical sense of its rules for everyday life."
+            "pie": "Una entrevista corta: de dónde salieron las doce reglas.",
+            "pie_en": "A short interview: where the twelve rules came from."
           }
         ]
       },
@@ -13516,8 +13505,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🌬️ El poder de decir no nace de saber qué merece tu sí.",
-            "pie": "Discurso de McKeown en REACH 2018 sobre la disciplina de elegir menos; la voz del autor desarrollando la idea central del libro.",
-            "pie_en": "McKeown's talk at REACH 2018 on the discipline of choosing less; the author's voice developing the central idea of the book."
+            "pie": "McKeown en el escenario: hacer menos, pero mejor.",
+            "pie_en": "McKeown on stage: doing less, but better."
           },
           {
             "id": "T9x6D09AKBU",
@@ -13530,8 +13519,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "⏳ ¿Cuántas de las cosas que haces hoy realmente elegiste tú?",
-            "pie": "McKeown explica cómo el éxito lleva a ejecutivos a perder el foco al intentar hacerlo todo, a partir de la idea de 'menos pero mejor'.",
-            "pie_en": "McKeown explains how success leads executives to lose focus by trying to do everything, based on the idea of 'less but better'."
+            "pie": "Cinco minutos: por qué a la gente que le va bien se le llena la agenda y se pierde.",
+            "pie_en": "Five minutes: why people who do well fill their calendar and lose their way."
           },
           {
             "id": "8aILLcGvC1E",
@@ -13544,8 +13533,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "⚓ ¿Qué cambiaría si eligieras una sola cosa y la hicieras bien?",
-            "pie": "Conversación con Jay Shetty sobre cómo aplicar la disciplina de hacer menos a un día productivo y a la vida cotidiana.",
-            "pie_en": "Conversation with Jay Shetty about how to apply the discipline of doing less to a productive day and to everyday life."
+            "pie": "Una plática con Jay Shetty para escoger lo que sí, y soltar lo demás.",
+            "pie_en": "A chat with Jay Shetty about picking what matters and letting go of the rest."
           }
         ]
       },
@@ -14584,8 +14573,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "⚓ Lo que llamas realidad es una predicción que el cerebro corrige.",
-            "pie": "Hawkins presenta en su propia voz la idea de miles de modelos del mundo en el cerebro, la base del libro.",
-            "pie_en": "Hawkins presents in his own voice the idea of thousands of models of the world in the brain, the foundation of the book."
+            "pie": "Dos horas y media con Hawkins: miles de mapas del mundo dentro de tu cabeza.",
+            "pie_en": "Two and a half hours with Hawkins: thousands of maps of the world inside your head."
           },
           {
             "id": "XK-Vksr3IT8",
@@ -14598,8 +14587,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🚶 Tu cerebro no solo reacciona al mundo: adelanta lo que va a tocar y corrige cuando se equivoca.",
-            "pie": "Charla de Hawkins sobre el libro, con el mecanismo de predicción sensoriomotora explicado desde la neurociencia.",
-            "pie_en": "Hawkins talk about the book, with the sensorimotor prediction mechanism explained from the standpoint of neuroscience."
+            "pie": "El autor explica cómo tu cerebro adivina lo que vas a tocar.",
+            "pie_en": "The author explains how your brain guesses what you're about to touch."
           },
           {
             "id": "jZSCqwUbSx0",
@@ -14612,8 +14601,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Conversación sobre el libro con preguntas de estudiantes, una mirada más general a la teoría.",
-            "pie_en": "Conversation about the book with questions from students, a more general look at the theory."
+            "pie": "Unos estudiantes le preguntan lo que tú le preguntarías.",
+            "pie_en": "Students ask him what you would ask."
           }
         ]
       },
@@ -15582,8 +15571,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "⚓ La paz interior florece en la dedicación a los pequeños gestos.",
-            "pie": "Amaia Elías explica el ritual Osoji.",
-            "pie_en": "Amaia Elías explains the Osoji ritual."
+            "pie": "Osoji: así se limpia la casa en Japón para recibir el año.",
+            "pie_en": "Osoji: how homes in Japan get cleaned to welcome the new year."
           },
           {
             "id": "w1-HMMX_NR8",
@@ -15596,8 +15585,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Marie Kondo presenta su método de organización.",
-            "pie_en": "Marie Kondo presents her organization method."
+            "pie": "Marie Kondo explica su método en las oficinas de Google.",
+            "pie_en": "Marie Kondo explains her method at Google's offices."
           },
           {
             "id": "f1aBqpF6mwQ",
@@ -15610,8 +15599,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Marie Kondo ayuda a Stephen Colbert a decidir qué objetos le generan alegría.",
-            "pie_en": "Marie Kondo helps Stephen Colbert decide which objects bring him joy."
+            "pie": "Kondo le ordena el escritorio a Stephen Colbert. Ocho minutos, y te ríes.",
+            "pie_en": "Kondo tidies Stephen Colbert's desk. Eight minutes, and you'll laugh."
           }
         ]
       },
@@ -16570,8 +16559,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🧭 Diseñar inteligencias artificiales seguras es nuestra mayor tarea.",
-            "pie": "Bostrom plantea la urgencia de diseñar IA seguras.",
-            "pie_en": "Bostrom emphasizes the urgency of designing safe AI."
+            "pie": "Bostrom en Google: qué pasa si hacemos algo más listo que nosotros.",
+            "pie_en": "Bostrom at Google: what happens if we build something smarter than us."
           },
           {
             "id": "MnT1xgZgkpk",
@@ -16584,8 +16573,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "⚡ La superación de la inteligencia humana por parte de la inteligencia artificial plantea un desafío sin precedentes que requiere nuestra atención y reflexión.",
-            "pie": "Bostrom advierte sobre el impacto de la IA en la humanidad.",
-            "pie_en": "Bostrom warns about the impact of AI on humanity."
+            "pie": "Diecisiete minutos: el último invento que la humanidad tendría que hacer.",
+            "pie_en": "Seventeen minutes: the last invention humanity would ever need to make."
           },
           {
             "id": "BS4y-_KMyF4",
@@ -16598,8 +16587,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Bostrom y Greene exploran cómo la IA redefine la creatividad y la humanidad.",
-            "pie_en": "Bostrom and Greene explore how AI redefines creativity and humanity."
+            "pie": "Bostrom y el físico Brian Greene: ¿qué haríamos si ya no hiciera falta trabajar?",
+            "pie_en": "Bostrom and physicist Brian Greene: what would we do if nobody had to work?"
           }
         ]
       },
@@ -17577,8 +17566,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "💠 El sueño REM es donde la creatividad florece y se nutre.",
-            "pie": "Walker explica cómo el sueño afecta la creatividad y la salud.",
-            "pie_en": "Walker explains how sleep affects creativity and health."
+            "pie": "Diecinueve minutos que te van a mandar a la cama temprano.",
+            "pie_en": "Nineteen minutes that will send you to bed early."
           },
           {
             "id": "aXflBZXAucQ",
@@ -17591,8 +17580,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🕰️ Establece una hora fija para dormir y despierta a la misma hora todos los días.",
-            "pie": "Walker comparte descubrimientos sobre el sueño y consejos prácticos para mejorar la calidad del descanso.",
-            "pie_en": "Walker shares discoveries about sleep and practical tips for improving sleep quality."
+            "pie": "Walker en Google: qué hace tu cabeza mientras duermes, y cómo dormir mejor.",
+            "pie_en": "Walker at Google: what your head does while you sleep, and how to sleep better."
           },
           {
             "id": "KGKg_JjIGGQ",
@@ -17605,8 +17594,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Neil deGrasse Tyson y Matt Walker exploran la ciencia del sueño.",
-            "pie_en": "Neil deGrasse Tyson and Matt Walker explore the science of sleep."
+            "pie": "El astrofísico Neil deGrasse Tyson le pregunta a Walker todo sobre dormir.",
+            "pie_en": "Astrophysicist Neil deGrasse Tyson asks Walker everything about sleep."
           }
         ]
       },
@@ -18658,8 +18647,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🔍 La prioridad moral es garantizar un futuro donde todos prosperen.",
-            "pie": "MacAskill discute su libro y la importancia del longtermism.",
-            "pie_en": "MacAskill discusses his book and the importance of longtermism."
+            "pie": "El autor en una universidad inglesa: la gente que todavía no nace también cuenta.",
+            "pie_en": "The author at an English university: people not yet born count too."
           },
           {
             "id": "YkdI8ztqWZc",
@@ -18672,8 +18661,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "💠 ¿Cuántas decisiones tomamos sin pensar en su impacto a largo plazo?",
-            "pie": "MacAskill explora cómo nuestras decisiones actuales impactan a las futuras generaciones.",
-            "pie_en": "MacAskill explores how our current decisions impact future generations."
+            "pie": "Casi tres horas de plática para pensar en tus tataranietos.",
+            "pie_en": "Almost three hours of talk to think about your great-great-grandchildren."
           },
           {
             "id": "TiT981Ula1o",
@@ -18686,8 +18675,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "✨ Preparar a las futuras generaciones es el legado que debemos construir.",
-            "pie": "En este podcast, se reflexiona sobre cómo el libro de MacAskill está moldeando debates éticos sobre el futuro y nuestras acciones hoy.",
-            "pie_en": "In this podcast, there is a reflection on how MacAskill's book is shaping ethical debates about the future and our actions today."
+            "pie": "Media hora: qué le debemos a alguien que va a nacer en mil años.",
+            "pie_en": "Half an hour: what we owe someone who'll be born in a thousand years."
           }
         ]
       },
@@ -19671,8 +19660,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Principios estoicos que ayudan a cultivar la calma y resiliencia.",
-            "pie_en": "Stoic principles are presented that help cultivate calmness and resilience."
+            "pie": "Siete ideas de los estoicos para cuando ya te vas a enojar.",
+            "pie_en": "Seven Stoic ideas for when you're about to lose your temper."
           },
           {
             "id": "0inllcVApS0",
@@ -19685,8 +19674,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Cómo Séneca enfrentó adversidades con serenidad.",
-            "pie_en": "The video explores how Seneca faced adversities with serenity."
+            "pie": "Cómo le hacía Séneca para no perder la calma cuando todo iba mal.",
+            "pie_en": "How Seneca kept his calm when everything was going wrong."
           },
           {
             "id": "8Z8WLdnWDsA",
@@ -19699,8 +19688,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "☄️ ¿Qué te daba curiosidad del cielo?",
-            "pie": "Sigman parte de un cometa para explicar el asombro como emoción que pone en marcha el pensamiento; eco con la pregunta por el cielo.",
-            "pie_en": "Sigman starts from a comet to explain wonder as the emotion that sets thinking in motion; an echo of the question about the sky."
+            "pie": "Un cometa que vino de otra estrella, y el neurocientífico Mariano Sigman mirándolo.",
+            "pie_en": "A comet from another star, and neuroscientist Mariano Sigman looking at it."
           }
         ]
       },
@@ -20675,8 +20664,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "✨ El sufrimiento emocional es una elección, no una condena.",
-            "pie": "Nguyen explora cómo nuestras creencias sobre los pensamientos moldean nuestra realidad y cómo liberarnos de ellas.",
-            "pie_en": "Nguyen explores how our beliefs about thoughts shape our reality and how to free ourselves from them."
+            "pie": "El autor, dieciséis minutos: lo que piensas no es lo que pasa.",
+            "pie_en": "The author, sixteen minutes: what you think is not what's happening."
           },
           {
             "id": "2rD2BpeKY2o",
@@ -20689,8 +20678,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🔁 Identifica la raíz de tu sufrimiento. Solo así podrás liberarte.",
-            "pie": "Nguyen comparte consejos prácticos para dejar de sobrepensar y encontrar la paz interior en una conversación con Mayim Bialik.",
-            "pie_en": "Nguyen shares practical tips for stopping overthinking and finding inner peace in a conversation with Mayim Bialik."
+            "pie": "Con Mayim Bialik, la de «The Big Bang Theory»: cómo dejar de darle vueltas.",
+            "pie_en": "With Mayim Bialik, from The Big Bang Theory: how to stop going around in circles."
           },
           {
             "id": "FtsKCkOR0Wc",
@@ -20703,8 +20692,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Nguyen habla sobre la importancia de no creer todo lo que pensamos.",
-            "pie_en": "Nguyen talks about the importance of not believing everything we think."
+            "pie": "Una plática tranquila con el autor, para oírla caminando.",
+            "pie_en": "An easy talk with the author, to hear while you walk."
           }
         ]
       },
@@ -21710,8 +21699,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "📖 ¿Qué aprendizaje se pierde cuando priorizamos las calificaciones?",
-            "pie": "Christakis plantea la necesidad de permitir que los niños sean niños, cuestionando la presión educativa.",
-            "pie_en": "Christakis raises the need to allow children to be children, questioning educational pressure."
+            "pie": "La autora pide algo sencillo: dejar que los niños sean niños.",
+            "pie_en": "The author asks for something simple: let kids be kids."
           },
           {
             "id": "a-nZPTde6Us",
@@ -21724,8 +21713,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "💫 El juego es el lenguaje de los niños; escucharles es el primer paso hacia una educación efectiva.",
-            "pie": "En este panel, Christakis discute la importancia del juego en la crianza y la educación de los niños.",
-            "pie_en": "In this panel, Christakis discusses the importance of play in child-rearing and education."
+            "pie": "Tres minutos sobre jugar, que es lo más serio que hace un niño.",
+            "pie_en": "Three minutes on play, the most serious thing a child does."
           },
           {
             "id": "8xTC3UjRUSA",
@@ -21738,8 +21727,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🌓 El juego no es un lujo, es una necesidad vital para el desarrollo.",
-            "pie": "Christakis explora tendencias educativas actuales y la educación impulsada por la curiosidad en esta conversación.",
-            "pie_en": "Christakis explores current educational trends and curiosity-driven education in this conversation."
+            "pie": "Una hora con la autora: qué aprende un niño cuando lo dejas preguntar.",
+            "pie_en": "An hour with the author: what a child learns when you let them ask."
           }
         ]
       },
@@ -22726,8 +22715,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🧭 ¿Qué aspectos de tu vida podrían mejorar al cambiar tu situación?",
-            "pie": "Duckworth ofrece un marco para entender cómo pequeños cambios en la situación pueden llevar al éxito.",
-            "pie_en": "Duckworth provides a framework for understanding how small changes in the situation can lead to success."
+            "pie": "Echarle ganas no basta: también ayuda cambiar de silla.",
+            "pie_en": "Trying hard isn't enough: changing chairs helps too."
           },
           {
             "id": "AIuBsiZnhRE",
@@ -22740,8 +22729,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🔍 El éxito no solo se forja en la voluntad, sino en las situaciones que nos rodean y que influyen en nuestro comportamiento y rendimiento.",
-            "pie": "Duckworth discute cómo la situación influye en la perseverancia y el éxito, presentando su nuevo libro.",
-            "pie_en": "Duckworth discusses how the situation influences perseverance and success, presenting her new book."
+            "pie": "La autora de «Grit» explica por qué no basta con ser constante.",
+            "pie_en": "The author of Grit explains why persistence alone isn't enough."
           },
           {
             "id": "m3RWAd6MUIE",
@@ -22754,8 +22743,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Duckworth comparte consejos sobre cómo situarse adecuadamente para alcanzar el éxito personal.",
-            "pie_en": "Duckworth shares tips on how to position oneself appropriately to achieve personal success."
+            "pie": "Un minuto de consejos de la autora. Cabe entre dos pendientes.",
+            "pie_en": "One minute of tips from the author. It fits between two errands."
           }
         ]
       },
@@ -23718,8 +23707,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Malkiel explica la importancia de diversificar inversiones y cómo esto puede mitigar riesgos en el mercado.",
-            "pie_en": "Malkiel explains the importance of diversifying investments and how this can mitigate risks in the market."
+            "pie": "Malkiel en Google: por qué no le ganas a la bolsa escogiendo acciones.",
+            "pie_en": "Malkiel at Google: why you don't beat the market by picking stocks."
           },
           {
             "id": "c3dgWQnBhO4",
@@ -23732,8 +23721,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Malkiel reflexiona sobre la evolución de su obra y la relevancia de la diversificación en el contexto actual.",
-            "pie_en": "Malkiel reflects on the evolution of his work and the relevance of diversification in the current context."
+            "pie": "Cincuenta años después de su libro, Malkiel lo vuelve a revisar.",
+            "pie_en": "Fifty years after his book, Malkiel goes over it again."
           },
           {
             "id": "2VpM2jjJvt4",
@@ -23746,8 +23735,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Malkiel ofrece herramientas para invertir con bajo riesgo.",
-            "pie_en": "Malkiel provides tools for low-risk investing."
+            "pie": "Diecisiete minutos con el autor sobre invertir sin perder el sueño.",
+            "pie_en": "Seventeen minutes with the author on investing without losing sleep."
           }
         ]
       },
@@ -24726,8 +24715,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "⚡ Cuando eliges las palabras adecuadas, puedes cambiar radicalmente cómo la gente percibe una idea o una propuesta.",
-            "pie": "Luntz comparte su experiencia sobre cómo las palabras pueden cambiar la percepción.",
-            "pie_en": "Luntz shares his experience on how words can change perception."
+            "pie": "Siete minutos con Luntz en el podcast del doctor Phil: una palabra cambia todo.",
+            "pie_en": "Seven minutes with Luntz on Dr. Phil's podcast: one word changes everything."
           },
           {
             "id": "COcVcMRu5x4",
@@ -24740,8 +24729,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Palmer analiza el impacto de las palabras en la comunicación.",
-            "pie_en": "Palmer analyzes the impact of words on communication."
+            "pie": "Una reseña de diez minutos, para ver si es para ti.",
+            "pie_en": "A ten-minute review, to see if it's for you."
           },
           {
             "id": "Hv2MVQQUDKQ",
@@ -24754,8 +24743,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Cómo las palabras influyen en la percepción.",
-            "pie_en": "The video explores how words influence perception."
+            "pie": "Nueve minutos: cómo una palabra cambia lo que el otro entiende.",
+            "pie_en": "Nine minutes: how one word changes what the other person hears."
           }
         ]
       },
@@ -25723,8 +25712,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "⚓ Las decisiones poderosas son el inicio de un cambio real.",
-            "pie": "El audiolibro ofrece estrategias para transformar la vida.",
-            "pie_en": "The audiobook offers strategies to transform life."
+            "pie": "Las ideas del libro en una hora, para oírlas en el camino.",
+            "pie_en": "The book's ideas in an hour, to hear on your way."
           },
           {
             "id": "cxHE58Q2NGQ",
@@ -25737,8 +25726,8 @@
             "relacion": "sustituye",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Un resumen de lecciones sobre el dominio personal.",
-            "pie_en": "A summary of lessons on personal mastery."
+            "pie": "Luis Ramos cuenta el libro como se lo contaría a un amigo. Primera parte.",
+            "pie_en": "Luis Ramos tells the book the way he'd tell a friend. Part one."
           },
           {
             "id": "5DI3W6J8Fb0",
@@ -25751,8 +25740,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "💫 Las decisiones construyen puentes: elige con sabiduría y verás el camino florecer.",
-            "pie": "El resumen anima a reflexionar sobre decisiones y sus consecuencias.",
-            "pie_en": "The summary encourages reflection on decisions and their consequences."
+            "pie": "El libro en dibujos, en diez minutos.",
+            "pie_en": "The book in drawings, in ten minutes."
           }
         ]
       },
@@ -26737,8 +26726,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "En este podcast, Little ofrece una visión profunda sobre las peleas reales de Bruce Lee y su impacto en el arte marcial.",
-            "pie_en": "In this podcast, Little offers a deep insight into Bruce Lee's real fights and their impact on martial arts."
+            "pie": "Las peleas de verdad de Bruce Lee, según quien leyó sus cuadernos.",
+            "pie_en": "Bruce Lee's real fights, from the man who read his notebooks."
           },
           {
             "id": "SpqNW4uJPSQ",
@@ -26751,8 +26740,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Little comparte su experiencia y reflexiones sobre Bruce Lee.",
-            "pie_en": "Little shares his experiences and reflections on Bruce Lee."
+            "pie": "John Little platica quién era Bruce Lee lejos de la cámara. Primera parte.",
+            "pie_en": "John Little on who Bruce Lee was away from the camera. Part one."
           },
           {
             "id": "4OzzTwH3TkY",
@@ -26765,8 +26754,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Little reflexiona sobre el legado de Bruce Lee y su influencia en el cine y las artes marciales.",
-            "pie_en": "Little reflects on Bruce Lee's legacy and his influence on cinema and martial arts."
+            "pie": "Segunda parte: lo que Bruce Lee le dejó al cine y a las artes marciales.",
+            "pie_en": "Part two: what Bruce Lee left to film and martial arts."
           }
         ]
       },
@@ -27737,8 +27726,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "🌌 La fama es efímera, pero los valores perduran.",
-            "pie": "Alzamora reflexiona sobre el esfuerzo y sacrificio detrás del éxito de Nadal.",
-            "pie_en": "Alzamora reflects on the effort and sacrifice behind Nadal's success."
+            "pie": "Seis minutos: un lector cuenta lo que hay detrás de cada trofeo de Nadal.",
+            "pie_en": "Six minutes: a reader on what's behind each of Nadal's trophies."
           },
           {
             "id": "fSILFT14HFU",
@@ -27751,8 +27740,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🪞 ¿Qué enseñanzas nos brinda la familia en el camino hacia el éxito?",
-            "pie": "El booktrailer presenta la historia de Nadal y su familia.",
-            "pie_en": "The book trailer presents the story of Nadal and his family."
+            "pie": "El libro en cuatro minutos, como si fuera película.",
+            "pie_en": "The book in four minutes, as if it were a movie."
           },
           {
             "id": "WjnOz7jv1KY",
@@ -27765,8 +27754,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Una conversación entre Nadal y Carlin que explora su relación y el impacto de la familia en su vida.",
-            "pie_en": "A conversation between Nadal and Carlin that explores their relationship and the impact of family on his life."
+            "pie": "Nadal y John Carlin, quien escribió el libro, platican de la familia.",
+            "pie_en": "Nadal and John Carlin, who wrote the book, talk about family."
           }
         ]
       },
@@ -28670,8 +28659,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🌱 Cultiva el autocontrol y observa cómo se transforma tu vida.",
-            "pie": "Un resumen que destaca la importancia del autocontrol y la autodisciplina en el desarrollo personal según Murphy.",
-            "pie_en": "A summary highlighting the importance of self-control and self-discipline in personal development according to Murphy."
+            "pie": "El libro que un jugador leía en la banca a medio partido, en diecinueve minutos.",
+            "pie_en": "The book a player was reading on the bench mid-game, in nineteen minutes."
           },
           {
             "id": "fgn3871_hQM",
@@ -28684,8 +28673,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🔁 Cuando aprendes a cultivar el autocontrol, descubres que es el cimiento sobre el cual se construye un rendimiento realmente excepcional.",
-            "pie": "Exploran cómo la excelencia interior se relaciona con el desarrollo personal y el autocontrol en la vida diaria.",
-            "pie_en": "They explore how inner excellence relates to personal development and self-control in daily life."
+            "pie": "Un club de lectura se sienta a platicar el libro. Siéntate con ellos.",
+            "pie_en": "A book club sits down to talk about it. Join them."
           },
           {
             "id": "fO1m8S1tAXU",
@@ -28698,8 +28687,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Jim Murphy habla sobre su filosofía de excelencia interior y hábitos de éxito en el deporte y los negocios.",
-            "pie_en": "Jim Murphy discusses his philosophy of inner excellence and success habits in sports and business."
+            "pie": "El autor: seis claves para cuando todo se juega en un momento.",
+            "pie_en": "The author: six keys for when everything rides on one moment."
           }
         ]
       },
@@ -29715,8 +29704,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "⚡ La autodisciplina es el cimiento del crecimiento personal.",
-            "pie": "Meadows comparte hábitos y reflexiones sobre la autodisciplina, aplicando conceptos del libro.",
-            "pie_en": "Meadows shares habits and reflections on self-discipline, applying concepts from the book."
+            "pie": "Una semana del libro, la quince, leída en voz alta.",
+            "pie_en": "One week of the book, number fifteen, read aloud."
           },
           {
             "id": "Bho0DR9KExs",
@@ -29729,23 +29718,12 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Una reseña de otro libro de Meadows sobre motivación y éxito.",
-            "pie_en": "A review of another book by Meadows on motivation and success."
-          },
-          {
-            "id": "fL10jZ3A3OM",
-            "titulo": "MARTIN MEADOWS   Santo Tomas",
-            "canal": "pixnmopix",
-            "dur": 2783,
-            "armonia": 3,
-            "rol": "resonar",
-            "tipo": "autor_habla",
-            "relacion": "acompana",
-            "idioma": "en",
-            "frase_eco": "",
-            "pie": "Martin Meadows relata su experiencia en un campo de prisioneros.",
-            "pie_en": "Martin Meadows recounts his experience in a prisoner camp."
+            "pie": "Tres minutos sobre otro libro del mismo autor: pensar más en grande.",
+            "pie_en": "Three minutes on another book by the same author: thinking bigger."
           }
+        ],
+        "fuera": [
+          "fL10jZ3A3OM"
         ]
       },
       "_musica": {
@@ -30718,8 +30696,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🕊️ La simplicidad no es la ausencia de complejidad, sino su manejo hábil.",
-            "pie": "Un análisis profundo de las leyes de la simplicidad que invita a reflexionar sobre su aplicación.",
-            "pie_en": "A deep analysis of the laws of simplicity that invites reflection on their application."
+            "pie": "En este podcast mexicano platican media hora de las leyes de Maeda.",
+            "pie_en": "A Mexican podcast spends half an hour on Maeda's laws."
           },
           {
             "id": "q1Er5U1r4yw",
@@ -30732,8 +30710,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "📖 ¿Qué aspectos de tu vida se beneficiarían de un enfoque más simple?",
-            "pie": "Una conversación sobre cómo aplicar las leyes de la simplicidad en el diseño y la vida diaria.",
-            "pie_en": "A conversation about how to apply the laws of simplicity in design and daily life."
+            "pie": "Dieciocho minutos para usar las leyes en tu casa, no solo en el diseño.",
+            "pie_en": "Eighteen minutes on using the laws at home, not just in design."
           },
           {
             "id": "BkOlrKqLwMg",
@@ -30746,8 +30724,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Maeda comparte su visión sobre la intersección entre tecnología y diseño.",
-            "pie_en": "Maeda shares his vision on the intersection of technology and design."
+            "pie": "El propio Maeda: tecnología que se parezca más a la gente.",
+            "pie_en": "Maeda himself: technology that's more like people."
           }
         ]
       },
@@ -31757,8 +31735,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "⚓ Solo a través del perdón encontramos la paz que buscamos.",
-            "pie": "Livingston reflexiona sobre el perdón y su importancia en la vida.",
-            "pie_en": "Livingston reflects on forgiveness and its importance in life."
+            "pie": "El autor habla del perdón con Shania Twain, la cantante.",
+            "pie_en": "The author talks about forgiveness with Shania Twain, the singer."
           },
           {
             "id": "CMX6mLlgye4",
@@ -31771,8 +31749,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "💠 ¿Qué papel juegan tus relaciones en tu bienestar?",
-            "pie": "Livingston plantea preguntas sobre lo que realmente valoramos en nuestras relaciones y su impacto en nuestra felicidad.",
-            "pie_en": "Livingston raises questions about what we truly value in our relationships and their impact on our happiness."
+            "pie": "Tres cosas que tiene la gente contenta. Menos de un minuto.",
+            "pie_en": "Three things happy people have. Under a minute."
           },
           {
             "id": "YVpytJezSKo",
@@ -31785,8 +31763,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "El video analiza la historia de adopción de Livingston.",
-            "pie_en": "The video analyzes Livingston's adoption story."
+            "pie": "El autor supo de grande que era adoptado y salió a buscar. Aquí lo cuentan.",
+            "pie_en": "The author learned as an adult that he was adopted, and went looking. Here's the story."
           }
         ]
       },
@@ -32769,8 +32747,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🗺️ ¿Qué sueños has dejado de lado por miedo a ser tú mismo?",
-            "pie": "Percy habla sobre la importancia de aprovechar el momento y soñar con lo que queremos hacer en la vida.",
-            "pie_en": "Percy talks about the importance of seizing the moment and dreaming about what we want to do in life."
+            "pie": "Allan Percy es Francesc Miralles. Aquí platica de soñar y de hacerlo hoy.",
+            "pie_en": "Allan Percy is Francesc Miralles. Here he talks about dreaming, and doing it today."
           }
         ]
       },
@@ -33746,22 +33724,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🌊 Levanta la mirada y observa el desafío frente a ti. ¿Qué oportunidad se esconde detrás de esa adversidad?",
-            "pie": "Cómo convertir problemas en oportunidades.",
-            "pie_en": "The video invites reflection on how to turn problems into opportunities."
-          },
-          {
-            "id": "dLGv2y7Y-ro",
-            "titulo": "Heroic Interview: The Obstacle Is the Way with Ryan Holiday",
-            "canal": "Brian Johnson",
-            "dur": 1719,
-            "armonia": 7,
-            "rol": "profundizar",
-            "tipo": "autor_habla",
-            "relacion": "acompana",
-            "idioma": "en",
-            "frase_eco": "",
-            "pie": "Ryan Holiday comparte historias que ilustran cómo enfrentar la adversidad.",
-            "pie_en": "Ryan Holiday shares stories that illustrate how to face adversity."
+            "pie": "Tres minutos para voltear un problema y verle el otro lado.",
+            "pie_en": "Three minutes to turn a problem over and see its other side."
           },
           {
             "id": "zC7K-yja05M",
@@ -33774,9 +33738,12 @@
             "relacion": "sustituye",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Un resumen que presenta las ideas centrales del libro.",
-            "pie_en": "A summary that presents the central ideas of the book."
+            "pie": "¿Vale la pena leerlo? Un lector contesta en siete minutos.",
+            "pie_en": "Is it worth reading? A reader answers in seven minutes."
           }
+        ],
+        "fuera": [
+          "dLGv2y7Y-ro"
         ]
       },
       "_musica": {
@@ -34761,8 +34728,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🪞 La Acción Mental es el primer paso hacia la manifestación material.",
-            "pie": "Marypaz explica cómo la mente afecta la realidad y la importancia del autocontrol.",
-            "pie_en": "Marypaz explains how the mind affects reality and the importance of self-control."
+            "pie": "El capítulo seis, leído y explicado: lo que puede un pensamiento.",
+            "pie_en": "Chapter six, read and explained: what a thought can do."
           },
           {
             "id": "Yyc7ckxdsfs",
@@ -34775,8 +34742,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Marypaz aborda el autocontrol y su relación con la creación de nuestra vida.",
-            "pie_en": "Marypaz addresses self-control and its relationship with creating our lives."
+            "pie": "El capítulo dos, con calma: qué te hace ser tú.",
+            "pie_en": "Chapter two, slowly: what makes you, you."
           },
           {
             "id": "jPwmPhrpQr4",
@@ -34789,8 +34756,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Troward reflexiona sobre la ciencia mental y su impacto en la realidad.",
-            "pie_en": "Troward reflects on mental science and its impact on reality."
+            "pie": "Las conferencias completas, de 1904, leídas en tres horas.",
+            "pie_en": "The complete lectures, from 1904, read in three hours."
           }
         ]
       },
@@ -35754,8 +35721,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🕊️ No ganar una discusión es el primer paso hacia la conexión.",
-            "pie": "Fisher comparte cómo enfrentar conversaciones difíciles puede transformar nuestras relaciones.",
-            "pie_en": "Fisher shares how facing difficult conversations can transform our relationships."
+            "pie": "Fisher, que es abogado, te enseña a hablar claro cuando te tiembla la voz.",
+            "pie_en": "Fisher, a trial lawyer, shows you how to speak clearly when your voice shakes."
           },
           {
             "id": "J2-lC70KsbQ",
@@ -35768,8 +35735,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Fisher habla sobre la importancia de la comunicación en nuestras vidas y su nuevo libro.",
-            "pie_en": "Fisher talks about the importance of communication in our lives and his new book."
+            "pie": "El autor presenta su libro: la siguiente plática es la que cuenta.",
+            "pie_en": "The author introduces his book: the next conversation is the one that counts."
           },
           {
             "id": "ZUCB3M_1Qp4",
@@ -35782,8 +35749,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Mel Robbins explora técnicas de comunicación efectivas, guiadas por Fisher.",
-            "pie_en": "Mel Robbins explores effective communication techniques, guided by Fisher."
+            "pie": "Mel Robbins y Fisher: qué decir cuando la plática se pone difícil.",
+            "pie_en": "Mel Robbins and Fisher: what to say when the talk gets hard."
           }
         ]
       },
@@ -36740,8 +36707,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "🕊️ ¿Qué creencias te están limitando hoy?",
-            "pie": "KENSO explora la importancia de cuestionar creencias.",
-            "pie_en": "KENSO explores the importance of questioning beliefs."
+            "pie": "Una hora para dudar tantito de lo que ya dabas por hecho.",
+            "pie_en": "An hour to doubt, just a little, what you took for granted."
           },
           {
             "id": "R8y50TsMuys",
@@ -36754,8 +36721,8 @@
             "relacion": "sustituye",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Un resumen que toca la necesidad de repensar nuestras creencias.",
-            "pie_en": "A summary that touches on the need to rethink our beliefs."
+            "pie": "Diecisiete minutos: cambiar de opinión también es avanzar.",
+            "pie_en": "Seventeen minutes: changing your mind is progress too."
           },
           {
             "id": "32vr8qeSP1M",
@@ -36768,8 +36735,8 @@
             "relacion": "sustituye",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Un audiolibro que resume el contenido del libro.",
-            "pie_en": "An audiobook that summarizes the content of the book."
+            "pie": "El resumen para oír, en dieciocho minutos.",
+            "pie_en": "The summary to listen to, in eighteen minutes."
           }
         ]
       },
@@ -37757,8 +37724,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "💫 Simplicidad es la clave: menos cosas, más espacio para vivir.",
-            "pie": "Sasaki explora el minimalismo en profundidad.",
-            "pie_en": "Sasaki explores minimalism in depth."
+            "pie": "El autor en la Japan Society, contando cómo se quedó con tan poco.",
+            "pie_en": "The author at the Japan Society, telling how he ended up with so little."
           },
           {
             "id": "LnmkreQE8UQ",
@@ -37771,8 +37738,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "💠 La verdadera felicidad se encuentra en lo simple, no en lo abundante.",
-            "pie": "Cómo el minimalismo transforma la vida.",
-            "pie_en": "The video shares how minimalism transforms life."
+            "pie": "Qué cambia en la cabeza cuando se vacía el clóset.",
+            "pie_en": "What changes in your head when the closet empties."
           },
           {
             "id": "XOXf8TKNliU",
@@ -37785,8 +37752,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🏛️ ¿Qué pasaría si vaciaras un rincón de tu casa hoy?",
-            "pie": "Sasaki habla sobre su vida minimalista.",
-            "pie_en": "Sasaki talks about his minimalist life."
+            "pie": "Ocho minutos con el minimalista más famoso de Japón.",
+            "pie_en": "Eight minutes with Japan's most famous minimalist."
           }
         ]
       },
@@ -38821,8 +38788,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "La presentación sobre 'Ganbatte' ofrece un contexto sobre la filosofía de perseverancia.",
-            "pie_en": "The presentation on 'Ganbatte' provides context on the philosophy of perseverance."
+            "pie": "En una biblioteca universitaria de Malasia también platican de este libro.",
+            "pie_en": "At a university library in Malaysia they talk about this book too."
           },
           {
             "id": "BKUeLhvUN9c",
@@ -38835,23 +38802,12 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🪞 La filosofía ganbatte transforma los obstáculos en aprendizajes.",
-            "pie": "Mancini comparte su viaje de superación.",
-            "pie_en": "Mancini shares his journey of overcoming."
-          },
-          {
-            "id": "ca2g_6RJwiY",
-            "titulo": "IKIGAI - Hector Gracia & Albert Liebermann",
-            "canal": "Shriharsh Kaushik",
-            "dur": 381,
-            "armonia": 6,
-            "rol": "abrir",
-            "tipo": "resumen",
-            "relacion": "invita",
-            "idioma": "en",
-            "frase_eco": "🎌 En Japón no te desean suerte. Te dicen algo mejor: haz lo tuyo, y sigue.",
-            "pie": "Reseña breve de Ikigai, el libro de Héctor García y Albert Liebermann sobre la felicidad de mantenerse ocupado con sentido.",
-            "pie_en": "Short review of Ikigai, Héctor García and Albert Liebermann's book on the happiness of staying busy with purpose."
+            "pie": "Once minutos sobre caerse, levantarse y encontrar otra puerta.",
+            "pie_en": "Eleven minutes on falling, getting up and finding another door."
           }
+        ],
+        "fuera": [
+          "ca2g_6RJwiY"
         ]
       },
       "_musica": {
@@ -39825,8 +39781,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🔍 La misión colosal define la grandeza de un visionario.",
-            "pie": "Jorgenson explica cómo la misión impulsa a los fundadores exitosos.",
-            "pie_en": "Jorgenson explains how mission drives successful founders."
+            "pie": "El autor juntó años de frases de Musk. Aquí cuenta qué encontró.",
+            "pie_en": "The author gathered years of Musk's words. Here he tells what he found."
           },
           {
             "id": "nqiuSshC9GA",
@@ -39839,8 +39795,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Eric Jorgenson comparte cómo Elon Musk piensa y actúa.",
-            "pie_en": "Eric Jorgenson shares how Elon Musk thinks and acts."
+            "pie": "Un lector de biografías explica cómo piensa Musk.",
+            "pie_en": "A man who reads biographies for a living explains how Musk thinks."
           },
           {
             "id": "XhM7_cMeloY",
@@ -39853,8 +39809,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🔍 La misión colosal define la grandeza de un visionario.",
-            "pie": "Jorgenson comparte lecciones sobre la mentalidad de misión colosal y cómo aplicarlas en la vida diaria.",
-            "pie_en": "Jorgenson shares lessons on the colossal mission mindset and how to apply it in daily life."
+            "pie": "El autor platica con un club de dueños de Tesla.",
+            "pie_en": "The author talks with a club of Tesla owners."
           }
         ]
       },
@@ -40823,8 +40779,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🌿 La riqueza mental es la capacidad de ver el mundo con claridad y sin nublar el propósito.",
-            "pie": "Bloom profundiza en los cinco tipos de riqueza.",
-            "pie_en": "Bloom delves into the five types of wealth."
+            "pie": "Bloom en Google: el dinero es una de cinco, y no la primera.",
+            "pie_en": "Bloom at Google: money is one of five, and not the first."
           },
           {
             "id": "kNHtdBvgAN8",
@@ -40837,8 +40793,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Bloom comparte consejos prácticos sobre cómo construir riqueza en la vida.",
-            "pie_en": "Bloom shares practical advice on how to build wealth in life."
+            "pie": "Cinco minutos en la tele: qué más cuenta como riqueza.",
+            "pie_en": "Five minutes on TV: what else counts as wealth."
           },
           {
             "id": "YNavxaDNUGQ",
@@ -40851,8 +40807,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Bloom ofrece una nueva perspectiva sobre el éxito.",
-            "pie_en": "Bloom offers a new perspective on success."
+            "pie": "Veintiún minutos en un escenario sobre la vida que sí quieres.",
+            "pie_en": "Twenty-one minutes on stage about the life you do want."
           }
         ]
       },
@@ -41854,8 +41810,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🔁 ¿Por qué el amor se siente más auténtico en la soledad?",
-            "pie": "Osho explora cómo la soledad puede enriquecer la experiencia del amor.",
-            "pie_en": "Osho explores how solitude can enrich the experience of love."
+            "pie": "Cuatro pasos hacia el amor, dichos despacio.",
+            "pie_en": "Four steps toward love, said slowly."
           },
           {
             "id": "hFt47b4qxjk",
@@ -41868,8 +41824,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Reflexiones sobre la espiritualidad y la conexión.",
-            "pie_en": "Reflections on spirituality and connection that complement the pursuit of freedom and love in Osho's work."
+            "pie": "Osho habla de Lao Tse. Para oírlo sin hacer otra cosa.",
+            "pie_en": "Osho on Lao Tzu. To hear while doing nothing else."
           },
           {
             "id": "LS3XyMiZ3ZI",
@@ -41882,8 +41838,8 @@
             "relacion": "sustituye",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Osho habla sobre la libertad de ser uno mismo.",
-            "pie_en": "Osho speaks about the freedom to be oneself."
+            "pie": "Hora y media sobre soltar a quien crees que eres.",
+            "pie_en": "An hour and a half on letting go of who you think you are."
           }
         ]
       },
@@ -42874,8 +42830,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🕊️ Presentarte con confianza en eventos de networking puede parecer un desafío, pero identificar las barreras que te detienen es el primer paso hacia el éxito.",
-            "pie": "Helen destaca las superpotencias de los introvertidos en el networking.",
-            "pie_en": "Helen highlights the superpowers of introverts in networking."
+            "pie": "Lo que todos creen de los introvertidos está al revés, dice la autora.",
+            "pie_en": "Everyone has introverts backwards, says the author."
           },
           {
             "id": "lXQEVr5jpA4",
@@ -42888,8 +42844,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🕊️ Presentarte con confianza en eventos de networking puede parecer un desafío, pero identificar las barreras que te detienen es el primer paso hacia el éxito.",
-            "pie": "Helen comparte estrategias para que los introvertidos se presenten con confianza en networking.",
-            "pie_en": "Helen shares strategies for introverts to present themselves confidently in networking."
+            "pie": "La presentación del libro: cómo saludar sin querer salir corriendo.",
+            "pie_en": "The book launch: how to say hello without wanting to run."
           },
           {
             "id": "mTPX7nOEE-k",
@@ -42902,8 +42858,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🪞 Cada contacto es una oportunidad para crecer y aprender.",
-            "pie": "Helen habla sobre las fortalezas de los introvertidos en el networking.",
-            "pie_en": "Helen talks about the strengths of introverts in networking."
+            "pie": "Media hora con la autora: escuchar también es saber conectar.",
+            "pie_en": "Half an hour with the author: listening is a way of connecting too."
           }
         ]
       },
@@ -43881,8 +43837,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "💡 El tiempo es un recurso precioso; úsalo sabiamente y deja huella.",
-            "pie": "Randy Pausch comparte su visión sobre la vida y el legado en su última lección.",
-            "pie_en": "Randy Pausch shares his vision of life and legacy in his final lesson."
+            "pie": "La clase completa. Al final dice para quién era en realidad.",
+            "pie_en": "The full lecture. At the end he says who it was really for."
           },
           {
             "id": "trMSLXYjNf4",
@@ -43895,8 +43851,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🌊 Detente un momento. Respira y siente la gratitud por lo que has logrado hasta ahora.",
-            "pie": "En esta entrevista, Pausch reflexiona sobre su vida y cómo aprovechar cada momento.",
-            "pie_en": "In this interview, Pausch reflects on his life and how to make the most of every moment."
+            "pie": "Diez minutos de entrevista, para quien no tiene una hora.",
+            "pie_en": "Ten minutes of interview, for when you don't have an hour."
           },
           {
             "id": "j-a7LRwqwNw",
@@ -43909,8 +43865,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Este especial de ABC presenta a Pausch y su legado.",
-            "pie_en": "This ABC special features Pausch and his legacy."
+            "pie": "El especial que pasó por la tele en abril de 2008.",
+            "pie_en": "The special that aired on TV in April 2008."
           }
         ]
       },
@@ -44898,8 +44854,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "⚡ Transformar el estrés en una herramienta para el crecimiento es clave.",
-            "pie": "Nerurkar explica cómo el estrés puede ser un motor de crecimiento.",
-            "pie_en": "Nerurkar explains how stress can be a driver of growth."
+            "pie": "Por qué «relájate» no sirve, y qué sí.",
+            "pie_en": "Why \"just relax\" doesn't work, and what does."
           },
           {
             "id": "CuCptHYw_-c",
@@ -44912,8 +44868,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🧭 La regla de resiliencia de 2 cambios a la vez marca la diferencia.",
-            "pie": "Nerurkar detalla la diferencia entre tipos de estrés.",
-            "pie_en": "Nerurkar details the difference between types of stress."
+            "pie": "Hay un estrés que ayuda y otro que no. Nueve minutos para distinguirlos.",
+            "pie_en": "Some stress helps and some doesn't. Nine minutes to tell them apart."
           },
           {
             "id": "bfEg7EWtrIw",
@@ -44926,8 +44882,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🌊 ¿Cuántas veces has sentido que el estrés te controla en lugar de ser tú quien lo maneja?",
-            "pie": "Nerurkar plantea preguntas sobre el estrés que invitan a la reflexión.",
-            "pie_en": "Nerurkar poses questions about stress that invite reflection."
+            "pie": "Cinco cambios chiquitos, en seis minutos de tele.",
+            "pie_en": "Five small changes, in six minutes of TV."
           }
         ]
       },
@@ -45944,8 +45900,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🕊️ La innovación comienza cuando eliminamos lo innecesario.",
-            "pie": "McNeill desglosa su algoritmo de cinco pasos para eliminar fricciones y acelerar el crecimiento.",
-            "pie_en": "McNeill breaks down his five-step algorithm to eliminate friction and accelerate growth."
+            "pie": "Cinco pasos, y el primero es dudar de la regla.",
+            "pie_en": "Five steps, and the first is to doubt the rule."
           },
           {
             "id": "o1Z_PzdsFZY",
@@ -45958,8 +45914,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "📖 Al abordar cualquier proceso, recordar que la simplificación es el primer paso que nos conduce a la excelencia operativa.",
-            "pie": "En esta charla, McNeill revela cómo la simplicidad es clave para el crecimiento en Tesla.",
-            "pie_en": "In this talk, McNeill reveals how simplicity is key to growth at Tesla."
+            "pie": "Fue presidente de Tesla: lo más sencillo casi siempre gana.",
+            "pie_en": "He was Tesla's president: the simplest thing almost always wins."
           },
           {
             "id": "FV6_cWuxVmk",
@@ -45972,8 +45928,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "McNeill comparte cómo cuestionar el status quo puede transformar tu enfoque en los negocios.",
-            "pie_en": "McNeill shares how questioning the status quo can transform your business approach."
+            "pie": "Qué pasa cuando preguntas «¿y esto para qué?» en una empresa enorme.",
+            "pie_en": "What happens when you ask \"what is this for?\" at a huge company."
           }
         ]
       },
@@ -46932,8 +46888,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🌱 La autoobservación es el camino hacia la libertad personal.",
-            "pie": "Osho habla sobre la meditación como un camino hacia la dicha.",
-            "pie_en": "Osho speaks about meditation as a path to bliss."
+            "pie": "Diez minutos de Osho sobre sentarse en silencio.",
+            "pie_en": "Ten minutes of Osho on sitting in silence."
           },
           {
             "id": "4Z3dOvEM0Kw",
@@ -46946,8 +46902,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🕊️ ¿Qué te impide estar presente en el aquí y ahora?",
-            "pie": "Osho discute la verdad y la experiencia de la existencia.",
-            "pie_en": "Osho discusses truth and the experience of existence."
+            "pie": "Osho, despacio: ver las cosas como son.",
+            "pie_en": "Osho, slowly: seeing things as they are."
           },
           {
             "id": "UQH_Hy2syDI",
@@ -46960,8 +46916,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "El video aborda la conciencia desde un enfoque analítico.",
-            "pie_en": "The video addresses awareness from an analytical approach."
+            "pie": "El que analiza y el que solo mira: ¿cuál eres ahorita?",
+            "pie_en": "The one who analyzes and the one who just watches: which are you right now?"
           }
         ]
       },
@@ -47956,22 +47912,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "⚓ La mente es el origen del sufrimiento humano.",
-            "pie": "Explora cómo el ego alimenta el sufrimiento.",
-            "pie_en": "He explores how the ego fuels suffering."
-          },
-          {
-            "id": "yZbzzRXWU2Y",
-            "titulo": "✔️ECKHART TOLLE ENTREVISTA  \"EL PODER DEL AHORA\" (PARTE 1)  -  ECKHART TOLLE EN ESPAÑOL✔️",
-            "canal": "Sophia Sapiencia",
-            "dur": 1321,
-            "armonia": 8,
-            "rol": "resonar",
-            "tipo": "autor_habla",
-            "relacion": "acompana",
-            "idioma": "es",
-            "frase_eco": "🏛️ El ahora es el umbral de la iluminación espiritual.",
-            "pie": "Tolle comparte su visión sobre el poder del ahora.",
-            "pie_en": "Tolle shares his vision on the power of now."
+            "pie": "Tolle, en español: a la mente no le gusta el ahora.",
+            "pie_en": "Tolle, in Spanish: the mind doesn't like the now."
           },
           {
             "id": "1QsBeYUww_A",
@@ -47984,9 +47926,12 @@
             "relacion": "sustituye",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Un resumen que ofrece técnicas para vivir en el presente.",
-            "pie_en": "A summary that offers techniques for living in the present."
+            "pie": "El libro resumido para oírlo, en poco más de una hora.",
+            "pie_en": "The book summed up to listen to, in a bit over an hour."
           }
+        ],
+        "fuera": [
+          "yZbzzRXWU2Y"
         ]
       },
       "_musica": {
@@ -49005,8 +48950,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "💫 La pasión sin perseverancia es un sueño efímero. Cultiva ambos para el éxito.",
-            "pie": "Duckworth explica cómo la perseverancia y la pasión son claves para el éxito.",
-            "pie_en": "Duckworth explains how perseverance and passion are key to success."
+            "pie": "Daba matemáticas en secundaria. Los que llegaban lejos eran los tercos.",
+            "pie_en": "She taught middle-school math. The ones who went far were the stubborn ones."
           },
           {
             "id": "W-ONEAcBeTk",
@@ -49019,8 +48964,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Duckworth explora la ciencia detrás del éxito y la perseverancia.",
-            "pie_en": "Duckworth explores the science behind success and perseverance."
+            "pie": "Duckworth en Google, con más tiempo: de dónde sale la constancia.",
+            "pie_en": "Duckworth at Google, with more time: where persistence comes from."
           },
           {
             "id": "19CS4L8v4TE",
@@ -49033,8 +48978,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Duckworth habla sobre su libro y la importancia de la tenacidad en el éxito, ofreciendo consejos prácticos.",
-            "pie_en": "Duckworth talks about her book and the importance of tenacity in success, offering practical advice."
+            "pie": "Cuándo seguir y cuándo soltar, según la autora.",
+            "pie_en": "When to keep going and when to let go, according to the author."
           }
         ]
       },
@@ -50026,8 +49971,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🛡️ La cooperación es el hilo que teje nuestra historia evolutiva.",
-            "pie": "Wright explica cómo la cooperación ha guiado nuestra evolución cultural y moral.",
-            "pie_en": "Wright explains how cooperation has guided our cultural and moral evolution."
+            "pie": "La historia como un juego donde los dos pueden ganar.",
+            "pie_en": "History as a game both sides can win."
           },
           {
             "id": "S3FJ045uVmU",
@@ -50040,8 +49985,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🔮 La historia es un espejo donde reflejamos nuestra moralidad en acción.",
-            "pie": "Wright y Fukuyama discuten el progreso humano y la cooperación.",
-            "pie_en": "Wright and Fukuyama discuss human progress and cooperation."
+            "pie": "Wright y Francis Fukuyama: ¿la historia va hacia algún lado?",
+            "pie_en": "Wright and Francis Fukuyama: is history going anywhere?"
           },
           {
             "id": "SBbKNaFsDhI",
@@ -50054,8 +49999,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Wright explora la cooperación y la moralidad.",
-            "pie_en": "Wright explores cooperation and morality."
+            "pie": "Una hora de plática sobre por qué nos ayudamos.",
+            "pie_en": "An hour of talk on why we help each other."
           }
         ]
       },
@@ -51033,8 +50978,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "En esta charla, Tracey explora cómo el nervio vago actúa como freno biológico para la inflamación.",
-            "pie_en": "In this talk, Tracey explores how the vagus nerve acts as a biological brake on inflammation."
+            "pie": "El neurocirujano que descubrió el freno de la inflamación lo explica.",
+            "pie_en": "The neurosurgeon who found inflammation's brake explains it."
           },
           {
             "id": "pOplfZdm4Mw",
@@ -51047,8 +50992,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "🔮 ¿Cómo puedes activar tu nervio vago hoy?",
-            "pie": "Tracey ofrece estrategias para equilibrar el nervio vago y mejorar la salud emocional.",
-            "pie_en": "Tracey offers strategies to balance the vagus nerve and improve emotional health."
+            "pie": "Menos de un minuto con el doctor Tracey, en español.",
+            "pie_en": "Under a minute with Dr. Tracey, in Spanish."
           },
           {
             "id": "lA9_09PgJiU",
@@ -51061,8 +51006,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Tracey habla sobre la inflamación como reflejo del estrés constante.",
-            "pie_en": "Tracey discusses inflammation as a reflection of constant stress."
+            "pie": "Tres minutos: qué le hace al cuerpo el estrés que no se va.",
+            "pie_en": "Three minutes: what stress that won't leave does to the body."
           }
         ]
       },
@@ -52027,8 +51972,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "📖 ¿Qué poder tiene el lenguaje para forjar sociedades complejas?",
-            "pie": "Harari explica cómo el lenguaje y las narrativas han permitido la cooperación humana a gran escala.",
-            "pie_en": "Harari explains how language and narratives have enabled large-scale human cooperation."
+            "pie": "Un chimpancé no te da su plátano a cambio de una promesa. Nosotros sí.",
+            "pie_en": "A chimp won't give you its banana in exchange for a promise. We would."
           },
           {
             "id": "CSbx5SI960I",
@@ -52041,8 +51986,8 @@
             "relacion": "sustituye",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Un resumen animado que toca los temas centrales de 'Sapiens'.",
-            "pie_en": "An animated summary that touches on the central themes of 'Sapiens'."
+            "pie": "Setenta mil años en siete minutos de dibujos.",
+            "pie_en": "Seventy thousand years in seven minutes of drawings."
           },
           {
             "id": "_TbJU3MgA_E",
@@ -52055,8 +52000,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Harari reflexiona sobre el poder de las historias, un tema clave en 'Sapiens'.",
-            "pie_en": "Harari reflects on the power of stories, a key theme in 'Sapiens'."
+            "pie": "Harari platica una hora sobre las historias que nos creemos juntos.",
+            "pie_en": "Harari spends an hour on the stories we believe together."
           }
         ]
       },
@@ -53048,8 +52993,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🔮 Las emociones son construcciones del momento, no reacciones predefinidas en el cerebro.",
-            "pie": "La Dra. Barrett explica cómo nuestras emociones son construcciones.",
-            "pie_en": "Dr. Barrett explains how our emotions are constructions."
+            "pie": "Tus emociones no te pasan: tu cerebro las arma. Dieciséis minutos.",
+            "pie_en": "Your emotions don't happen to you: your brain builds them. Sixteen minutes."
           },
           {
             "id": "rKh4ED2ldQg",
@@ -53062,8 +53007,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "📖 La mente y el cerebro colaboran en la construcción de emociones.",
-            "pie": "Omar Navarro explora la simulación y la percepción.",
-            "pie_en": "Omar Navarro explores simulation and perception."
+            "pie": "¿Y si lo que ves es una adivinanza de tu cerebro? Siete minutos.",
+            "pie_en": "What if what you see is your brain's best guess? Seven minutes."
           },
           {
             "id": "lKMKfCCTi0c",
@@ -53076,8 +53021,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Un resumen de ideas del libro que puede despertar interés.",
-            "pie_en": "A summary of ideas from the book that may spark interest."
+            "pie": "Los apuntes de un lector, en once minutos.",
+            "pie_en": "A reader's notes, in eleven minutes."
           }
         ]
       },
@@ -54054,8 +53999,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🌱 Aprender de los desafíos fortalece nuestro liderazgo humano.",
-            "pie": "Camus presenta su libro y profundiza en un liderazgo basado en la humildad y autenticidad, alineado con el aprendizaje de desafíos.",
-            "pie_en": "Camus presents her book and delves into a leadership based on humility and authenticity, aligned with learning from challenges."
+            "pie": "La autora presenta su libro: mandar sin dejar de ser persona.",
+            "pie_en": "The author presents her book: leading without ceasing to be a person."
           },
           {
             "id": "dGSy-xMKLWc",
@@ -54068,8 +54013,8 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "🔮 La autenticidad en el liderazgo se construye desde la vulnerabilidad.",
-            "pie": "Camus habla sobre la autenticidad en el liderazgo.",
-            "pie_en": "Camus discusses authenticity in leadership."
+            "pie": "Media hora sobre ser jefe sin ponerse una máscara.",
+            "pie_en": "Half an hour on being the boss without wearing a mask."
           },
           {
             "id": "f-dJJiQE9aY",
@@ -54082,8 +54027,8 @@
             "relacion": "acompana",
             "idioma": "es",
             "frase_eco": "",
-            "pie": "Camus comparte su visión sobre el liderazgo, abriendo la puerta a reflexiones sobre autenticidad y vulnerabilidad.",
-            "pie_en": "Camus shares her vision of leadership, opening the door to reflections on authenticity and vulnerability."
+            "pie": "Una entrevista de radio en Chile, corta y sin prisa.",
+            "pie_en": "A radio interview in Chile, short and unhurried."
           }
         ]
       },
@@ -55056,16 +55001,16 @@
             "relacion": "invita",
             "idioma": "es",
             "frase_eco": "¿Qué te impide dedicarte plenamente a tus objetivos?",
-            "pie": "El video explora los pecados que impiden el éxito.",
-            "pie_en": "The video explores the sins that hinder success."
+            "pie": "Siete costumbres que te frenan sin que te des cuenta.",
+            "pie_en": "Seven habits that hold you back without you noticing."
           },
           {
             "id": "8KkKuTCFvzI",
             "titulo": "What Makes a Good Life? Lessons from the Longest Study on Happiness | Robert Waldinger | T",
             "canal": "TED",
             "dur": 0,
-            "pie": "Una charla luminosa sobre lo que de verdad importa: el eco de esta edición.",
-            "pie_en": "A luminous talk about what truly matters: this edition's echo.",
+            "pie": "Siguieron a 724 hombres durante 75 años para ver qué los hacía felices.",
+            "pie_en": "They followed 724 men for 75 years to see what made them happy.",
             "armonia": 5,
             "rol": "acompañar",
             "tipo": "charla",
@@ -55076,8 +55021,8 @@
             "titulo": "How to Make Stress Your Friend | Kelly McGonigal | TED",
             "canal": "TED",
             "dur": 0,
-            "pie": "Una charla luminosa sobre lo que de verdad importa: el eco de esta edición.",
-            "pie_en": "A luminous talk about what truly matters: this edition's echo.",
+            "pie": "Empieza con una confesión: llevaba años asustando a la gente con el estrés.",
+            "pie_en": "It starts with a confession: for years she had been scaring people about stress.",
             "armonia": 5,
             "rol": "acompañar",
             "tipo": "charla",
@@ -56062,8 +56007,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "📖 El poder de compartir nuestra historia se encuentra en su vulnerabilidad y en la conexión que crea con los demás.",
-            "pie": "En esta charla, Brené Brown explora la conexión humana y la vulnerabilidad.",
-            "pie_en": "In this talk, Brené Brown explores human connection and vulnerability."
+            "pie": "Cinco minutos sobre lo cansado que es querer ser perfecta.",
+            "pie_en": "Five minutes on how tiring it is to try to be perfect."
           },
           {
             "id": "iCvmsMzlF7o",
@@ -56076,8 +56021,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "🔮 La autenticidad es un acto de resistencia ante la perfección.",
-            "pie": "Brown profundiza en la vulnerabilidad y la conexión, temas centrales en 'Los regalos de la imperfección'.",
-            "pie_en": "Brown delves into vulnerability and connection, central themes in 'The Gifts of Imperfection'."
+            "pie": "Estudiaba qué une a la gente y acabó contando su propia terapia.",
+            "pie_en": "She studied what connects people and ended up telling about her own therapy."
           },
           {
             "id": "JdtlmlkddyI",
@@ -56090,8 +56035,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🌓 Las expectativas poco realistas son cadenas que limitan nuestra autenticidad.",
-            "pie": "Este discurso aborda la lucha con la autoestima y la autenticidad.",
-            "pie_en": "This speech addresses the struggle with self-esteem and authenticity."
+            "pie": "Veintitrés minutos para dejar de ponerte calificación.",
+            "pie_en": "Twenty-three minutes to stop grading yourself."
           }
         ]
       },
@@ -57122,8 +57067,8 @@
             "relacion": "invita",
             "idioma": "en",
             "frase_eco": "🔍 En cada negocio, siempre hay procesos que se pueden simplificar, y hoy es el momento perfecto para identificarlos.",
-            "pie": "Koch comparte lecciones sobre cómo la simplicidad es clave en los negocios.",
-            "pie_en": "Koch shares lessons on how simplicity is key in business."
+            "pie": "Tres minutos con el autor: hazlo más fácil y te van a buscar.",
+            "pie_en": "Three minutes with the author: make it easier and they'll come to you."
           },
           {
             "id": "L5MQKEhRnqU",
@@ -57136,8 +57081,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Koch explica su principio de estrella en negocios.",
-            "pie_en": "Koch explains his star principle in business."
+            "pie": "Qué tienen en común una hamburguesa y un mueble que armas tú.",
+            "pie_en": "What a burger and furniture you put together yourself have in common."
           },
           {
             "id": "RbBJczdJTA8",
@@ -57150,8 +57095,8 @@
             "relacion": "acompana",
             "idioma": "en",
             "frase_eco": "",
-            "pie": "Koch comparte sus reglas de vida y trabajo.",
-            "pie_en": "Koch shares his life and work rules."
+            "pie": "Las reglas de un señor que quiere trabajar una hora al día.",
+            "pie_en": "The rules of a man who wants to work one hour a day."
           }
         ]
       },

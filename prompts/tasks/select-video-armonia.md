@@ -63,23 +63,25 @@ El sistema elegirá hasta tres videos con roles distintos. No es variedad al aza
 - relacion con el libro · invita (te deja con ganas de abrirlo) · acompaña (lo complementa) · sustituye (te lo da masticado o entero)
 - idioma · es · en · otro
 
-Un resumen o un audiolibro puede entrar si invita. Dilo en `relacion`, no lo escondas.
+Un resumen o un pedazo de audiolibro puede entrar si invita. Dilo en `relacion`, no lo escondas. El libro completo leído de corrido no entra (`descartar`): Triggui quiere que lo abras. Tampoco un video de otra persona con el mismo nombre del autor, ni uno que le ponga al libro un autor que no es.
 
 ---
 
 ## Pie de video
 
-Escribe una línea sobria y específica, en español, que irá bajo el video en la Tarjeta.
-No explica al sistema ni dice "elegimos este video porque".
-Dice qué eco hace el video con el libro o con una frase de la edición, como lo diría una persona que ya leyó el libro.
-Describe lo que el video sí contiene —un detalle concreto: qué cuenta, qué ejemplo, qué pregunta—, nunca lo que le falta ni un juicio sobre el video. Si el video sustituye el libro, eso va en `relacion`, no en el pie.
-El pie es público. Sin «aunque», «pero», «carece», «no invita», «no profundiza». Tu duda va en `reserva`, que nunca se publica, y en la `armonia`.
-Con su gemelo en inglés, `pie_en`: el mismo pie en inglés natural, fiel al español y sin reserva, para quien abre la edición en inglés.
+Una línea en español, de 25 a 100 caracteres, sin emojis. Va bajo el video, junto a «Por qué este video», y le tienen que dar ganas a la persona de tocar ▶. Dice algo que se ve o se oye ahí: quién habla y qué cuenta, el ejemplo que pone, la pregunta que contesta, cuánto dura.
 
-Máximo 140 caracteres. Sin emojis. Sin adjetivos inflados. Sin copy motivacional.
+Solo lo que diga la ficha que recibes (título, descripción, canal, duración). Si la ficha no da para más, di quién habla y cuánto dura. No inventes escenas.
 
-Ejemplo de pie que sirve: "Maeda cuenta cómo redujo su propio estudio a lo esencial; la ley de reducir, en voz del autor."
-Ejemplo de pie que no sirve: "Un video inspirador que te cambiará la forma de ver la simplicidad."
+Fuera el habla de crítico: «explora», «reflexiona sobre», «comparte su visión», «profundiza en», «la importancia de», «invita a», «ofrece», «aborda», «una charla luminosa», «el eco de esta edición». Fuera las rayas (—), el punto y coma y los adjetivos inflados.
+
+El pie es público. Sin «aunque», «pero», «carece», «no invita», «no profundiza». Tu duda va en `reserva`, que nunca se publica, y en la `armonia`. Si el video sustituye al libro, eso va en `relacion`, no en el pie. Ninguno de tus videos repite el pie de otro.
+
+Con su gemelo en inglés, `pie_en`: la misma idea en inglés natural, para quien abre la edición en inglés.
+
+Pies que sirven: "Un almirante te explica en seis minutos por qué empezar por la cama." · "Kondo le ordena el escritorio a Stephen Colbert. Siete minutos, y te ríes." · "Unos estudiantes le preguntan lo que tú le preguntarías."
+`pie_en`: "An admiral explains, in six minutes, why you start with the bed." · "Students ask him what you would ask."
+Pies que no sirven: "El autor reflexiona sobre la importancia de la perseverancia." · "Un video inspirador que te cambiará la forma de ver la simplicidad."
 
 ---
 
