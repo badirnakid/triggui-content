@@ -10196,32 +10196,29 @@
    "titulo": "El principito",
    "autor": "Antoine de Saint-Exupéry",
    "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/el-principito-pop-up/",
-   "isbn": "9788498386707",
+   "url": "https://casadelibro.com.mx/productos/el-principito4/",
+   "isbn": "9788414065952",
    "idioma": null,
    "casadelibro": {
-    "nombre": "El principito (POP-UP)",
-    "url": "https://casadelibro.com.mx/productos/el-principito-pop-up/",
-    "isbn": "9788498386707",
+    "nombre": "EL PRINCIPITO",
+    "url": "https://casadelibro.com.mx/productos/el-principito4/",
+    "isbn": "9788414065952",
     "disponible": true
    },
    "gandhi": {
-    "nombre": "El principito (POP-UP)",
+    "nombre": "EL PRINCIPITO",
     "autores": [
      "Antoine de Saint-Exupéry"
     ],
-    "url": "https://www.gandhi.com.mx/el-principito--pop-up--9788498386707/p",
-    "isbn": "9788498386707",
+    "url": "https://www.gandhi.com.mx/el-principito-9788414065952/p",
+    "isbn": "9788414065952",
     "idioma": null,
-    "tipo": "Tapa blanda",
+    "tipo": "Tapa dura",
     "disponible": true,
     "precio": null
    },
    "motivo": null,
-   "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido_kids.json"
-   ]
+   "revisado": "2026-12-27"
   },
   "el prozac de séneca__clay newman": {
    "titulo": "El prozac de Séneca",
@@ -12933,26 +12930,6 @@
    "revisado": "2026-11-14",
    "fuentes": [
     "libros_master_kids.csv"
-   ]
-  },
-  "geronimo stilton aventuras__geronimo stilton": {
-   "titulo": "Geronimo Stilton Aventuras",
-   "autor": "Geronimo Stilton",
-   "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/geronimo-stilton-el-gran-libro-del-espacio/",
-   "isbn": "9786070792618",
-   "idioma": null,
-   "casadelibro": {
-    "nombre": "Geronimo Stilton. El gran libro del espacio",
-    "url": "https://casadelibro.com.mx/productos/geronimo-stilton-el-gran-libro-del-espacio/",
-    "isbn": "9786070792618",
-    "disponible": true
-   },
-   "gandhi": null,
-   "motivo": null,
-   "revisado": "2026-12-27",
-   "fuentes": [
-    "contenido_kids.json"
    ]
   },
   "gestalt para principiantes__sergio sinay": {
@@ -30211,6 +30188,34 @@
    "fuentes": [
     "libros_master.csv"
    ]
+  },
+  "geronimo stilton: el gran libro del espacio__geronimo stilton": {
+   "titulo": "Geronimo Stilton: El gran libro del espacio",
+   "autor": "Geronimo Stilton",
+   "tienda": "casadelibro",
+   "url": "https://casadelibro.com.mx/productos/geronimo-stilton-el-gran-libro-del-espacio/",
+   "isbn": "9786070792618",
+   "idioma": null,
+   "casadelibro": {
+    "nombre": "Geronimo Stilton. El gran libro del espacio",
+    "url": "https://casadelibro.com.mx/productos/geronimo-stilton-el-gran-libro-del-espacio/",
+    "isbn": "9786070792618",
+    "disponible": true
+   },
+   "gandhi": {
+    "nombre": "Geronimo Stilton. El amor es como el queso",
+    "autores": [
+     "Geronimo Stilton"
+    ],
+    "url": "https://www.gandhi.com.mx/geronimo-stilton--el-amor-es-como-el-queso-9786070706691/p",
+    "isbn": "9786070706691",
+    "idioma": null,
+    "tipo": "Tapa blanda",
+    "disponible": true,
+    "precio": null
+   },
+   "motivo": null,
+   "revisado": "2026-12-27"
   }
  }
 }
