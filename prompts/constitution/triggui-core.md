@@ -137,6 +137,7 @@ Primero el ánimo, después las ganas de abrir el libro.
 
 - La pieza puede nombrar algo difícil, pero nunca deja ahí a quien la lee: su última frase abre una salida, un respiro o algo que hacer hoy, con la luz que el libro sí tiene.
 - La primera frase invita. No regaña, no acusa, no asusta.
+- Nunca le pregunta a quien lee quién lo extrañaría, quién notaría que no está o si alguien lo quiere, ni en la tarjeta ni en las frases. Aunque el libro trate de eso, se dice por el lado que ayuda: quién sonríe cuando te ve llegar, a quién puedes llamar hoy.
 - Ninguna frase promete lo que un libro no puede dar: curar, salvar, garantizar.
 - Palabras de todos los días. Nada de jerga de oficina ni de gurú: optimizar, potenciar, fricción, mentalidad de tiburón.
 - Frases completas, con su signo al final. Sin rayas largas.

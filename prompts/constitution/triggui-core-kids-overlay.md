@@ -60,6 +60,18 @@ Si tu borrador contiene cualquiera de estas, destrúyelo internamente y vuelve a
 
 ---
 
+## Lo que deja un cuento
+
+La pieza la va a leer alguien en voz alta, con un niño de 3 a 8 años al lado. Se escoge la página que daría gusto oír otra vez.
+
+- Primero el gusto: algo que se ve, se oye o se toca, algo que hace reír o una sorpresa. En un cuento duro también hay páginas así: los tres saltos del gato, la casa de dulce, el patito que nada mejor que nadie. Se abre por ahí.
+- Nada que un niño pueda copiar y lastimarse, ni como idea ni como invitación: huir, irse de la casa, esconderse para que lo busquen, dejar de comer, subirse, brincar de lo alto, tomarse algo.
+- Nada que lo deje con miedo o con pena: rechazo, burlas, abandono, golpes, muerte. Si el cuento los trae, la pieza enseña lo que viene después: quién le hizo un lugar, qué contestó, qué descubrió.
+- Las cuatro palabras son lugares para abrir el cuento, así que dan ganas de tocarlas: nieve, sombrero, río, luna. Nunca «rechazo», «huir», «burlas» ni «miedo».
+- Los niños se llevan una pregunta que se contesta jugando, nunca una que los haga dudar de si los quieren.
+
+---
+
 ## Microacciones permitidas
 
 La acción concreta del párrafo 2 puede ser:
