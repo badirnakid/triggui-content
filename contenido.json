@@ -1,6 +1,1080 @@
 {
   "libros": [
     {
+      "titulo": "The End of Everything",
+      "autor": "M. John Harrison",
+      "tagline": "",
+      "portada": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/76/52/06/765206ca-1471-f23a-d5df-725208853189/9781800812963.jpg/3000x3000bb.jpg",
+      "portada_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/76/52/06/765206ca-1471-f23a-d5df-725208853189/9781800812963.jpg/3000x3000bb.jpg",
+      "isbn": "",
+      "titulo_es": "El fin de todo",
+      "titulo_en": "The End of Everything",
+      "idioma_original": "en",
+      "dimension": "Bienestar",
+      "punto": "Creativo",
+      "palabras": [
+        "fin",
+        "perdido",
+        "orilla",
+        "cambiar"
+      ],
+      "palabras_en": [
+        "ending",
+        "lost",
+        "shore",
+        "change"
+      ],
+      "frases": [
+        "🌌 Cuando todo parece el fin, alguien sigue recogiendo lo que el mar trae.",
+        "👁️ ¿Cuánto de lo que creías saber se hunde en el agua sin hacer ruido?",
+        "🪨 En la orilla amanece algo nuevo con cada marea, y no siempre se deja guardar.",
+        "💫 Sostén algo que cambia en la mano y mira cómo se transforma antes de decidir."
+      ],
+      "frases_en": [
+        "💫 Every tide brings in something nobody ordered. I pick it up and carry on.",
+        "⏳ How much of what you thought you knew has already sunk without a sound?",
+        "🪨 Something new comes in on every tide. It does not always let itself be kept.",
+        "🧶 Hold something that changes in your hand. Watch how it shifts before you decide what to do."
+      ],
+      "frases_og": [
+        "🕊️ El mar devuelve lo que la crisis dejó, sin explicar nada.",
+        "📖 Mira bien lo que llega a tus manos antes de decidir.",
+        "🌓 Obra cauta, mano firme: así se carga lo que cambia.",
+        "🪞 ¿Qué harías si lo que encontraste cambiara en tus manos?"
+      ],
+      "frases_og_en": [
+        "🕊️ Every tide brings in something nobody ordered.",
+        "📖 Look at the water a while. Let what it brings find you.",
+        "🌓 Much is lost, yet the shore still gives something back.",
+        "🪞 What is left in your hand when everything else changes?"
+      ],
+      "colores": [
+        "#1D4463",
+        "#2E8B9E",
+        "#6183D1",
+        "#A8E6E2"
+      ],
+      "textColors": [
+        "#FFFFFF",
+        "#FFFFFF",
+        "#000000",
+        "#FFFFFF"
+      ],
+      "fondo": "#44484B",
+      "tarjeta": {
+        "titulo": "Lo que el mar devuelve a la orilla",
+        "parrafoTop": "Cada marea trae algo a la orilla de la Mancha. Lo recojo, lo limpio, lo guardo en el saco y sigo. Hace años que nadie sabe bien qué pasó, y el gobierno apenas funciona, pero el trabajo sigue igual: [H]mirar el agua y esperar a que algo aparezca.[/H]",
+        "subtitulo": "¿Qué haces cuando lo que encuentras no cabe en ninguna de tus manos?",
+        "parrafoBot": "[H]Hay cosas que no puedes guardar.[/H] Algunas cambian mientras las sostienes, y la única pregunta útil es hasta dónde tienes que llevarlas. Quedarse quieto también es una forma de decidir, y a veces la más honesta.",
+        "style": {
+          "accent": "#55A8E7",
+          "paper": "#44484B",
+          "ink": "#EEF0F1",
+          "border": "#66696B"
+        },
+        "marca": "no cabe"
+      },
+      "tarjeta_base": {
+        "titulo": "Lo que el mar devuelve a la orilla",
+        "parrafoTop": "Cada marea trae algo a la orilla de la Mancha. Lo recojo, lo limpio, lo guardo en el saco y sigo. Hace años que nadie sabe bien qué pasó, y el gobierno apenas funciona, pero el trabajo sigue igual: [H]mirar el agua y esperar a que algo aparezca.[/H]",
+        "subtitulo": "¿Qué haces cuando lo que encuentras no cabe en ninguna de tus manos?",
+        "parrafoBot": "[H]Hay cosas que no puedes guardar.[/H] Algunas cambian mientras las sostienes, y la única pregunta útil es hasta dónde tienes que llevarlas. Quedarse quieto también es una forma de decidir, y a veces la más honesta.",
+        "style": {
+          "accent": "#55A8E7",
+          "paper": "#44484B",
+          "ink": "#EEF0F1",
+          "border": "#66696B"
+        },
+        "marca": "no cabe"
+      },
+      "tarjeta_presentacion": {
+        "titulo": "Lo que el mar devuelve a la orilla",
+        "parrafoTop": "Cada marea trae algo a la orilla de la Mancha. Lo recojo, lo limpio, lo guardo en el saco y sigo. Hace años que nadie sabe bien qué pasó, y el gobierno apenas funciona, pero el trabajo sigue igual: [H]mirar el agua y esperar a que algo aparezca.[/H]",
+        "subtitulo": "¿Qué haces cuando lo que encuentras no cabe en ninguna de tus manos?",
+        "parrafoBot": "[H]Hay cosas que no puedes guardar.[/H] Algunas cambian mientras las sostienes, y la única pregunta útil es hasta dónde tienes que llevarlas. Quedarse quieto también es una forma de decidir, y a veces la más honesta.",
+        "style": {
+          "accent": "#55A8E7",
+          "paper": "#44484B",
+          "ink": "#EEF0F1",
+          "border": "#66696B"
+        },
+        "marca": "no cabe"
+      },
+      "tarjeta_en": {
+        "titulo": "What the Sea Gives Back to the Shore",
+        "parrafoTop": "Every tide brings something in across the Channel. I pick it up, clean it, put it in the bag and carry on. Nobody knows exactly what happened, and the government barely works. The work stays the same, though: [H]look at the water and wait for something to show up.[/H]",
+        "subtitulo": "What do you do when what you find won't fit in your hands?",
+        "parrafoBot": "Some things can't be kept. [H]Some change while you hold them.[/H] The question is how far you have to carry them. Standing still is a decision too, and sometimes the most honest one.",
+        "style": {
+          "accent": "#55A8E7",
+          "paper": "#44484B",
+          "ink": "#EEF0F1",
+          "border": "#66696B"
+        },
+        "marca": "in your hands"
+      },
+      "tarjeta_base_en": {
+        "titulo": "What the Sea Gives Back to the Shore",
+        "parrafoTop": "Every tide brings something in across the Channel. I pick it up, clean it, put it in the bag and carry on. Nobody knows exactly what happened, and the government barely works. The work stays the same, though: [H]look at the water and wait for something to show up.[/H]",
+        "subtitulo": "What do you do when what you find won't fit in your hands?",
+        "parrafoBot": "Some things can't be kept. [H]Some change while you hold them.[/H] The question is how far you have to carry them. Standing still is a decision too, and sometimes the most honest one.",
+        "style": {
+          "accent": "#55A8E7",
+          "paper": "#44484B",
+          "ink": "#EEF0F1",
+          "border": "#66696B"
+        },
+        "marca": "in your hands"
+      },
+      "tarjeta_presentacion_en": {
+        "titulo": "What the Sea Gives Back to the Shore",
+        "parrafoTop": "Every tide brings something in across the Channel. I pick it up, clean it, put it in the bag and carry on. Nobody knows exactly what happened, and the government barely works. The work stays the same, though: [H]look at the water and wait for something to show up.[/H]",
+        "subtitulo": "What do you do when what you find won't fit in your hands?",
+        "parrafoBot": "Some things can't be kept. [H]Some change while you hold them.[/H] The question is how far you have to carry them. Standing still is a decision too, and sometimes the most honest one.",
+        "style": {
+          "accent": "#55A8E7",
+          "paper": "#44484B",
+          "ink": "#EEF0F1",
+          "border": "#66696B"
+        },
+        "marca": "in your hands"
+      },
+      "videoUrl": "https://duckduckgo.com/?q=!ducky+site:youtube.com+The%20End%20of%20Everything%20M.%20John%20Harrison%20entrevista%20espa%C3%B1ol",
+      "videoUrl_en": "https://duckduckgo.com/?q=!ducky+site:youtube.com+The%20End%20of%20Everything%20M.%20John%20Harrison%20interview",
+      "_curator_meta": {
+        "timestamp": "2026-12-31T00:34:50.622Z",
+        "workflow_run_id": "52871260867",
+        "catalog_mode": "adulto",
+        "modo": "single_book",
+        "punto_ciclo": "auto",
+        "pilar": "auto",
+        "hawkins_target": "auto",
+        "lentes_activos": [
+          "chronobiology",
+          "hawkins",
+          "pilares",
+          "game-theory",
+          "self-knowledge"
+        ],
+        "lente_extra": "",
+        "nota_libro": "",
+        "sentimiento": ""
+      },
+      "_animo_promedio": 0.44,
+      "_valor_predominante": "salud_emocional",
+      "_punto_ciclo_optimo": "activo",
+      "_nucleus": {
+        "book_identity": {
+          "titulo_es": "El fin de todo",
+          "titulo_en": "The End of Everything",
+          "autor_completo": "M. John Harrison",
+          "idioma_original": "en"
+        },
+        "book_grounding_anchors": {
+          "concepts": [
+            "Phillip Tennent recoge artefactos que llegan a la orilla del Canal de la Mancha tras una crisis cuya naturaleza exacta sigue siendo oscura",
+            "Un objeto vivo que cambia constantemente y que Phillip debe llevar tierra adentro antes de que destruya lo que cree saber",
+            "Un mundo posapocalíptico donde Europa se ha perdido, el gobierno apenas funciona y el mar está lleno de criaturas nuevas",
+            "Aventura satírica y perturbadora sobre los límites de la comprensión humana"
+          ],
+          "key_terms": [
+            "la orilla",
+            "el artefacto",
+            "la crisis",
+            "Phillip Tennent",
+            "la Mancha",
+            "lo que cambia"
+          ],
+          "authorial_voice_notes": "La voz de Harrison en esta novela es sobria, precisa y ligeramente irónica: describe un mundo en ruinas con detalle material casi documental, sin dramatizar el colapso, y deja que la sátira y la extrañeza emerjan de la rutina de un recolector que sigue trabajando mientras todo se deshace. El narrador observa con distancia fría y atención a los objetos y paisajes, y el tono oscila entre lo cotidiano y lo inquietante sin explicar del todo qué ocurrió.",
+          "authorial_voice_notes_en": "Harrison's voice in this novel is sober, precise and slightly ironic: he describes a world in ruins with an almost documentary material detail, without dramatizing the collapse, and lets the satire and strangeness emerge from the routine of a scavenger who keeps working while everything comes apart. The narrator observes with cold distance and attention to objects and landscapes, and the tone oscillates between the everyday and the unsettling without fully explaining what happened."
+        },
+        "lens_analysis": {
+          "lens_provided": true,
+          "analysis": "La novela aborda de forma indirecta los límites de la comprensión humana: Phillip vive en un mundo cuya causa no logra nombrar y se enfrenta a un objeto que no puede retener ni entender. Los lentes de pilares, Hawkins y self-knowledge encuentran eco en la pregunta sobre qué sostiene a una persona cuando el mundo que conocía se disuelve, aunque el libro no ofrece consuelo explícito ni promesa de equilibrio. El ángulo de teoría de juegos aparece poco; la tensión es más existencial y epistémica que estratégica.",
+          "decision": "apply_through_adjacent_concept"
+        },
+        "visual_intent": {
+          "hue_primary": 265.09375,
+          "saturation": "balanced",
+          "lightness_paper": "medium_dark",
+          "temperature_shift": -18,
+          "palette_strategy": "analogous",
+          "typography_family": "serif_literario",
+          "density": "aireado",
+          "rhythm": "lento",
+          "era": "contemporaneo",
+          "genre_visual": "narrativa"
+        },
+        "surface_hints": {
+          "dimension": "Bienestar",
+          "punto_hawkins": "Creativo",
+          "franja_ideal": "noche"
+        },
+        "card_es": {
+          "titulo": "Lo que el mar devuelve a la orilla",
+          "parrafoTop": "Cada marea trae algo a la orilla de la Mancha. Lo recojo, lo limpio, lo guardo en el saco y sigo. Hace años que nadie sabe bien qué pasó, y el gobierno apenas funciona, pero el trabajo sigue igual: mirar el agua y esperar a que algo aparezca.",
+          "subtitulo": "¿Qué haces cuando lo que encuentras no cabe en ninguna de tus manos?",
+          "parrafoBot": "Hay cosas que no puedes guardar. Algunas cambian mientras las sostienes, y la única pregunta útil es hasta dónde tienes que llevarlas. Quedarse quieto también es una forma de decidir, y a veces la más honesta."
+        },
+        "card_en": {
+          "titulo": "What the Sea Gives Back to the Shore",
+          "parrafoTop": "Every tide brings something in across the Channel. I pick it up, clean it, put it in the bag and carry on. Nobody knows exactly what happened, and the government barely works. The work stays the same, though: look at the water and wait for something to show up.",
+          "subtitulo": "What do you do when what you find won't fit in your hands?",
+          "parrafoBot": "Some things can't be kept. Some change while you hold them. The question is how far you have to carry them. Standing still is a decision too, and sometimes the most honest one."
+        },
+        "emotional_words_es": [
+          "fin",
+          "perdido",
+          "orilla",
+          "cambiar"
+        ],
+        "emotional_words_en": [
+          "ending",
+          "lost",
+          "shore",
+          "change"
+        ],
+        "og_phrases_es": [
+          {
+            "phrase": "🕊️ El mar devuelve lo que la crisis dejó, sin explicar nada.",
+            "rol_sinfonico": "abrir",
+            "eje_animo": 0.3,
+            "eje_valor": null,
+            "pilar": "espiritualidad",
+            "punto_optimo": "cero",
+            "marca": "sin explicar nada"
+          },
+          {
+            "phrase": "📖 Mira bien lo que llega a tus manos antes de decidir.",
+            "rol_sinfonico": "profundizar",
+            "eje_animo": 0.5,
+            "eje_valor": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "activo",
+            "marca": "antes de decidir"
+          },
+          {
+            "phrase": "🌓 Obra cauta, mano firme: así se carga lo que cambia.",
+            "rol_sinfonico": "aterrizar",
+            "eje_animo": 0.6,
+            "eje_valor": null,
+            "pilar": "negocios",
+            "punto_optimo": "creativo",
+            "marca": "mano firme"
+          },
+          {
+            "phrase": "🪞 ¿Qué harías si lo que encontraste cambiara en tus manos?",
+            "rol_sinfonico": "resonar",
+            "eje_animo": 0.4,
+            "eje_valor": null,
+            "pilar": "relaciones_clave",
+            "punto_optimo": "maximo",
+            "marca": "encontraste cambiara"
+          }
+        ],
+        "og_phrases_en": [
+          {
+            "phrase": "🕊️ Every tide brings in something nobody ordered.",
+            "role_symphonic": "open",
+            "mood_axis": 0.4,
+            "value_axis": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "activo",
+            "marca": "nobody ordered"
+          },
+          {
+            "phrase": "📖 Look at the water a while. Let what it brings find you.",
+            "role_symphonic": "deepen",
+            "mood_axis": 0.6,
+            "value_axis": null,
+            "pilar": "espiritualidad",
+            "punto_optimo": "cero",
+            "marca": "the water a while"
+          },
+          {
+            "phrase": "🌓 Much is lost, yet the shore still gives something back.",
+            "role_symphonic": "land",
+            "mood_axis": 0.6,
+            "value_axis": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "creativo",
+            "marca": "yet the shore"
+          },
+          {
+            "phrase": "🪞 What is left in your hand when everything else changes?",
+            "role_symphonic": "resonate",
+            "mood_axis": 0.5,
+            "value_axis": null,
+            "pilar": "espiritualidad",
+            "punto_optimo": "maximo",
+            "marca": "in your hand"
+          }
+        ],
+        "edition_blocks_es": [
+          {
+            "gesture_type": "aforismo_autorial",
+            "sensory_anchor": "espacio",
+            "phrase": "🌌 Cuando todo parece el fin, alguien sigue recogiendo lo que el mar trae.",
+            "rol_sinfonico": "abrir",
+            "eje_animo": 0.4,
+            "eje_valor": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "activo",
+            "marca": "el mar trae"
+          },
+          {
+            "gesture_type": "pregunta_directa",
+            "sensory_anchor": "vista",
+            "phrase": "👁️ ¿Cuánto de lo que creías saber se hunde en el agua sin hacer ruido?",
+            "rol_sinfonico": "profundizar",
+            "eje_animo": 0.35,
+            "eje_valor": null,
+            "pilar": "espiritualidad",
+            "punto_optimo": "creativo",
+            "marca": "sin hacer ruido"
+          },
+          {
+            "gesture_type": "imagen_concreta",
+            "sensory_anchor": "tacto",
+            "phrase": "🪨 En la orilla amanece algo nuevo con cada marea, y no siempre se deja guardar.",
+            "rol_sinfonico": "aterrizar",
+            "eje_animo": 0.5,
+            "eje_valor": null,
+            "pilar": "negocios",
+            "punto_optimo": "activo",
+            "marca": "cada marea"
+          },
+          {
+            "gesture_type": "instruccion_sensorial",
+            "sensory_anchor": "movimiento",
+            "phrase": "💫 Sostén algo que cambia en la mano y mira cómo se transforma antes de decidir.",
+            "rol_sinfonico": "resonar",
+            "eje_animo": 0.5,
+            "eje_valor": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero",
+            "marca": "cómo se transforma"
+          }
+        ],
+        "edition_blocks_en": [
+          {
+            "gesture_type": "concrete_image",
+            "sensory_anchor": "movement",
+            "phrase": "💫 Every tide brings in something nobody ordered. I pick it up and carry on.",
+            "role_symphonic": "open",
+            "mood_axis": 0.4,
+            "value_axis": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "activo",
+            "marca": "nobody ordered"
+          },
+          {
+            "gesture_type": "direct_question",
+            "sensory_anchor": "time",
+            "phrase": "⏳ How much of what you thought you knew has already sunk without a sound?",
+            "role_symphonic": "deepen",
+            "mood_axis": 0.3,
+            "value_axis": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "cero",
+            "marca": "without a sound"
+          },
+          {
+            "gesture_type": "authorial_aphorism",
+            "sensory_anchor": "touch",
+            "phrase": "🪨 Something new comes in on every tide. It does not always let itself be kept.",
+            "role_symphonic": "land",
+            "mood_axis": 0.5,
+            "value_axis": null,
+            "pilar": "espiritualidad",
+            "punto_optimo": "creativo",
+            "marca": "Something new comes"
+          },
+          {
+            "gesture_type": "sensory_instruction",
+            "sensory_anchor": "touch",
+            "phrase": "🧶 Hold something that changes in your hand. Watch how it shifts before you decide what to do.",
+            "role_symphonic": "resonate",
+            "mood_axis": 0.5,
+            "value_axis": null,
+            "pilar": "salud_emocional",
+            "punto_optimo": "creativo",
+            "marca": "how it shifts"
+          }
+        ],
+        "confidence": {
+          "book_grounding": 0.95,
+          "voice_authenticity": 0.91,
+          "specificity": 0.95,
+          "grounding_judge": 0.57,
+          "combined": 0.83,
+          "signals": {
+            "bookIdentityConfidence": 0.95,
+            "voiceSignal": 0.9125,
+            "specificitySignal": 0.95,
+            "judgeScore": 0.575
+          }
+        }
+      },
+      "_grounding": {
+        "source": "apple_books",
+        "tier_reached": 2,
+        "book_identity_confidence": 0.95,
+        "resolution_path": [
+          "evidence_preloaded"
+        ],
+        "verified_identity": {
+          "titulo_real": "The End of Everything",
+          "autor_completo": "M. John Harrison",
+          "titulo_api": "The End of Everything",
+          "autor_api": "M. John Harrison",
+          "año": "2026",
+          "editorial": null,
+          "isbn": "",
+          "apple_track_id": "6752788845",
+          "categorias": [
+            "Ficción y literatura",
+            "Libros",
+            "Ficción literaria",
+            "Ciencia ficción y fantasía",
+            "Ciencia ficción"
+          ],
+          "track_view_url": "https://books.apple.com/mx/book/the-end-of-everything/id6752788845?uo=4"
+        },
+        "match_score": 1,
+        "from_cache": false
+      },
+      "_grounding_judge": {
+        "es": {
+          "grounded_score": 0.6,
+          "uses_book_specific_concepts": true,
+          "could_apply_to_any_book": false,
+          "feels_like_back_cover_meta_description": false,
+          "reason": "The content references the tideline collector, the Channel, the crisis that changed everything and a creature that keeps changing, all drawn from the synopsis. However, the OG phrases are unrendered placeholders, and several edition blocks are abstract aphorisms ('Quedarse quieto también es una forma de decidir') that could fit many literary novels, so grounding is partial."
+        },
+        "en": {
+          "grounded_score": 0.55,
+          "uses_book_specific_concepts": true,
+          "could_apply_to_any_book": false,
+          "feels_like_back_cover_meta_description": false,
+          "reason": "The content echoes specific ground truth elements: the tideline and Channel artefacts, the government barely functioning, the unnamed crisis, and the creature that keeps changing. However, several phrases ('Standing still is a decision too', 'Hold something that changes in your hand') are abstract and could sit in many literary or philosophical books, so the grounding is partial rather than strong."
+        }
+      },
+      "_voice_verdict": {
+        "consolidated": "pagina",
+        "confidence": 0.85,
+        "es": {
+          "verdict": "pagina",
+          "confidence": 0.82,
+          "reason": "Voz directa en primera persona del narrador, sin referencias meta al libro ni al autor.",
+          "elapsed_ms": 1175,
+          "usage": {
+            "prompt_tokens": 926,
+            "completion_tokens": 57,
+            "total_tokens": 983
+          },
+          "error": null
+        },
+        "en": {
+          "verdict": "pagina",
+          "confidence": 0.85,
+          "reason": "Voz directa y narrativa en primera persona, sin referencias meta al libro ni al autor.",
+          "elapsed_ms": 997,
+          "usage": {
+            "prompt_tokens": 841,
+            "completion_tokens": 58,
+            "total_tokens": 899
+          },
+          "error": null
+        },
+        "circuit_tripped": false,
+        "should_reextract": false,
+        "total_tokens": 1882,
+        "total_ms": 1175
+      },
+      "_visual": {
+        "synthesis_inputs": {
+          "hue_primary": 206,
+          "adjusted_hue": 206,
+          "saturation": "balanced",
+          "saturation_value": 0.55,
+          "lightness_paper": "medium_dark",
+          "paper_lightness_value": 0.28,
+          "temperature_shift": 0,
+          "palette_strategy": "portada"
+        },
+        "contrast_ratio": "8.08",
+        "paper_is_dark": true,
+        "cssVars": {
+          "--palette-0": "#1D4463",
+          "--palette-1": "#2E8B9E",
+          "--palette-2": "#6183D1",
+          "--palette-3": "#A8E6E2",
+          "--accent": "#55A8E7",
+          "--accent-soft": "#55A8E738",
+          "--accent-glow": "#55A8E76b",
+          "--paper": "#44484B",
+          "--ink": "#EEF0F1",
+          "--border": "#66696B",
+          "--highlight-bg": "#55A8E7d9",
+          "--highlight-ink": "#44484B",
+          "--typography-stack": "'Crimson Pro', 'Source Serif Pro', Georgia, serif",
+          "--line-height": 1.85,
+          "--letter-spacing": 0.4,
+          "--paragraph-gap": 1.4,
+          "--font-size-scale": 1.04,
+          "--word-spacing-scale": 1.05,
+          "--card-radius": "12px",
+          "--highlight-radius": "5px"
+        }
+      },
+      "_edition_meta": {
+        "gesture_types_es": [
+          "aforismo_autorial",
+          "pregunta_directa",
+          "imagen_concreta",
+          "instruccion_sensorial"
+        ],
+        "gesture_types_en": [
+          "concrete_image",
+          "direct_question",
+          "authorial_aphorism",
+          "sensory_instruction"
+        ],
+        "distinct_types_es": 4,
+        "distinct_types_en": 4
+      },
+      "_quality_warning": {
+        "overall": "pass_with_warnings",
+        "warnings": [
+          "voice_judge_extended_degraded_sprint: phrases siguen \"fuera\" después de regenerar (Capa A Pilar 2)"
+        ]
+      },
+      "_inputs_snapshot": "2026-12-31T00-34-50",
+      "_crono": {
+        "dia": "jueves",
+        "hora": 7,
+        "franja": "manana",
+        "energia": 1.2,
+        "modo": "ejecucion_pico",
+        "descripcion_dia": "Jueves 9-11 AM es el peak de ejecución. Contenido directo y accionable.",
+        "descripcion_franja": "Mañana: cortisol alto, acción. Directo, claro, con propósito."
+      },
+      "_metrics": {
+        "tokens_total": 183235,
+        "tokens_by_phase": {
+          "grounding": 0,
+          "anchors": 29471,
+          "palette": 0,
+          "content_es": 39195,
+          "judge_es": 2065,
+          "content_es_retry": 39643,
+          "judge_es_retry": 2107,
+          "content_es_animo": 0,
+          "content_en": 35363,
+          "content_en_animo": 0,
+          "judge_en": 2048,
+          "voice": 1882,
+          "voice_extended": 31461,
+          "highlight_judge_es_parrafoTop": 1206,
+          "highlight_judge_es_parrafoBot": 1199,
+          "highlight_judge_en_parrafoTop": 1182,
+          "highlight_judge_en_parrafoBot": 1193,
+          "csal": 6624
+        },
+        "elapsed_ms_total": 61484,
+        "elapsed_ms_by_phase": {
+          "grounding": 1,
+          "anchors": 5271,
+          "palette": 0,
+          "cover_fallback": 1351,
+          "content_es": 15435,
+          "judge_es": 1626,
+          "content_es_retry": 17334,
+          "content_en": 13924,
+          "judge_en": 1331,
+          "voice": 1175,
+          "voice_extended": 2624,
+          "highlight_judge": 4577,
+          "lens_compatibility": 899,
+          "csal": 10146,
+          "post_processing": 15628
+        },
+        "llm_calls_count": 41,
+        "models_used": [
+          "claude-haiku-5-5"
+        ],
+        "pipeline_version": "nucleus-canonical-v3",
+        "final_validation": "pass_with_warnings",
+        "judge_degradations": [],
+        "portada_auto_healed": false,
+        "highlights_auto_corrected": 0,
+        "highlight_degradations": [],
+        "lens_compat_degraded": false,
+        "voice_judge_extended_degraded": true,
+        "voice_judge_extended_regenerations": 0,
+        "csal_degraded": false
+      },
+      "_lens_compatibility": {
+        "chronobiology": 0.2,
+        "game-theory": 0.15,
+        "self-knowledge": 0.35,
+        "pilares": {
+          "cuerpo": 0.2,
+          "mente": 0.6,
+          "negocio": 0.25,
+          "familia": 0.05,
+          "espiritu": 0.35,
+          "relaciones": 0.1,
+          "finanzas": 0.05
+        },
+        "hawkins": 0.3
+      },
+      "_hawkins_range": [
+        150,
+        250
+      ],
+      "_chronobiology_optimal": {
+        "preferred_franjas": [
+          "noche"
+        ],
+        "preferred_dias": [],
+        "energy_minimum_required": 0.4
+      },
+      "_csal": {
+        "trigger_situations": [
+          "cuando sientes que todo se está acabando y no sabes por dónde seguir",
+          "cuando lo que creías saber se hunde sin que nadie lo note",
+          "antes de enfrentar un cambio que no puedes controlar",
+          "después de una pérdida grande que no termina de tener nombre",
+          "cuando sigues trabajando en la rutina mientras el mundo se deshace",
+          "cuando algo nuevo aparece en tu vida y no sabes si conservarlo",
+          "cuando sientes que el gobierno o las instituciones ya no funcionan",
+          "cuando te cuesta entender qué pasó exactamente en una crisis",
+          "cuando tienes que llevar algo frágil a un lugar lejos de donde lo encontraste",
+          "cuando las cosas cambian de forma constante y no te dejan descansar",
+          "cuando te preguntas cuánto de tu identidad depende de lo que ya no existe",
+          "cuando la sensación de fin del mundo se vuelve parte de lo cotidiano",
+          "cuando buscas sentido en objetos rotos o abandonados",
+          "cuando el paisaje que conocías ya no es el mismo",
+          "cuando alguien te pide seguir adelante aunque todo esté en ruinas",
+          "cuando dudas de tu capacidad para entender lo que te rodea",
+          "cuando sientes miedo de lo desconocido que sale del agua",
+          "cuando ves que Europa, o algo grande que dabas por seguro, desapareció",
+          "cuando intentas mantener la calma frente a lo inquietante",
+          "cuando tu trabajo diario parece absurdo frente al colapso general",
+          "cuando algo vivo cambia cada vez que lo miras",
+          "cuando necesitas decidir si conservar o soltar algo que no entiendes",
+          "cuando te sientes atrapado entre lo que fue y lo que viene",
+          "cuando la crisis ya es normal y nadie habla de ella",
+          "cuando describes el fin del mundo con frialdad y detalle",
+          "cuando buscas una historia de supervivencia sin heroísmo",
+          "cuando quieres leer ciencia ficción sobria y perturbadora",
+          "cuando te interesa el humor ácido frente a la catástrofe",
+          "cuando una situación extraña te obliga a observar sin explicaciones",
+          "cuando te cuesta aceptar que no todo tiene respuesta",
+          "cuando el mar te devuelve cosas que no querías encontrar",
+          "cuando la vida sigue aunque el mundo termine",
+          "cuando te preguntas qué queda de la civilización después del colapso"
+        ],
+        "trigger_keywords": {
+          "emociones": [
+            "angustia",
+            "desolación",
+            "extrañeza",
+            "inquietud",
+            "melancolía",
+            "ironía",
+            "resignación",
+            "desconcierto",
+            "miedo",
+            "asombro",
+            "vacío",
+            "incertidumbre",
+            "anxiety",
+            "dread",
+            "bleakness",
+            "unease",
+            "numbness",
+            "wonder",
+            "bewilderment",
+            "grief",
+            "fin",
+            "perdido",
+            "ending",
+            "lost",
+            "shore",
+            "change"
+          ],
+          "objetos": [
+            "artefacto",
+            "orilla",
+            "mar",
+            "marea",
+            "canal",
+            "objeto vivo",
+            "criatura",
+            "escombro",
+            "basura",
+            "restos",
+            "ruinas",
+            "playa",
+            "bote",
+            "red",
+            "anzuelo",
+            "fragmento",
+            "debris",
+            "shoreline",
+            "tide",
+            "wreckage",
+            "relic",
+            "creature",
+            "sea",
+            "washed up",
+            "artifact"
+          ],
+          "contextos": [
+            "mundo posapocalíptico",
+            "post apocalipsis",
+            "después de la crisis",
+            "Europa perdida",
+            "costa",
+            "tierra adentro",
+            "Canal de la Mancha",
+            "gobierno colapsado",
+            "mar lleno de criaturas",
+            "fin del mundo",
+            "post apocalyptic",
+            "end of the world",
+            "English Channel",
+            "collapse",
+            "aftermath",
+            "coastline",
+            "ruined world"
+          ],
+          "verbos": [
+            "recolectar",
+            "recoger",
+            "sacar del agua",
+            "sobrevivir",
+            "cargar",
+            "transportar",
+            "observar",
+            "cambiar",
+            "perderse",
+            "hundirse",
+            "desaparecer",
+            "trabajar",
+            "buscar",
+            "llevar",
+            "sostener",
+            "collect",
+            "scavenge",
+            "survive",
+            "carry",
+            "wash up",
+            "vanish",
+            "drift",
+            "salvage"
+          ]
+        },
+        "concept_tags": [
+          "Phillip Tennent recolector de artefactos",
+          "recolector en la orilla del Canal de la Mancha",
+          "crisis sin naturaleza clara en The End of Everything",
+          "Europa perdida tras la crisis",
+          "objeto vivo que cambia y debe llevarse tierra adentro",
+          "sátira posapocalíptica de M. John Harrison",
+          "Booker Prize 2026 M. John Harrison",
+          "criaturas nuevas en el mar tras el colapso",
+          "gobierno que apenas funciona en Harrison",
+          "ciencia ficción británica sobria y perturbadora",
+          "límites de la comprensión humana en la ficción",
+          "narrador frío que observa objetos y paisajes"
+        ],
+        "anti_patterns": [
+          "romance juvenil",
+          "autoayuda motivacional",
+          "guía práctica de supervivencia",
+          "fantasía épica con héroes y magia clara",
+          "thriller de acción rápida",
+          "recetas de cocina o bienestar",
+          "manuales de productividad",
+          "historia de superhéroes",
+          "novela histórica tradicional",
+          "ensayo político directo"
+        ],
+        "bloques": [
+          {
+            "index": 0,
+            "emoji_specific": "🐚"
+          },
+          {
+            "index": 1,
+            "emoji_specific": "🌊"
+          },
+          {
+            "index": 2,
+            "emoji_specific": "🪨"
+          },
+          {
+            "index": 3,
+            "emoji_specific": "🦀"
+          }
+        ]
+      },
+      "_voice_judge_extended_verdicts": {
+        "es": {
+          "og_phrases": [
+            {
+              "category": "dentro",
+              "confidence": 0.82,
+              "reason": "La frase es una imagen narrativa en primera escritura que describe la escena directamente, sin hablar sobre el libro ni resumirlo desde fuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase se dirige directamente al lector con voz autoral en segunda persona, como consejo interno del libro, no como descripción externa de la obra."
+            },
+            {
+              "category": "fuera",
+              "confidence": 0.8,
+              "reason": "La frase funciona como elogio o valoración externa de una obra ('Obra cauta, mano firme'), hablando sobre el libro desde afuera más que siendo parte de su contenido narrativo."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una pregunta directa dirigida al lector desde la voz narrativa, como parte del texto del libro, no una descripción externa de su contenido."
+            }
+          ],
+          "edition_blocks": [
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "La frase es una imagen narrativa en voz autoral, como si fuera una línea de la propia historia y no una descripción externa del libro."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una pregunta retórica en voz autoral que abre una página del libro; interpela al lector desde dentro del texto, no describe el libro desde afuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.82,
+              "reason": "La frase es una imagen poética en voz autoral, como si fuera un pasaje del propio libro, no una descripción externa de la obra."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "Es una instrucción en segunda persona dirigida al lector, escrita como parte del propio texto del libro y no como descripción de la obra desde afuera."
+            }
+          ]
+        },
+        "en": {
+          "og_phrases": [
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Reads as an authorial line written inside the book, a poetic image in the text's own voice rather than a description of the book from outside."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase se dirige directamente al lector en imperativo poético, como voz interna del texto, no describe ni comenta el libro desde fuera."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Reads as a narrator's own lyrical line written within the story, not a description of the book by an outside critic or marketer."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "Es una pregunta directa al lector en voz autoral, como parte del texto del libro, no una descripción externa que hable sobre el libro."
+            }
+          ],
+          "edition_blocks": [
+            {
+              "category": "dentro",
+              "confidence": 0.82,
+              "reason": "La frase es voz narrativa en primera persona ('I pick it up and carry on') dentro de la escritura, no una descripción externa del libro; se lee como una página del texto."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.85,
+              "reason": "The sentence is a direct rhetorical question addressed to the reader in the book's own voice, posing a provocation rather than describing the book from outside."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "The sentence reads as the author's own narrative voice, a reflective line written inside the story rather than a description or review of the book."
+            },
+            {
+              "category": "dentro",
+              "confidence": 0.8,
+              "reason": "La frase es una instrucción directa en segunda persona que forma parte del contenido narrativo o práctico, no una descripción del libro desde afuera."
+            }
+          ]
+        }
+      },
+      "_manual": true,
+      "_manual_generated_at": "2026-12-31T00:36:07.733Z",
+      "_slug": "the-end-of-everything",
+      "_edicion_numero": 136,
+      "_musica": {
+        "resuelto_el": "2026-12-30",
+        "juez": "claude-haiku-5-5+rescate+completar",
+        "sinfonia": "Solo hay una pieza y no pertenece al universo de la edición; la usaría sólo como apertura suave si no hay alternativa.",
+        "candidatos": [
+          {
+            "id": "1237757950",
+            "cancion": "Isn't She Lovely",
+            "artista": "Lorenza Pozza",
+            "album": "Música para Casar",
+            "genero": "Música tranquila",
+            "dur": 149,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8a/80/cc/8a80ccdf-75fe-e1ec-5ba1-cd3055bb7786/mzaf_10224355339750494264.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/isnt-she-lovely/1237757748?i=1237757950&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d2/f4/1c/d2f41c8b-11b1-01ac-847b-611fed6c2a1b/0.jpg/600x600bb.jpg",
+            "armonia": 4,
+            "rol": "abrir",
+            "pie": "Suena a boda en jardín, con el sol todavía bajo.",
+            "pie_en": "It sounds like a garden wedding with the sun still low.",
+            "frase_eco": ""
+          },
+          {
+            "id": "289555169",
+            "cancion": "Cimento dell'Armonia",
+            "artista": "Rondò Veneziano & Gian Piero Reverberi",
+            "album": "Rondò Veneziano spielt Vivaldi, Mozart & Beethoven",
+            "genero": "Música tranquila",
+            "dur": 193,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/12/4b/a0/124ba052-6ca3-cb6a-cf4e-001af7a5c8fa/mzaf_15013560796783860624.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/cimento-dellarmonia/289555154?i=289555169&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Features/5a/97/0b/dj.oeyhbetb.jpg/600x600bb.jpg",
+            "armonia": 4,
+            "rol": "profundizar",
+            "pie": "Barroco italiano con cuerdas que suben de tono.",
+            "pie_en": "Italian baroque strings that climb and brighten.",
+            "frase_eco": ""
+          },
+          {
+            "id": "483252481",
+            "cancion": "Cast Your Fate to the Wind",
+            "artista": "Vince Guaraldi Quartet",
+            "album": "An Afternoon with the \"Vince Guaraldi Quartet\"",
+            "genero": "Jazz",
+            "dur": 490,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/40/8c/db/mzm.lgcyyjdg.aac.p.m4a",
+            "link": "https://music.apple.com/us/album/cast-your-fate-to-the-wind/483252469?i=483252481&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/d9/33/57d93369-ac35-5f7a-ecc6-5c066ca35ed3/mzi.ctajlhzr.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "abrir",
+            "pie": "El piano sube como una mañana de viento limpio.",
+            "pie_en": "The piano rises like a clean windy morning.",
+            "frase_eco": "El mar devuelve lo que la crisis dejó, sin explicar nada."
+          },
+          {
+            "id": "1069335942",
+            "cancion": "Raga Madankauns: Alap & Jor",
+            "artista": "Monoj Shankar & Mainak Banerjee",
+            "album": "Arghya (Indian Classical Sitar)",
+            "genero": "Música clásica de la India",
+            "dur": 958,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/bb/21/d2/bb21d273-01cf-8a7f-5a7e-8f972d5d0e69/mzaf_1943813791212510507.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/raga-madankauns-alap-jor/1069335318?i=1069335942&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/d0/92/13/d09213b1-c8b2-19b3-dbea-17a6602483dd/cover.jpg/600x600bb.jpg",
+            "armonia": 6,
+            "rol": "aterrizar",
+            "pie": "El jor llega y la cuerda se pone firme.",
+            "pie_en": "The jor arrives and the string grows firm.",
+            "frase_eco": "Obra cauta, mano firme: así se carga lo que cambia."
+          },
+          {
+            "id": "1879611494",
+            "cancion": "Raga Jog Kauns",
+            "artista": "Sangeeta Shankar & Abhishek Mishra",
+            "album": "Classical Compositions from Dawn to Dusk - 2",
+            "genero": "Música clásica de la India",
+            "dur": 199,
+            "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/0c/40/390c4083-e64f-8550-46b9-8373c7978ea9/mzaf_10857866697470565631.plus.aac.p.m4a",
+            "link": "https://music.apple.com/mx/album/raga-jog-kauns/1879611233?i=1879611494&uo=4",
+            "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/1a/83/ca1a835c-ec41-ce42-22ef-557f574d04f8/199806789995.jpg/600x600bb.jpg",
+            "armonia": 5,
+            "rol": "profundizar",
+            "pie": "El sitar empieza despacio, como quien mira el agua.",
+            "pie_en": "The sitar begins slowly, like someone watching the water.",
+            "frase_eco": ""
+          }
+        ]
+      },
+      "tienda_compra": {
+        "tienda": "ninguna",
+        "url": null,
+        "isbn": null,
+        "revisado": "2026-12-31"
+      },
+      "_marcas": "guion",
+      "_video": {
+        "resuelto_el": "2026-12-30",
+        "juez": "claude-haiku-5-5",
+        "sinfonia": "Elegiría Y1ARPKp_6qI para profundizar, mwKK3VH1Wac para abrir con la voz de los jueces y F_s_svq5tn8 para aterrizar la lectura, porque juntos llevan del mecanismo de la novela a una forma concreta de leerla.",
+        "candidatos": [
+          {
+            "id": "mwKK3VH1Wac",
+            "titulo": "The Booker Prize 2026 judges discuss The End of Everything by M. John Harrison",
+            "canal": "The Booker Prizes",
+            "dur": 386,
+            "armonia": 8,
+            "rol": "profundizar",
+            "tipo": "tercero_habla",
+            "relacion": "invita",
+            "idioma": "en",
+            "frase_eco": "👁️ ¿Cuánto de lo que creías saber se hunde en el agua sin hacer ruido?",
+            "pie": "Los jueces del Booker leen un fragmento y discuten por qué el libro va adelantado a su tiempo.",
+            "pie_en": "Booker judges read a passage and argue about why the book is ahead of its time."
+          },
+          {
+            "id": "D_VVT8o6zRY",
+            "titulo": "M. John Harrison wins the Booker Prize 2026 with The End of Everything | The Booker Prize",
+            "canal": "The Booker Prizes",
+            "dur": 192,
+            "armonia": 8,
+            "rol": "abrir",
+            "tipo": "autor_habla",
+            "relacion": "acompana",
+            "idioma": "en",
+            "frase_eco": "🌌 Cuando todo parece el fin, alguien sigue recogiendo lo que el mar trae.",
+            "pie": "Harrison recibe el Booker 2026 y habla unos segundos. Tres minutos para verlo.",
+            "pie_en": "Harrison wins the 2026 Booker and speaks for a few seconds. Three minutes to watch."
+          },
+          {
+            "id": "F_s_svq5tn8",
+            "titulo": "How To Read The 2026 Booker Prize Winner 'The End of Everything' by M John Harrison",
+            "canal": "Outlaw Bookseller",
+            "dur": 655,
+            "armonia": 7,
+            "rol": "aterrizar",
+            "tipo": "tercero_habla",
+            "relacion": "invita",
+            "idioma": "en",
+            "frase_eco": "🌓 Obra cauta, mano firme: así se carga lo que cambia.",
+            "pie": "Un librero explica cómo leer esta novela difícil y responde a quienes dicen que el jurado se equivocó.",
+            "pie_en": "A bookseller explains how to read this difficult novel and answers those who say the judges got it wrong."
+          }
+        ]
+      },
+      "portada_app": {
+        "src": "https://app.triggui.com/portadas/the-end-of-everything.9a5fc393e3.640.webp",
+        "srcset": "https://app.triggui.com/portadas/the-end-of-everything.9a5fc393e3.640.webp 640w, https://app.triggui.com/portadas/the-end-of-everything.9a5fc393e3.1280.webp 1280w",
+        "w": 1629,
+        "h": 2630,
+        "origen": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/76/52/06/765206ca-1471-f23a-d5df-725208853189/9781800812963.jpg/3000x3000bb.jpg",
+        "de": "b0c0fc544fe2",
+        "fecha": "2026-12-31"
+      }
+    },
+    {
       "titulo": "Juntos: El poder de la conexión humana",
       "autor": "Vivek H. Murthy",
       "tagline": "",
@@ -83524,7 +84598,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-27T23:23:33.775Z",
+      "_audit_timestamp": "2026-12-31T00:36:11.769Z",
       "_musica": {
         "resuelto_el": "2026-08-31",
         "juez": "gpt-4o-mini",
@@ -93233,7 +94307,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-27T23:23:33.775Z",
+      "_audit_timestamp": "2026-12-31T00:36:11.770Z",
       "_musica": {
         "resuelto_el": "2026-09-19",
         "juez": "gpt-4o-mini+rescate+completar",
@@ -107800,7 +108874,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-27T23:23:33.775Z",
+      "_audit_timestamp": "2026-12-31T00:36:11.770Z",
       "_musica": {
         "resuelto_el": "2026-08-31",
         "juez": "gpt-4o-mini",
@@ -181441,7 +182515,7 @@
       ],
       "_audit_score": 0.688,
       "_audit_decision": "KEEP_WITH_WARNING",
-      "_audit_timestamp": "2026-12-27T23:23:33.775Z",
+      "_audit_timestamp": "2026-12-31T00:36:11.770Z",
       "_musica": {
         "resuelto_el": "2026-11-23",
         "juez": "pool-emergencia+completar",
@@ -183458,9 +184532,9 @@
     }
   ],
   "meta": {
-    "next_edition_number": 135,
-    "total": 187,
-    "last_audit": "2026-12-27T23:23:33.775Z",
+    "next_edition_number": 137,
+    "total": 188,
+    "last_audit": "2026-12-31T00:36:11.770Z",
     "healing_rotation_idx": 56,
     "last_healing_book": "Wu Wei. La vía del no actuar o cómo seguir el ritmo natural de la vida",
     "last_healing_timestamp": "2026-10-25T19:20:52.219Z"

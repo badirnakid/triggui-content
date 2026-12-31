@@ -1,18 +1,18 @@
 {
  "version": 1,
- "generado": "2026-12-31T00:02:12.102Z",
+ "generado": "2026-12-31T00:38:48.181Z",
  "regla": "En México, «Comprar» lleva a Casa del Libro si tiene el libro físico con existencias; si no, a Gandhi; si ninguna, a la búsqueda de Gandhi por título (Badir, 2 y 14 de noviembre de 2026, B417).",
  "fuentes": {
   "contenido.json": 187,
   "contenido_kids.json": 72
  },
  "resumen": {
-  "ninguna": 696,
+  "ninguna": 697,
   "gandhi": 182,
   "casadelibro": 358,
   "motivos": {
    "agotado": 322,
-   "sin_coincidencia": 368,
+   "sin_coincidencia": 369,
    "autor_desconocido": 6
   }
  },
@@ -26775,6 +26775,21 @@
    "revisado": "2026-11-14",
    "fuentes": [
     "libros_master.csv"
+   ]
+  },
+  "the end of everything__m. john harrison": {
+   "titulo": "The End of Everything",
+   "autor": "M. John Harrison",
+   "tienda": "ninguna",
+   "url": null,
+   "isbn": null,
+   "idioma": null,
+   "casadelibro": null,
+   "gandhi": null,
+   "motivo": "sin_coincidencia",
+   "revisado": "2026-12-31",
+   "fuentes": [
+    "detonacion"
    ]
   },
   "the entrepreneur's weekly nietzsche: a book for disruptors__dave jilk": {
