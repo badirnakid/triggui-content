@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-28T04:44:38.726Z",
+ "generado": "2026-12-31T00:02:12.102Z",
  "regla": "En México, «Comprar» lleva a Casa del Libro si tiene el libro físico con existencias; si no, a Gandhi; si ninguna, a la búsqueda de Gandhi por título (Badir, 2 y 14 de noviembre de 2026, B417).",
  "fuentes": {
   "contenido.json": 187,
@@ -8,8 +8,8 @@
  },
  "resumen": {
   "ninguna": 696,
-  "gandhi": 181,
-  "casadelibro": 359,
+  "gandhi": 182,
+  "casadelibro": 358,
   "motivos": {
    "agotado": 322,
    "sin_coincidencia": 368,
@@ -9145,15 +9145,15 @@
   "el nuevo traje del emperador__hans christian andersen": {
    "titulo": "El Nuevo Traje del Emperador",
    "autor": "Hans Christian Andersen",
-   "tienda": "casadelibro",
-   "url": "https://casadelibro.com.mx/productos/el-traje-nuevo-del-emperador/",
-   "isbn": "9789563643121",
+   "tienda": "gandhi",
+   "url": "https://www.gandhi.com.mx/traje-nuevo-del-emperador-el/p",
+   "isbn": "9786074535501",
    "idioma": null,
    "casadelibro": {
     "nombre": "El Traje nuevo del emperador",
     "url": "https://casadelibro.com.mx/productos/el-traje-nuevo-del-emperador/",
     "isbn": "9789563643121",
-    "disponible": true
+    "disponible": false
    },
    "gandhi": {
     "nombre": "Traje nuevo del emperador, El",
@@ -9162,15 +9162,16 @@
     ],
     "url": "https://www.gandhi.com.mx/traje-nuevo-del-emperador-el/p",
     "isbn": "9786074535501",
-    "idioma": "Español",
+    "idioma": null,
     "tipo": "Tapa blanda",
     "disponible": true,
-    "precio": 71.1
+    "precio": null
    },
    "motivo": null,
-   "revisado": "2026-11-14",
+   "revisado": "2026-12-30",
    "fuentes": [
-    "libros_master_kids.csv"
+    "libros_master_kids.csv",
+    "detonacion"
    ]
   },
   "el obstáculo es el camino__ryan holiday": {
